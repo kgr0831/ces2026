@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14.31780012826966 -13.644420957309979 35.706668068404795 26.07029832293007" width="1400" height="1022">
+  <title>Unloaded printed clamp geometry. Exported STL has its broad top face down on the build plate.</title>
+  <rect x="-14.31780012826966" y="-13.644420957309979" width="35.706668068404795" height="26.07029832293007" fill="white" />
+  <g>
+    <g fill="none" stroke="rgb(0, 0, 0)" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="1.0" transform="scale(1, -1)">
+      <path id="1" d=" M -6.89472 0.294632 L -6.22144 0.626136 " vector-effect="non-scaling-stroke" stroke-width="1.1" />
+    </g>
+    <g fill="none" stroke="rgb(0, 0, 0)" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="1.0" transform="scale(1, -1)">
+      <path id="1" d=" M -9.89949 2.43709 L -9.89949 5.04825 " vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path id="2" d=" M -9.89949 5.04825 L -1.41421 9.22612 " vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path id="3" d=" M -9.89949 2.43709 L 8.48528 -6.61495 " vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path id="4" d=" M 8.48528 -6.61495 L 8.48528 -4.00379 " vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path id="5" d=" M -9.89949 5.04825 L 8.48528 -4.00379 " vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path id="6" d=" M -1.41421 9.22612 L 16.9706 0.174078 " vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path id="7" d=" M 8.48528 -4.00379 L 16.9706 0.174078 " vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path d="M1.3435 3.69045 A1.9 0.935495 0 0 1 1.9 4.35194" vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path d="M1.9 4.35194 A1.9 0.935495 0 0 1 -1.9 4.35194" vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path d="M-1.9 4.35194 A1.9 0.935495 0 0 1 1.3435 3.69045" vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path id="11" d=" M 16.9706 -2.43709 L 16.9706 0.174078 " vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path id="12" d=" M 8.48528 -6.61495 L 9.19239 -6.2668 " vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path id="13" d=" M 16.2635 -2.78524 L 16.9706 -2.43709 " vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path d="M-6.48203 0.754442 A2 1.23091 -63.7859 0 0 -6.89472 0.294632" vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path d="M-6.89472 0.294632 A2 1.23091 -63.7859 0 0 -9.07432 2.0308" vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path id="16" d=" M 9.19239 -8.00757 L 9.19239 -6.2668 " vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path id="17" d=" M 9.19239 -8.00757 L 16.2635 -4.52602 " vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path id="18" d=" M 16.2635 -4.52602 L 16.2635 -2.78524 " vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path id="19" d=" M 6.36396 -6.61495 L 9.19239 -8.00757 " vector-effect="non-scaling-stroke" stroke-width="1.1" />
+      <path id="20" d=" M 6.36396 -6.61495 L 6.36396 -5.57048 " vector-effect="non-scaling-stroke" stroke-width="1.1" />
+    </g>
+  </g>
+</svg>

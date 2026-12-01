@@ -1,0 +1,23 @@
+회로·Uno 장착대 Rev B
+
+현재 통합본: ../pdf/assembly_manual_revE.pdf
+회로·Uno 편만 보기: uno_assembly_book.html
+독립 PDF: ../pdf/uno_assembly_book_revB.pdf
+
+이 편은36쪽과68개 연결표를 포함합니다.
+Uno D2~D7은6개 구동 채널, D8~D11은ULN2003 입력입니다.
+현재 프로그램은 ALL_OFF_ONLY이며 실제 업로드·구동을 확인하지 않았습니다.
+Uno·USB 보유, 공급 부품 규격과 IRF520 구동·열은 미확인입니다.
+Uno STL은 실제 보드·볼트·PLA 끼움을 먼저 확인하는 맞춤 시험용입니다.
+모터용 buck OUT+를 Uno5V에 연결하지 않습니다.
+
+기구의 현재 상태와 새 체결 순서는 ../head_revD/assembly_review.html을 보세요.
+기구 CAD는 ../freecad/head_revD/head_fastened_revD.FCStd입니다.
+이 편 뒤쪽의 이전 기구 진행상태는 Rev D가 대체합니다.
+전체 프린터 제작 승인이나 실제 출력 완료를 뜻하지 않습니다.
+
+제어 Rev E 추가
+../controller_revE/controller_review.html을 함께 봅니다.
+기존 ALL_OFF_ONLY와 새 UNO_PRECHECK는 Uno용 컴파일·로컬 AVR 실행을 확인했습니다.
+실제 업로드·구동 시험은 하지 않았고 운영 펌웨어는 미완료입니다.
+최신 제어·예비품 배정과 프로그램 상태는 Rev E가 우선합니다.

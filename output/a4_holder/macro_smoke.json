@@ -1,0 +1,9 @@
+{
+  "standalone_macro_regeneration_succeeded": true,
+  "repository_path_disabled_in_test": true,
+  "physical_valid_single_solids": 36,
+  "STL_files": 7,
+  "original_native_unchanged": true,
+  "original_native_sha256": "4b2441e018312d624644de764fd774f35a8233ef672c395233e59d32fe3346df",
+  "scope": "FreeCAD1.1.4 Windows headless test; macOS GUI execution not tested"
+}

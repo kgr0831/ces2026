@@ -1,0 +1,49 @@
+const {execFileSync}=require('node:child_process');
+const path=require('node:path');
+const fs=require('node:fs');
+const assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..');
+const pwDir=execFileSync('python',['-c','import pathlib,playwright;print(pathlib.Path(playwright.__file__).parent/"driver"/"package")'],{encoding:'utf8'}).trim();
+const {_electron:electron}=require(pwDir);
+(async()=>{
+ const env={...process.env};delete env.ELECTRON_RUN_AS_NODE;delete env.STUDIO_DEV_URL;
+ const executable=process.argv[2]||require(path.join(root,'braille-studio/node_modules/electron'));
+ const app=await electron.launch({executablePath:executable,args:process.argv[2]?[]:[path.join(root,'braille-studio')],env,timeout:30000});
+ const out=path.join(root,'tmp/qa_studio');fs.mkdirSync(out,{recursive:true});
+ try{
+  const page=await app.firstWindow();const errors=[];page.on('pageerror',e=>errors.push(String(e)));
+  await page.getByText('8셀 · 1줄',{exact:true}).waitFor({timeout:20000});
+  assert.ok(page.url().startsWith('file:'));
+  const prefs=await app.evaluate(({BrowserWindow})=>{const w=BrowserWindow.getAllWindows()[0];const p=w.webContents.getLastWebPreferences();return {sandbox:p.sandbox,contextIsolation:p.contextIsolation,nodeIntegration:p.nodeIntegration};});
+  assert.deepEqual(prefs,{sandbox:true,contextIsolation:true,nodeIntegration:false});
+  const bridge=await page.evaluate(()=>({available:!!window.brailleDevice,methods:Object.keys(window.brailleDevice||{}),node:typeof window.require}));
+  assert.equal(bridge.available,true);assert.equal(bridge.node,'undefined');
+  const invalid=await page.evaluate(async()=>{try{await window.brailleDevice.printCell({mask:64});return false;}catch{return true;}});assert.equal(invalid,true);
+  await page.locator('#demo-speed').fill('40');await page.getByRole('button',{name:'한 셀씩 보기',exact:true}).click();
+  await page.getByRole('heading',{name:'일시정지',exact:true}).waitFor();assert.equal(await page.getByTestId('completed').textContent(),'1');
+  await page.screenshot({path:path.join(out,'04-desktop.png'),fullPage:true});
+  await page.getByRole('button',{name:'새 종이로 초기화'}).click();await page.getByRole('button',{name:'USB 실물 출력',exact:true}).click();
+  await page.getByRole('button',{name:'포트 새로고침',exact:true}).waitFor();
+  // Read-only enumeration: no connect(), upload, ARM or CELL command.
+  const ports=await page.evaluate(()=>window.brailleDevice.listPorts());assert.ok(Array.isArray(ports));
+  await page.getByRole('button',{name:'A4 고정틀 파일',exact:false}).click();
+  assert.equal(await page.locator('.holder-modal img').evaluate(i=>i.complete&&i.naturalWidth>0),true);
+  await page.getByRole('button',{name:'단계별 조립도 보기',exact:true}).click();
+  await page.frameLocator('iframe').getByRole('heading',{name:'A4 종이 고정틀',exact:true}).waitFor();
+  const zipPath=path.join(out,'desktop-holder-download.zip');
+  await app.evaluate(({dialog},target)=>{dialog.showSaveDialog=async()=>({canceled:false,filePath:target});},zipPath);
+  await page.getByRole('link',{name:'STL·CAD·조립 설명 다운로드',exact:true}).click();
+  await page.locator('.holder-modal').getByText('고정틀 파일을 저장했습니다.',{exact:true}).waitFor();
+  assert.ok(fs.statSync(zipPath).size>1000000);
+  const dataPath=path.join(out,'desktop-braille-data.json');
+  await page.getByRole('button',{name:'닫기',exact:true}).click();
+  await app.evaluate(({dialog},target)=>{dialog.showSaveDialog=async()=>({canceled:false,filePath:target});},dataPath);
+  await page.getByRole('button',{name:'점자 데이터 저장',exact:false}).click();
+  await page.getByText('점자 데이터를 저장했습니다.',{exact:true}).waitFor();
+  assert.deepEqual(JSON.parse(fs.readFileSync(dataPath,'utf8')).lines[0],['23','12','09','3B','1A','20','1D','2C']);
+  assert.equal(errors.length,0,errors.join('\n'));
+  const report={ok:true,executable:path.basename(executable),productionFileURL:true,preferences:prefs,bridgeAvailable:bridge.available,
+   localTranslation:true,demoStep:true,localHolderGuide:true,localZipDownload:true,portsEnumerated:ports.length,portsOpened:0,hardwareActivated:false,pageErrors:errors};
+  fs.writeFileSync(path.join(out,process.argv[2]?'packaged-result.json':'desktop-result.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report));
+ }finally{await app.close();}
+})().catch(error=>{console.error(error);process.exitCode=1;});

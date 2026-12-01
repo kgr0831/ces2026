@@ -1,0 +1,18 @@
+Braille Studio uses these open-source components:
+
+Liblouis 3.39.0: LGPL-2.1-or-later library, table-specific notices preserved.
+See vendor/liblouis/COPYING.LESSER, COPYING, README, provenance.json and VALIDATION.txt.
+The source/ folder contains the upstream v3.39.0 source and the exact js-build
+commit used for the prebuilt engine. engine.mjs contains the adapted engine,
+tables.mjs preserves the table texts, and tools/translation_vendor.mjs in the
+source distribution reproduces the wrapper and table bundle.
+You can replace engine.mjs/tables.mjs and run npm run build to relink the app.
+The unminified application sources are in the source ZIP.
+
+Electron: MIT, with Chromium/Node third-party notices in the portable runtime.
+React / React DOM: MIT (their package license files are preserved).
+SerialPort: MIT, with native bindings licenses in node_modules.
+Noto Sans KR: SIL Open Font License 1.1, public/fonts/OFL.txt.
+Build tools retain their upstream package licenses in the development install.
+
+These notices do not claim certification of Korean Braille 2024 or tactile output.

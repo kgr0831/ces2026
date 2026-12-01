@@ -1,0 +1,142 @@
+{
+  "document": "국립국어원 2024-01-03 / 문화체육관광부고시 제2024-0005호 / 개정 한국 점자 규정",
+  "project_source": "tmp/source/korean-braille-2024.pdf",
+  "source_sha256": "91934aeac844c0bb6d6007c476fe5d90680a3757547f9ba41285e192c9686faa",
+  "review_method": "PDF text plus visual inspection of actual dot patterns. Only listed cases are verified; no claim of full2024conformance.",
+  "accepted": [
+    {
+      "id": "article49_full_stop",
+      "pdf_page": 37,
+      "printed_page": 31,
+      "font_encoded_cells": "4",
+      "input": ".",
+      "expected_masks": [
+        50
+      ]
+    },
+    {
+      "id": "article49_question",
+      "pdf_page": 37,
+      "printed_page": 31,
+      "font_encoded_cells": "8",
+      "input": "?",
+      "expected_masks": [
+        38
+      ]
+    },
+    {
+      "id": "article49_exclamation",
+      "pdf_page": 37,
+      "printed_page": 31,
+      "font_encoded_cells": "6",
+      "input": "!",
+      "expected_masks": [
+        22
+      ]
+    },
+    {
+      "id": "article49_comma",
+      "pdf_page": 37,
+      "printed_page": 31,
+      "font_encoded_cells": "\"",
+      "input": ",",
+      "expected_masks": [
+        16
+      ]
+    },
+    {
+      "id": "article49_colon",
+      "pdf_page": 37,
+      "printed_page": 31,
+      "font_encoded_cells": "\"1",
+      "input": ":",
+      "expected_masks": [
+        16,
+        2
+      ]
+    },
+    {
+      "id": "article49_slash",
+      "pdf_page": 37,
+      "printed_page": 31,
+      "font_encoded_cells": "_/",
+      "input": "/",
+      "expected_masks": [
+        56,
+        12
+      ]
+    },
+    {
+      "id": "article49_hyphen",
+      "pdf_page": 37,
+      "printed_page": 31,
+      "font_encoded_cells": "-",
+      "input": "-",
+      "expected_masks": [
+        36
+      ]
+    },
+    {
+      "id": "article40_ten",
+      "pdf_page": 33,
+      "printed_page": 27,
+      "font_encoded_cells": "#aj",
+      "input": "10",
+      "expected_masks": [
+        60,
+        1,
+        26
+      ]
+    },
+    {
+      "id": "article40_ninety_nine",
+      "pdf_page": 33,
+      "printed_page": 27,
+      "font_encoded_cells": "#ii",
+      "input": "99",
+      "expected_masks": [
+        60,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "article40_three_seventy_five",
+      "pdf_page": 33,
+      "printed_page": 27,
+      "font_encoded_cells": "#cge",
+      "input": "375",
+      "expected_masks": [
+        60,
+        9,
+        27,
+        17
+      ]
+    }
+  ],
+  "explicitly_rejected": [
+    {
+      "id": "article41_numeric_comma_known_mismatch",
+      "pdf_page": 33,
+      "printed_page": 27,
+      "input": "9,375명",
+      "required_numeric_comma_mask": 2,
+      "upstream_numeric_comma_mask": 16,
+      "error_code": "UNREVIEWED_SEQUENCE"
+    },
+    {
+      "id": "unreviewed_parenthesis_context",
+      "pdf_page": 37,
+      "printed_page": 31,
+      "input": "()",
+      "error_code": "UNSUPPORTED_CHARACTER"
+    },
+    {
+      "id": "unreviewed_ellipsis_context",
+      "pdf_page": 37,
+      "printed_page": 31,
+      "input": "...",
+      "error_code": "UNREVIEWED_SEQUENCE"
+    }
+  ]
+}

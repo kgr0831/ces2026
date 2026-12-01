@@ -1,0 +1,815 @@
+{
+  "release": "REVIEW ONLY - NO FABRICATION APPROVAL",
+  "printer_complete": false,
+  "native_and_step_solids": 169,
+  "point_tips": [
+    {
+      "dot": 1,
+      "xyz_mm": [
+        -1.2,
+        2.4,
+        -0.2
+      ]
+    },
+    {
+      "dot": 2,
+      "xyz_mm": [
+        -1.2,
+        0.0,
+        -0.2
+      ]
+    },
+    {
+      "dot": 3,
+      "xyz_mm": [
+        -1.2,
+        -2.4,
+        -0.2
+      ]
+    },
+    {
+      "dot": 4,
+      "xyz_mm": [
+        1.2,
+        2.4,
+        -0.2
+      ]
+    },
+    {
+      "dot": 5,
+      "xyz_mm": [
+        1.2,
+        0.0,
+        -0.2
+      ]
+    },
+    {
+      "dot": 6,
+      "xyz_mm": [
+        1.2,
+        -2.4,
+        -0.2
+      ]
+    }
+  ],
+  "punch_pose_count": 60,
+  "punch_collisions": [],
+  "toggle_pose_count": 8,
+  "toggle_collisions": [],
+  "counterbalance_contacts": [
+    {
+      "knee_offset_y_mm": 0.6,
+      "die_shift_mm": 0.0,
+      "unit": 1,
+      "gap_mm": 0.0,
+      "point_xyz_mm": [
+        13.0,
+        -27.0,
+        14.2
+      ]
+    },
+    {
+      "knee_offset_y_mm": 0.6,
+      "die_shift_mm": 0.0,
+      "unit": 2,
+      "gap_mm": 0.0,
+      "point_xyz_mm": [
+        13.0,
+        21.0,
+        14.2
+      ]
+    },
+    {
+      "knee_offset_y_mm": 0.3,
+      "die_shift_mm": -0.018009007567659552,
+      "unit": 1,
+      "gap_mm": 1.7763568394002505e-15,
+      "point_xyz_mm": [
+        12.997306938288228,
+        -27.0,
+        14.181990992432338
+      ]
+    },
+    {
+      "knee_offset_y_mm": 0.3,
+      "die_shift_mm": -0.018009007567659552,
+      "unit": 2,
+      "gap_mm": 1.7763568394002505e-15,
+      "point_xyz_mm": [
+        12.997306938288228,
+        21.0,
+        14.181990992432338
+      ]
+    },
+    {
+      "knee_offset_y_mm": 0,
+      "die_shift_mm": -0.024009607687688117,
+      "unit": 1,
+      "gap_mm": 1.7763568394002505e-15,
+      "point_xyz_mm": [
+        12.996413291990237,
+        -27.0,
+        14.175990392312313
+      ]
+    },
+    {
+      "knee_offset_y_mm": 0,
+      "die_shift_mm": -0.024009607687688117,
+      "unit": 2,
+      "gap_mm": 1.7763568394002505e-15,
+      "point_xyz_mm": [
+        12.996413291990237,
+        21.0,
+        14.175990392312313
+      ]
+    },
+    {
+      "knee_offset_y_mm": -1,
+      "die_shift_mm": 0.04273129812078125,
+      "unit": 1,
+      "gap_mm": 1.7763568394002505e-15,
+      "point_xyz_mm": [
+        13.00645638593708,
+        -27.0,
+        14.242731298120782
+      ]
+    },
+    {
+      "knee_offset_y_mm": -1,
+      "die_shift_mm": 0.04273129812078125,
+      "unit": 2,
+      "gap_mm": 1.7763568394002505e-15,
+      "point_xyz_mm": [
+        13.00645638593708,
+        21.0,
+        14.242731298120782
+      ]
+    },
+    {
+      "knee_offset_y_mm": -2,
+      "die_shift_mm": 0.24385289767529983,
+      "unit": 1,
+      "gap_mm": 0.0,
+      "point_xyz_mm": [
+        13.038100832379614,
+        -27.0,
+        14.4438528976753
+      ]
+    },
+    {
+      "knee_offset_y_mm": -2,
+      "die_shift_mm": 0.24385289767529983,
+      "unit": 2,
+      "gap_mm": 0.0,
+      "point_xyz_mm": [
+        13.038100832379614,
+        21.0,
+        14.4438528976753
+      ]
+    },
+    {
+      "knee_offset_y_mm": -3,
+      "die_shift_mm": 0.5821134789141738,
+      "unit": 1,
+      "gap_mm": 0.0,
+      "point_xyz_mm": [
+        13.096018915197352,
+        -27.0,
+        14.782113478914173
+      ]
+    },
+    {
+      "knee_offset_y_mm": -3,
+      "die_shift_mm": 0.5821134789141738,
+      "unit": 2,
+      "gap_mm": 0.0,
+      "point_xyz_mm": [
+        13.096018915197352,
+        21.0,
+        14.782113478914173
+      ]
+    },
+    {
+      "knee_offset_y_mm": -4,
+      "die_shift_mm": 1.0623258027103901,
+      "unit": 1,
+      "gap_mm": 0.0,
+      "point_xyz_mm": [
+        13.188450109276323,
+        -27.0,
+        15.26232580271039
+      ]
+    },
+    {
+      "knee_offset_y_mm": -4,
+      "die_shift_mm": 1.0623258027103901,
+      "unit": 2,
+      "gap_mm": 0.0,
+      "point_xyz_mm": [
+        13.188450109276323,
+        21.0,
+        15.26232580271039
+      ]
+    },
+    {
+      "knee_offset_y_mm": -5,
+      "die_shift_mm": 1.6917191448504099,
+      "unit": 1,
+      "gap_mm": 0.0,
+      "point_xyz_mm": [
+        13.327995235211935,
+        -27.0,
+        15.89171914485041
+      ]
+    },
+    {
+      "knee_offset_y_mm": -5,
+      "die_shift_mm": 1.6917191448504099,
+      "unit": 2,
+      "gap_mm": 0.0,
+      "point_xyz_mm": [
+        13.327995235211935,
+        21.0,
+        15.89171914485041
+      ]
+    }
+  ],
+  "tool_checks": [
+    {
+      "group": "P1",
+      "probe": "key_shaft",
+      "stage": "pivot_row0"
+    },
+    {
+      "group": "P1",
+      "probe": "nut_socket",
+      "stage": "pivot_row0"
+    },
+    {
+      "group": "K1",
+      "probe": "key_shaft",
+      "stage": "keeper_row0"
+    },
+    {
+      "group": "P2",
+      "probe": "key_shaft",
+      "stage": "pivot_row1"
+    },
+    {
+      "group": "P2",
+      "probe": "nut_socket",
+      "stage": "pivot_row1"
+    },
+    {
+      "group": "K2",
+      "probe": "key_shaft",
+      "stage": "keeper_row1"
+    },
+    {
+      "group": "P3",
+      "probe": "key_shaft",
+      "stage": "pivot_row2"
+    },
+    {
+      "group": "P3",
+      "probe": "nut_socket",
+      "stage": "pivot_row2"
+    },
+    {
+      "group": "K3",
+      "probe": "key_shaft",
+      "stage": "keeper_row2"
+    },
+    {
+      "group": "P4",
+      "probe": "key_shaft",
+      "stage": "pivot_row0"
+    },
+    {
+      "group": "P4",
+      "probe": "nut_socket",
+      "stage": "pivot_row0"
+    },
+    {
+      "group": "K4",
+      "probe": "key_shaft",
+      "stage": "keeper_row0"
+    },
+    {
+      "group": "P5",
+      "probe": "key_shaft",
+      "stage": "pivot_row1"
+    },
+    {
+      "group": "P5",
+      "probe": "nut_socket",
+      "stage": "pivot_row1"
+    },
+    {
+      "group": "K5",
+      "probe": "key_shaft",
+      "stage": "keeper_row1"
+    },
+    {
+      "group": "P6",
+      "probe": "key_shaft",
+      "stage": "pivot_row2"
+    },
+    {
+      "group": "P6",
+      "probe": "nut_socket",
+      "stage": "pivot_row2"
+    },
+    {
+      "group": "K6",
+      "probe": "key_shaft",
+      "stage": "keeper_row2"
+    },
+    {
+      "group": "G1",
+      "probe": "key_shaft",
+      "stage": "guides_before_carrier"
+    },
+    {
+      "group": "G2",
+      "probe": "key_shaft",
+      "stage": "guides_before_carrier"
+    },
+    {
+      "group": "G3",
+      "probe": "key_shaft",
+      "stage": "guides_before_carrier"
+    },
+    {
+      "group": "G4",
+      "probe": "key_shaft",
+      "stage": "guides_before_carrier"
+    },
+    {
+      "group": "BR1",
+      "probe": "key_shaft",
+      "stage": "top_bridge"
+    },
+    {
+      "group": "CW1",
+      "probe": "key_shaft",
+      "stage": "counterbalance_before_carrier"
+    },
+    {
+      "group": "CW1",
+      "probe": "nut_socket",
+      "stage": "counterbalance_before_carrier"
+    },
+    {
+      "group": "WC1A",
+      "probe": "key_shaft",
+      "stage": "weight_cover"
+    },
+    {
+      "group": "WC1B",
+      "probe": "key_shaft",
+      "stage": "weight_cover"
+    },
+    {
+      "group": "BR2",
+      "probe": "key_shaft",
+      "stage": "top_bridge"
+    },
+    {
+      "group": "CW2",
+      "probe": "key_shaft",
+      "stage": "counterbalance_before_carrier"
+    },
+    {
+      "group": "CW2",
+      "probe": "nut_socket",
+      "stage": "counterbalance_before_carrier"
+    },
+    {
+      "group": "WC2A",
+      "probe": "key_shaft",
+      "stage": "weight_cover"
+    },
+    {
+      "group": "WC2B",
+      "probe": "key_shaft",
+      "stage": "weight_cover"
+    },
+    {
+      "group": "TA",
+      "probe": "key_shaft",
+      "stage": "upper_toggle"
+    },
+    {
+      "group": "TA",
+      "probe": "nut_socket",
+      "stage": "upper_toggle"
+    },
+    {
+      "group": "TB",
+      "probe": "key_shaft",
+      "stage": "lower_toggle"
+    },
+    {
+      "group": "TB",
+      "probe": "nut_socket",
+      "stage": "lower_toggle"
+    },
+    {
+      "group": "TK",
+      "probe": "key_shaft",
+      "stage": "knee"
+    },
+    {
+      "group": "TK",
+      "probe": "nut_socket",
+      "stage": "knee"
+    },
+    {
+      "group": "FM1",
+      "probe": "key_shaft",
+      "stage": "base_underside"
+    },
+    {
+      "group": "FM1",
+      "probe": "nut_socket",
+      "stage": "base_underside"
+    },
+    {
+      "group": "FM2",
+      "probe": "key_shaft",
+      "stage": "base_underside"
+    },
+    {
+      "group": "FM2",
+      "probe": "nut_socket",
+      "stage": "base_underside"
+    },
+    {
+      "group": "FM3",
+      "probe": "key_shaft",
+      "stage": "base_underside"
+    },
+    {
+      "group": "FM3",
+      "probe": "nut_socket",
+      "stage": "base_underside"
+    },
+    {
+      "group": "FM4",
+      "probe": "key_shaft",
+      "stage": "base_underside"
+    },
+    {
+      "group": "FM4",
+      "probe": "nut_socket",
+      "stage": "base_underside"
+    },
+    {
+      "group": "FT1",
+      "probe": "key_shaft",
+      "stage": "feet"
+    },
+    {
+      "group": "FT2",
+      "probe": "key_shaft",
+      "stage": "feet"
+    },
+    {
+      "group": "FT3",
+      "probe": "key_shaft",
+      "stage": "feet"
+    },
+    {
+      "group": "FT4",
+      "probe": "key_shaft",
+      "stage": "feet"
+    }
+  ],
+  "tool_collisions": [],
+  "bolt_insertion_sample_count": 175,
+  "bolt_insertion_collisions": [],
+  "nut_holder_sample_count": 54,
+  "nut_holder_collisions": [],
+  "nut_loading_sample_count": 87,
+  "nut_loading_collisions": [],
+  "subassembly_insertion_sample_count": 26,
+  "subassembly_insertion_samples": [
+    {
+      "stage": "lower_guide_from_above",
+      "z_offset_mm": 24,
+      "moving_parts": 1
+    },
+    {
+      "stage": "lower_guide_from_above",
+      "z_offset_mm": 16,
+      "moving_parts": 1
+    },
+    {
+      "stage": "lower_guide_from_above",
+      "z_offset_mm": 8,
+      "moving_parts": 1
+    },
+    {
+      "stage": "lower_guide_from_above",
+      "z_offset_mm": 0,
+      "moving_parts": 1
+    },
+    {
+      "stage": "bed_and_rails_from_above",
+      "z_offset_mm": 24,
+      "moving_parts": 1
+    },
+    {
+      "stage": "bed_and_rails_from_above",
+      "z_offset_mm": 16,
+      "moving_parts": 1
+    },
+    {
+      "stage": "bed_and_rails_from_above",
+      "z_offset_mm": 8,
+      "moving_parts": 1
+    },
+    {
+      "stage": "bed_and_rails_from_above",
+      "z_offset_mm": 0,
+      "moving_parts": 1
+    },
+    {
+      "stage": "balance_before_carrier",
+      "z_offset_mm": 24,
+      "moving_parts": 18
+    },
+    {
+      "stage": "balance_before_carrier",
+      "z_offset_mm": 16,
+      "moving_parts": 18
+    },
+    {
+      "stage": "balance_before_carrier",
+      "z_offset_mm": 8,
+      "moving_parts": 18
+    },
+    {
+      "stage": "balance_before_carrier",
+      "z_offset_mm": 0,
+      "moving_parts": 18
+    },
+    {
+      "stage": "carrier_with_lower_link",
+      "z_offset_mm": 70,
+      "moving_parts": 7
+    },
+    {
+      "stage": "carrier_with_lower_link",
+      "z_offset_mm": 40,
+      "moving_parts": 7
+    },
+    {
+      "stage": "carrier_with_lower_link",
+      "z_offset_mm": 20,
+      "moving_parts": 7
+    },
+    {
+      "stage": "carrier_with_lower_link",
+      "z_offset_mm": 10,
+      "moving_parts": 7
+    },
+    {
+      "stage": "carrier_with_lower_link",
+      "z_offset_mm": 0,
+      "moving_parts": 7
+    },
+    {
+      "stage": "upper_link_into_uninstalled_bridge",
+      "z_offset_mm": -16,
+      "moving_parts": 1
+    },
+    {
+      "stage": "upper_link_into_uninstalled_bridge",
+      "z_offset_mm": -12,
+      "moving_parts": 1
+    },
+    {
+      "stage": "upper_link_into_uninstalled_bridge",
+      "z_offset_mm": -8,
+      "moving_parts": 1
+    },
+    {
+      "stage": "upper_link_into_uninstalled_bridge",
+      "z_offset_mm": -4,
+      "moving_parts": 1
+    },
+    {
+      "stage": "upper_link_into_uninstalled_bridge",
+      "z_offset_mm": 0,
+      "moving_parts": 1
+    },
+    {
+      "stage": "bridge_with_upper_link",
+      "z_offset_mm": 24,
+      "moving_parts": 7
+    },
+    {
+      "stage": "bridge_with_upper_link",
+      "z_offset_mm": 16,
+      "moving_parts": 7
+    },
+    {
+      "stage": "bridge_with_upper_link",
+      "z_offset_mm": 8,
+      "moving_parts": 7
+    },
+    {
+      "stage": "bridge_with_upper_link",
+      "z_offset_mm": 0,
+      "moving_parts": 7
+    }
+  ],
+  "subassembly_insertion_collisions": [],
+  "thread_projection": [
+    {
+      "group": "P1",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 2.1999999999999957
+    },
+    {
+      "group": "K1",
+      "bolt": "M3x12",
+      "beyond_nut_mm": 1.700000000000001
+    },
+    {
+      "group": "P2",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 2.1999999999999993
+    },
+    {
+      "group": "K2",
+      "bolt": "M3x12",
+      "beyond_nut_mm": 1.700000000000001
+    },
+    {
+      "group": "P3",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 2.1999999999999957
+    },
+    {
+      "group": "K3",
+      "bolt": "M3x12",
+      "beyond_nut_mm": 1.699999999999994
+    },
+    {
+      "group": "P4",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 2.1999999999999957
+    },
+    {
+      "group": "K4",
+      "bolt": "M3x12",
+      "beyond_nut_mm": 1.700000000000001
+    },
+    {
+      "group": "P5",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 2.1999999999999993
+    },
+    {
+      "group": "K5",
+      "bolt": "M3x12",
+      "beyond_nut_mm": 1.700000000000001
+    },
+    {
+      "group": "P6",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 2.1999999999999957
+    },
+    {
+      "group": "K6",
+      "bolt": "M3x12",
+      "beyond_nut_mm": 1.699999999999994
+    },
+    {
+      "group": "G1",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 1.3000000000000007
+    },
+    {
+      "group": "G2",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 1.3000000000000007
+    },
+    {
+      "group": "G3",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 1.3000000000000007
+    },
+    {
+      "group": "G4",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 1.3000000000000007
+    },
+    {
+      "group": "BR1",
+      "bolt": "M3x12",
+      "beyond_nut_mm": 2.899999999999997
+    },
+    {
+      "group": "CW1",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 2.200000000000003
+    },
+    {
+      "group": "WC1A",
+      "bolt": "M3x12",
+      "beyond_nut_mm": 3.6999999999999975
+    },
+    {
+      "group": "WC1B",
+      "bolt": "M3x12",
+      "beyond_nut_mm": 3.6999999999999975
+    },
+    {
+      "group": "BR2",
+      "bolt": "M3x12",
+      "beyond_nut_mm": 2.899999999999997
+    },
+    {
+      "group": "CW2",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 2.200000000000003
+    },
+    {
+      "group": "WC2A",
+      "bolt": "M3x12",
+      "beyond_nut_mm": 3.6999999999999975
+    },
+    {
+      "group": "WC2B",
+      "bolt": "M3x12",
+      "beyond_nut_mm": 3.6999999999999975
+    },
+    {
+      "group": "TA",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 6.999999999999995
+    },
+    {
+      "group": "TB",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 6.999999999999995
+    },
+    {
+      "group": "TK",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 7.799999999999995
+    },
+    {
+      "group": "FM1",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 7.6
+    },
+    {
+      "group": "FM2",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 7.6
+    },
+    {
+      "group": "FM3",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 7.6
+    },
+    {
+      "group": "FM4",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 7.6
+    },
+    {
+      "group": "FT1",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 11.1
+    },
+    {
+      "group": "FT2",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 11.1
+    },
+    {
+      "group": "FT3",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 11.1
+    },
+    {
+      "group": "FT4",
+      "bolt": "M3x20",
+      "beyond_nut_mm": 11.1
+    }
+  ],
+  "scope": [
+    "Nominal rigid geometry only",
+    "Specified stages and sampled paths only",
+    "Key shaft and OD10 socket probes do not specify an unknown real tool",
+    "No hands, handles, bench, forces, tolerance, wear or thread helix modeled"
+  ],
+  "native_sha256": "8e2c7de748de6c57ccb923e30fbb9329bbd4dc11cba57ace6b87fdfe53b73e31",
+  "step_sha256": "a8e28c807d0d92605c7acb9e9d1a6f0b52c6e541887d180057f9e5ef4550e802"
+}

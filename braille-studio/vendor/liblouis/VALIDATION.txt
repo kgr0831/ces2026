@@ -1,0 +1,48 @@
+Offline Korean braille translation for CES2026 Braille Studio
+
+Engine
+Liblouis3.39.0, official precompiled UTF32 JavaScript build.
+Pinned engine commit and every unmodified table hash are in provenance.json.
+The library is called directly through its C API; the GPL JavaScript Easy-API
+wrapper is not used. LGPL2.1-or-later and upstream copyright notices are retained.
+The generated module has only explicit host-independent initialization, bounded
+local diagnostics and ES-module exports added. No table downloads happen at run time.
+
+Runtime profile
+Default: ko-2006-g2.ctb (Korean contractions).
+Optional uncontracted profile: ko-2006-g1.ctb.
+These upstream names are intentional: the generic ko-g2 table gives a legacy
+exclamation pattern, while ko-2006 matches the reviewed Korean2024exclamation.
+This is not a claim that the2006profile implements the entire2024code.
+
+Input scope
+Modern complete Hangul syllables, including NFC-normalized conjoining jamo input;
+ASCII English letters and digits; spaces and line breaks; reviewed basic
+punctuation . , ! ? : - /.
+Tabs become four blank cells. Isolated jamo, Hanja, emoji, parentheses, quotes,
+ellipsis, numeric punctuation and URL/file-name sequences are explicitly rejected.
+English uses the English rules embedded in the upstream Korean profile.
+
+Why some formats are rejected
+The upstream ko-2006numeric comma differs from Korean2024article41.
+For example9,375명 would get a dot5comma instead of the required dot2.
+Numeric punctuation is rejected before translation, rather than silently printing
+that known mismatch. Empty parentheses also enter legacy computer-braille rules.
+Direct Unicode6-dot or00..3Fhexadecimal input remains available for reviewed data.
+
+Validation
+node --test braille-studio/tests/translation.test.mjs
+python -X utf8 tools/translation_browser_probe.py
+
+Tests include seven non-xfail official Korean Liblouis examples, selected
+Korean2024punctuation and pure-number vectors with page provenance, modern Hangul
+table coverage, normalization, whitespace,64mask round-trips,192rejected8-dot cells,
+known unsupported formats and input bounds.
+The browser probe executes in Chromium under script-src 'self' without unsafe-eval.
+No hardware or paper output is tested by this translation module.
+
+Sources
+https://github.com/liblouis/js-build/tree/a694d1d947d473677b5fe56c0faff360a9ce1a74
+https://github.com/liblouis/liblouis/tree/v3.39.0
+Original project reference: tmp/source/korean-braille-2024.pdf
+Selected review: PDF pages33and37, printed pages27and31, articles40and49.

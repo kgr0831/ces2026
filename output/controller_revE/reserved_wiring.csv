@@ -1,0 +1,19 @@
+﻿id,from,to,net,status
+Q7-P,+12V fused/switched bus,Q7.VIN,+12V,RESERVED ONLY; no install/power instruction; actual parts and fanout unqualified
+Q7-G,Common GND bus,Q7.GND,GND,RESERVED ONLY; no install/power instruction; actual parts and fanout unqualified
+Q7-L+,Q7.V+,L7.coil_plus,+12V,RESERVED ONLY; no install/power instruction; actual parts and fanout unqualified
+Q7-L-,Q7.V-,L7.coil_minus,SWITCHED_7,RESERVED ONLY; no install/power instruction; actual parts and fanout unqualified
+Q7-S,UNO.A2,Q7.SIG,DIE_CLOSE,RESERVED ONLY; no install/power instruction; actual parts and fanout unqualified
+Q7-R1,R7.1,Q7.SIG,DIE_CLOSE,RESERVED ONLY; no install/power instruction; actual parts and fanout unqualified
+Q7-R2,R7.2,Q7.GND,GND,RESERVED ONLY; no install/power instruction; actual parts and fanout unqualified
+Q7-DK,DF7.K_band,Q7.V+,+12V,RESERVED ONLY; no install/power instruction; actual parts and fanout unqualified
+Q7-DA,DF7.A,Q7.V-,SWITCHED_7,RESERVED ONLY; no install/power instruction; actual parts and fanout unqualified
+Q8-P,+12V fused/switched bus,Q8.VIN,+12V,RESERVED ONLY; no install/power instruction; actual parts and fanout unqualified
+Q8-G,Common GND bus,Q8.GND,GND,RESERVED ONLY; no install/power instruction; actual parts and fanout unqualified
+Q8-L+,Q8.V+,L8.coil_plus,+12V,RESERVED ONLY; no install/power instruction; actual parts and fanout unqualified
+Q8-L-,Q8.V-,L8.coil_minus,SWITCHED_8,RESERVED ONLY; no install/power instruction; actual parts and fanout unqualified
+Q8-S,UNO.A3,Q8.SIG,DIE_OPEN,RESERVED ONLY; no install/power instruction; actual parts and fanout unqualified
+Q8-R1,R8.1,Q8.SIG,DIE_OPEN,RESERVED ONLY; no install/power instruction; actual parts and fanout unqualified
+Q8-R2,R8.2,Q8.GND,GND,RESERVED ONLY; no install/power instruction; actual parts and fanout unqualified
+Q8-DK,DF8.K_band,Q8.V+,+12V,RESERVED ONLY; no install/power instruction; actual parts and fanout unqualified
+Q8-DA,DF8.A,Q8.V-,SWITCHED_8,RESERVED ONLY; no install/power instruction; actual parts and fanout unqualified

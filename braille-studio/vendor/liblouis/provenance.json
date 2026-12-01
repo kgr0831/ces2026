@@ -1,0 +1,157 @@
+{
+  "library": "Liblouis",
+  "version": "3.39.0",
+  "widechar_bytes": 4,
+  "engine": {
+    "url": "https://raw.githubusercontent.com/liblouis/js-build/a694d1d947d473677b5fe56c0faff360a9ce1a74/build-no-tables-utf32.js",
+    "commit": "a694d1d947d473677b5fe56c0faff360a9ce1a74",
+    "upstream_sha256": "c62ea59ef3f7fedb172f4fd2504ec8902be29c74c9ba112c007c1b2600c038e6",
+    "packaged_sha256": "e3228546925c26ca81571c74f4c448e0210eab7cc62d5a798db1503e4345f8fe",
+    "modifications": [
+      "Explicit host-independent SHELL initialization with noInitialRun",
+      "Bounded local diagnostics instead of console output",
+      "ES module exports"
+    ]
+  },
+  "tables": {
+    "tag": "v3.39.0",
+    "files": [
+      {
+        "name": "ko-g1.ctb",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/ko-g1.ctb",
+        "sha256": "88fb02c4fc904ea9a11c922a7ad971d79cdd05949f9c06d698748ab9e9975733",
+        "bytes": 1694
+      },
+      {
+        "name": "ko-g2.ctb",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/ko-g2.ctb",
+        "sha256": "9ab34529c96d60ae7fd3cf321f755c022f06ac98b2b7db719c07e823bcea878a",
+        "bytes": 1896
+      },
+      {
+        "name": "ko-2006-g1.ctb",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/ko-2006-g1.ctb",
+        "sha256": "fcf19e7adf9aa9d7af7a4a25e5fdc292b48c37c989881af6a0976508c4d597fe",
+        "bytes": 1779
+      },
+      {
+        "name": "ko-2006-g2.ctb",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/ko-2006-g2.ctb",
+        "sha256": "72b7fc874c2a1f7c87d89631d7d8fa4912af8de65174d355af84022df810633b",
+        "bytes": 1975
+      },
+      {
+        "name": "unicode.dis",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/unicode.dis",
+        "sha256": "eccd0df31bce67a449d73e227ede8a4c2d6de6438b5b6ba520b24d27b11331ab",
+        "bytes": 5974
+      },
+      {
+        "name": "unicode-without-blank.dis",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/unicode-without-blank.dis",
+        "sha256": "360e1d40b5d6204b0ef20b3b74cf4b661279117c3a29fc296660abd5981b24f3",
+        "bytes": 902
+      },
+      {
+        "name": "ko.cti",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/ko.cti",
+        "sha256": "fde98715a3e7d4dd7627fa7a5fd2e7c7c3bb8960be0a4a9083e7aaf4df2d517e",
+        "bytes": 5600
+      },
+      {
+        "name": "ko-g1-rules.cti",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/ko-g1-rules.cti",
+        "sha256": "8f32f3584b81d32b2d6da509555e71767b0129e2917ba5af3bd98d03fc83175a",
+        "bytes": 23681
+      },
+      {
+        "name": "ko-g2-rules.cti",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/ko-g2-rules.cti",
+        "sha256": "02054535b3a6d9212f4fc1c1bcc6370c7ead2eafd52b18e19f364d23471361fc",
+        "bytes": 274776
+      },
+      {
+        "name": "ko-2006.cti",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/ko-2006.cti",
+        "sha256": "f87188f5f99913ac9c20dfa948c5d9eb0575e8b73368ef02257470ef500f707a",
+        "bytes": 3959
+      },
+      {
+        "name": "en-chardefs.cti",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/en-chardefs.cti",
+        "sha256": "b09648dd8467c62df0008b2326a70df6a31c02baf48ce177561ebbba835b95e9",
+        "bytes": 8629
+      },
+      {
+        "name": "braille-patterns.cti",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/braille-patterns.cti",
+        "sha256": "5e24558303fa6db1642ee99dde12c43a42938edc7de26e87d09d4acfbeae6bbe",
+        "bytes": 26431
+      },
+      {
+        "name": "litdigits6Dots.uti",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/litdigits6Dots.uti",
+        "sha256": "d73f34e2f1638807def50ae3a768e0df3af53dc0291e8ba0d2ac5b063b16c1be",
+        "bytes": 957
+      },
+      {
+        "name": "ko-chars.cti",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/ko-chars.cti",
+        "sha256": "c284a1a6b4891d36914499ae2f64c07b8ff26cc231388fcc4a220325fccee887",
+        "bytes": 382348
+      },
+      {
+        "name": "en-us-g2.ctb",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/en-us-g2.ctb",
+        "sha256": "b379e29f81b537eb0f7e7b1af3a1ea5be79323d475358a64732b421b837f2d1b",
+        "bytes": 28009
+      },
+      {
+        "name": "spaces.uti",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/spaces.uti",
+        "sha256": "8fdd5a9f42caa6f583540b026d7c5af13760b02029cbd08c052b2393cb8829da",
+        "bytes": 2108
+      },
+      {
+        "name": "loweredDigits6Dots.uti",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/loweredDigits6Dots.uti",
+        "sha256": "7dc6e70c78258c393dd7a8fad0280c3f0163621f051a3ac6b4ffc97f9ca49221",
+        "bytes": 926
+      },
+      {
+        "name": "latinLetterDef6Dots.uti",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/latinLetterDef6Dots.uti",
+        "sha256": "644b8b0c9a49ec88d487d2068933995cfa4d77cabb64ec5db26ae04b3d458f71",
+        "bytes": 1993
+      },
+      {
+        "name": "latinUppercaseComp6.uti",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/latinUppercaseComp6.uti",
+        "sha256": "d777e0ab7c0c7a0c3a6a685f1aa74c4c57fea7766f6e16cf25f8ffa1a8be0b5b",
+        "bytes": 1868
+      },
+      {
+        "name": "en-us-g1.ctb",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/en-us-g1.ctb",
+        "sha256": "66711029e284b365540a24a3df22c9c6ba12ef155cd3990decd01208e9204468",
+        "bytes": 4307
+      },
+      {
+        "name": "en-us-compbrl.uti",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/en-us-compbrl.uti",
+        "sha256": "1a3486a6260eb15a0ffd8b4b973496c192135d3e6dba7d9c0648507458673ebc",
+        "bytes": 2166
+      },
+      {
+        "name": "en-us-emphasis.uti",
+        "url": "https://raw.githubusercontent.com/liblouis/liblouis/v3.39.0/tables/en-us-emphasis.uti",
+        "sha256": "ea3fcd8adf2a3f0f2f5f0c07ffe2377bb369a2754372c355396b6f65af4ad10d",
+        "bytes": 1442
+      }
+    ]
+  },
+  "core_source": "https://github.com/liblouis/liblouis/tree/v3.39.0",
+  "js_build_source": "https://github.com/liblouis/liblouis-js",
+  "license": "Liblouis LGPL-2.1-or-later; table license/copyright headers retained. Emscripten generated runtime originates upstream.",
+  "validation_scope": "Korean tables supplied by Liblouis, not a claim of exhaustive conformance to the Korean2024code."
+}

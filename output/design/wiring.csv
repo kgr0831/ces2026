@@ -1,0 +1,80 @@
+﻿wire_id,from,to,conductor_mm2_or_type,color,continuity_pass,inspector,notes
+P01,adapter DC+,F1 in,2.5,red,,,
+P02,F1 out,S1 power in,2.5,red,,,
+P03,S1 power out,TB1 + input,2.5,red,,,
+P04,adapter DC-,TB1 GND input,2.5,blue,,,
+P05,TB1 P3,LM2596 IN+,0.5,red,,,
+P06,TB1 G3,LM2596 IN-,0.5,blue,,,
+P07,LM2596 OUT+,ULN2003 +,0.5,yellow,,,
+P08,LM2596 OUT-,ULN2003 -,0.5,blue,,,
+P09,Uno GND,TB1 G4 signal branch,signal,blue,,,
+Q1A,TB1 P1 branch,Q1 VIN,0.5,red,,,
+Q1B,TB1 G1 power branch,Q1 power GND,0.5,blue,,,
+Q1C,Q1 V+,L1 +,0.5,red,,,
+Q1D,L1 switched end,Q1 V-,0.5,blue,,,
+Q1S,Uno D2,Q1 SIG,signal,label,,,
+R1,Q1 SIG,Q1 GND through 10k,component,,,,
+D1K,1N5822 D1 cathode band,L1+ / Q1V+,component,,,,
+D1A,1N5822 D1 anode,L1 switched / Q1V-,component,,,,
+Q2A,TB1 P1 branch,Q2 VIN,0.5,red,,,
+Q2B,TB1 G1 power branch,Q2 power GND,0.5,blue,,,
+Q2C,Q2 V+,L2 +,0.5,red,,,
+Q2D,L2 switched end,Q2 V-,0.5,blue,,,
+Q2S,Uno D3,Q2 SIG,signal,label,,,
+R2,Q2 SIG,Q2 GND through 10k,component,,,,
+D2K,1N5822 D2 cathode band,L2+ / Q2V+,component,,,,
+D2A,1N5822 D2 anode,L2 switched / Q2V-,component,,,,
+Q3A,TB1 P1 branch,Q3 VIN,0.5,red,,,
+Q3B,TB1 G1 power branch,Q3 power GND,0.5,blue,,,
+Q3C,Q3 V+,L3 +,0.5,red,,,
+Q3D,L3 switched end,Q3 V-,0.5,blue,,,
+Q3S,Uno D4,Q3 SIG,signal,label,,,
+R3,Q3 SIG,Q3 GND through 10k,component,,,,
+D3K,1N5822 D3 cathode band,L3+ / Q3V+,component,,,,
+D3A,1N5822 D3 anode,L3 switched / Q3V-,component,,,,
+Q4A,TB1 P2 branch,Q4 VIN,0.5,red,,,
+Q4B,TB1 G2 power branch,Q4 power GND,0.5,blue,,,
+Q4C,Q4 V+,L4 +,0.5,red,,,
+Q4D,L4 switched end,Q4 V-,0.5,blue,,,
+Q4S,Uno D5,Q4 SIG,signal,label,,,
+R4,Q4 SIG,Q4 GND through 10k,component,,,,
+D4K,1N5822 D4 cathode band,L4+ / Q4V+,component,,,,
+D4A,1N5822 D4 anode,L4 switched / Q4V-,component,,,,
+Q5A,TB1 P2 branch,Q5 VIN,0.5,red,,,
+Q5B,TB1 G2 power branch,Q5 power GND,0.5,blue,,,
+Q5C,Q5 V+,L5 +,0.5,red,,,
+Q5D,L5 switched end,Q5 V-,0.5,blue,,,
+Q5S,Uno D6,Q5 SIG,signal,label,,,
+R5,Q5 SIG,Q5 GND through 10k,component,,,,
+D5K,1N5822 D5 cathode band,L5+ / Q5V+,component,,,,
+D5A,1N5822 D5 anode,L5 switched / Q5V-,component,,,,
+Q6A,TB1 P2 branch,Q6 VIN,0.5,red,,,
+Q6B,TB1 G2 power branch,Q6 power GND,0.5,blue,,,
+Q6C,Q6 V+,L6 +,0.5,red,,,
+Q6D,L6 switched end,Q6 V-,0.5,blue,,,
+Q6S,Uno D7,Q6 SIG,signal,label,,,
+R6,Q6 SIG,Q6 GND through 10k,component,,,,
+D6K,1N5822 D6 cathode band,L6+ / Q6V+,component,,,,
+D6A,1N5822 D6 anode,L6 switched / Q6V-,component,,,,
+Q7A,TB1 P4 branch,Q7 VIN,0.5,red,,,optional Q7/Q8 and sensors not released
+Q7B,TB1 G4 power branch,Q7 power GND,0.5,blue,,,optional Q7/Q8 and sensors not released
+Q7C,Q7 V+,L7 +,0.5,red,,,optional Q7/Q8 and sensors not released
+Q7D,L7 switched end,Q7 V-,0.5,blue,,,optional Q7/Q8 and sensors not released
+Q7S,Uno A2,Q7 SIG,signal,label,,,optional Q7/Q8 and sensors not released
+R7,Q7 SIG,Q7 GND through 10k,component,,,,optional Q7/Q8 and sensors not released
+D7K,1N5822 D7 cathode band,L7+ / Q7V+,component,,,,optional Q7/Q8 and sensors not released
+D7A,1N5822 D7 anode,L7 switched / Q7V-,component,,,,optional Q7/Q8 and sensors not released
+Q8A,TB1 P4 branch,Q8 VIN,0.5,red,,,optional Q7/Q8 and sensors not released
+Q8B,TB1 G4 power branch,Q8 power GND,0.5,blue,,,optional Q7/Q8 and sensors not released
+Q8C,Q8 V+,L8 +,0.5,red,,,optional Q7/Q8 and sensors not released
+Q8D,L8 switched end,Q8 V-,0.5,blue,,,optional Q7/Q8 and sensors not released
+Q8S,Uno A3,Q8 SIG,signal,label,,,optional Q7/Q8 and sensors not released
+R8,Q8 SIG,Q8 GND through 10k,component,,,,optional Q7/Q8 and sensors not released
+D8K,1N5822 D8 cathode band,L8+ / Q8V+,component,,,,optional Q7/Q8 and sensors not released
+D8A,1N5822 D8 anode,L8 switched / Q8V-,component,,,,optional Q7/Q8 and sensors not released
+M1,Uno D8,ULN IN1,signal,label,,,
+M2,Uno D9,ULN IN2,signal,label,,,
+M3,Uno D10,ULN IN3,signal,label,,,
+M4,Uno D11,ULN IN4,signal,label,,,
+I1,Uno A0,DIE OPEN sensor (not supplied),signal,label,,,optional Q7/Q8 and sensors not released
+I2,Uno A1,DIE CLOSED sensor (not supplied),signal,label,,,optional Q7/Q8 and sensors not released

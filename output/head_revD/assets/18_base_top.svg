@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-210.8 -170.8 501.6 341.6" width="1200" height="817" role="img">
+  <title>Top view of proposed380x220 base. Eight existing geometry holes only; final feed/electronics holes not released.</title>
+  <rect x="-210.8" y="-170.8" width="501.6" height="341.6" fill="white" />
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#087b9b" />
+    </marker>
+  </defs>
+  <g>
+    <g fill="none" stroke="rgb(0, 0, 0)" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="1.0" transform="scale(1, -1)">
+      <path id="1" d=" M -150 -110 L -150 110 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="2" d=" M -150 -110 L 230 -110 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="3" d=" M -150 110 L 230 110 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="4" d=" M 230 -110 L 230 110 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <circle cx="-140" cy="-100" r="1.7" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <circle cx="-50" cy="-44" r="1.7" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <circle cx="220" cy="-100" r="1.7" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <circle cx="50" cy="-44" r="1.7" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <circle cx="-50" cy="44" r="1.7" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <circle cx="-140" cy="100" r="1.7" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <circle cx="50" cy="44" r="1.7" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <circle cx="220" cy="100" r="1.7" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+    </g>
+  </g>
+</svg>

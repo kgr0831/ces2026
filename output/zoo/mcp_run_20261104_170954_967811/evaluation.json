@@ -1,0 +1,92 @@
+{
+  "source": "C:\\CES2026\\output\\zoo\\stock_400x600x6\\main.kcl",
+  "zookeeper_called": false,
+  "hosted_cad_engine_called": true,
+  "protocol_error": false,
+  "result": {
+    "ok": true,
+    "message": "KCL code executed successfully",
+    "mock_preflight": {
+      "status": "succeeded",
+      "message": "KCL code mock executed successfully",
+      "diagnostics": {},
+      "error_family": null
+    },
+    "real_execution": {
+      "status": "succeeded",
+      "message": "KCL code executed successfully",
+      "diagnostics": {},
+      "error_family": null
+    },
+    "inspection": {
+      "sketch_constraints_status": "succeeded",
+      "sketch_constraints": {
+        "fully_constrained": [
+          {
+            "name": "stockOutline",
+            "instance_index": 0,
+            "status": "FullyConstrained",
+            "free_count": 0,
+            "conflict_count": 0,
+            "total_count": 4
+          }
+        ],
+        "under_constrained": [],
+        "over_constrained": [],
+        "errors": [],
+        "total_sketches": 1,
+        "kcl_executes_successfully": true,
+        "kcl_error": null,
+        "warnings": [],
+        "execution_errors": [],
+        "execution_fatals": []
+      },
+      "rendered_snapshots_status": "succeeded",
+      "completed_snapshot_views": [
+        "top",
+        "front",
+        "isometric"
+      ],
+      "snapshot_errors": {},
+      "physical_analysis_status": "succeeded",
+      "physical_properties": {
+        "volume": {
+          "value": 1440000.1576480763,
+          "unit": "mm3"
+        },
+        "surface_area": {
+          "value": 492000.01964345574,
+          "unit": "mm2"
+        },
+        "bounding_box": {
+          "center": {
+            "x": 200.0,
+            "y": 300.0,
+            "z": 3.0
+          },
+          "dimensions": {
+            "x": 400.0,
+            "y": 600.0,
+            "z": 6.0
+          },
+          "unit": "mm"
+        }
+      },
+      "physical_property_errors": {}
+    },
+    "exports": [
+      {
+        "format": "step",
+        "destination_dir": "C:\\CES2026\\output\\zoo\\mcp_run_20261104_170954_967811\\step",
+        "status": "succeeded",
+        "files": [
+          "C:\\CES2026\\output\\zoo\\mcp_run_20261104_170954_967811\\step\\output.step"
+        ],
+        "error": null
+      }
+    ]
+  },
+  "images": [
+    "C:\\CES2026\\output\\zoo\\mcp_run_20261104_170954_967811\\cad_views_1.png"
+  ]
+}

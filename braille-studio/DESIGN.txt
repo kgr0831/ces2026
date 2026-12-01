@@ -1,0 +1,20 @@
+Figma UI wireflow
+https://www.figma.com/design/XpXTHkZKPc6XxcvHXfTIl5/ces2026?node-id=9-229
+
+Existing Design file, Page 1, editable nodes, six screen states:
+9:240 Korean text / ready
+9:436 2D printing progress
+9:630 demo complete
+9:823 direct Unicode or HEX input
+9:955 USB port connection
+9:1088 one-cell completion / manual paper alignment
+
+Node 9:229 contains these six screens, flow arrows and the real data path.
+Controls use the Simple Design System button/textarea/input components.
+Typography: Noto Sans KR. Runtime font is bundled locally under OFL.
+Braille dots are six Boolean-dot component instances in Figma and vectors in the app.
+The paper preview preserves the A4 aspect ratio. It represents the readable face.
+
+The wireflow is an editable screen/arrow diagram, not a click-through prototype.
+The running React UI adds working zoom, speed, scope, save and reset controls.
+No Zoo API, paid CAD generation or external AI service is used at runtime.

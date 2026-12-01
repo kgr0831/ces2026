@@ -1,0 +1,226 @@
+{
+  "02_head_no_envelopes.png": {
+    "source_pixels": [
+      1800,
+      1200
+    ],
+    "viewbox": [
+      600.84,
+      232.0,
+      495.32000000000005,
+      678.0
+    ],
+    "operation": "SVG viewport only; original CAD PNG is unchanged",
+    "head_focus": true
+  },
+  "03_top.png": {
+    "source_pixels": [
+      1800,
+      1200
+    ],
+    "viewbox": [
+      564.76,
+      485.76,
+      496.48,
+      230.51999999999998
+    ],
+    "operation": "SVG viewport only; original CAD PNG is unchanged",
+    "head_focus": true
+  },
+  "24_lower_guide_close.png": {
+    "source_pixels": [
+      1800,
+      1200
+    ],
+    "viewbox": [
+      476.5,
+      91.8,
+      847.0,
+      1016.4000000000001
+    ],
+    "operation": "SVG viewport only; original CAD PNG is unchanged",
+    "head_focus": false
+  },
+  "06_six_punches.png": {
+    "source_pixels": [
+      1800,
+      1200
+    ],
+    "viewbox": [
+      790.0,
+      44.0,
+      220.0,
+      1144.0
+    ],
+    "operation": "SVG viewport only; original CAD PNG is unchanged",
+    "head_focus": false
+  },
+  "12_removable_keeper.png": {
+    "source_pixels": [
+      1800,
+      1200
+    ],
+    "viewbox": [
+      343.35,
+      289.25,
+      1136.3000000000002,
+      610.5
+    ],
+    "operation": "SVG viewport only; original CAD PNG is unchanged",
+    "head_focus": false
+  },
+  "15_top_levers.png": {
+    "source_pixels": [
+      1800,
+      1200
+    ],
+    "viewbox": [
+      604.84,
+      267.0,
+      437.32000000000005,
+      565.0
+    ],
+    "operation": "SVG viewport only; original CAD PNG is unchanged",
+    "head_focus": true
+  },
+  "16_top_punches.png": {
+    "source_pixels": [
+      1800,
+      1200
+    ],
+    "viewbox": [
+      608.16,
+      217.0,
+      432.67999999999995,
+      628.65
+    ],
+    "operation": "SVG viewport only; original CAD PNG is unchanged",
+    "head_focus": true
+  },
+  "17_middle_punches.png": {
+    "source_pixels": [
+      1800,
+      1200
+    ],
+    "viewbox": [
+      608.16,
+      217.0,
+      432.67999999999995,
+      628.65
+    ],
+    "operation": "SVG viewport only; original CAD PNG is unchanged",
+    "head_focus": true
+  },
+  "18_lower_punches.png": {
+    "source_pixels": [
+      1800,
+      1200
+    ],
+    "viewbox": [
+      587.64,
+      217.0,
+      454.7199999999999,
+      628.65
+    ],
+    "operation": "SVG viewport only; original CAD PNG is unchanged",
+    "head_focus": true
+  },
+  "19_lower_guide.png": {
+    "source_pixels": [
+      1800,
+      1200
+    ],
+    "viewbox": [
+      587.64,
+      217.0,
+      454.7199999999999,
+      628.65
+    ],
+    "operation": "SVG viewport only; original CAD PNG is unchanged",
+    "head_focus": true
+  },
+  "20_bed_and_rails.png": {
+    "source_pixels": [
+      1800,
+      1200
+    ],
+    "viewbox": [
+      605.48,
+      252.26,
+      428.03999999999996,
+      654.27
+    ],
+    "operation": "SVG viewport only; original CAD PNG is unchanged",
+    "head_focus": true
+  },
+  "23_counterbalance.png": {
+    "source_pixels": [
+      1800,
+      1200
+    ],
+    "viewbox": [
+      349.35,
+      145.75,
+      1136.3000000000002,
+      907.5
+    ],
+    "operation": "SVG viewport only; original CAD PNG is unchanged",
+    "head_focus": false
+  },
+  "27_toggle_closed_close.png": {
+    "source_pixels": [
+      1800,
+      1200
+    ],
+    "viewbox": [
+      453.4,
+      9.649999999999999,
+      893.1999999999999,
+      1129.6999999999998
+    ],
+    "operation": "SVG viewport only; original CAD PNG is unchanged",
+    "head_focus": false
+  },
+  "28_toggle_open_close.png": {
+    "source_pixels": [
+      1800,
+      1200
+    ],
+    "viewbox": [
+      447.9,
+      11.899999999999999,
+      904.1999999999999,
+      1124.1999999999998
+    ],
+    "operation": "SVG viewport only; original CAD PNG is unchanged",
+    "head_focus": false
+  },
+  "21_carrier_and_lower_link.png": {
+    "source_pixels": [
+      1800,
+      1200
+    ],
+    "viewbox": [
+      600.84,
+      252.26,
+      495.32000000000005,
+      654.27
+    ],
+    "operation": "SVG viewport only; original CAD PNG is unchanged",
+    "head_focus": true
+  },
+  "22_bridge_and_upper_link.png": {
+    "source_pixels": [
+      1800,
+      1200
+    ],
+    "viewbox": [
+      600.84,
+      232.0,
+      495.32000000000005,
+      678.0
+    ],
+    "operation": "SVG viewport only; original CAD PNG is unchanged",
+    "head_focus": true
+  }
+}

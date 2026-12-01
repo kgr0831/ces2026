@@ -1,0 +1,30 @@
+Uno Rev B - 부분 조립품과 맞춤 시험용 CAD
+
+이 폴더는 프린터 전체 제작 승인본이 아닙니다.
+Arduino 공식 Uno Rev3e Eagle 파일의 외곽·구멍·핀 XY를 사용했습니다.
+실제 Uno 보유·보드 버전·보드 두께·와셔·너트·출력 공차는 아직 확인 전입니다.
+PCB의 USB 잭·DC 잭·IC·작은 부품·납땜 다리는 3D 모델에서 생략했습니다.
+그 부분의 실물 간섭은 모델 검사 범위에 포함되지 않습니다.
+
+uno_mount_fit_check.FCStd : 수정 가능한 부분 조립품.
+uno_mount_fit_check.step : 교환용.
+fit_coupon.FCStd / .step : C01 맞춤 시험편.
+FIT_CHECK_STL : S01 3개, F01 3개, C01 1개를 보유 PLA로 출력.
+views : 실제 CAD 모델에서 뽑은 단계별 이미지.
+verification.json : 모델 유효성·간섭 검사·미확인 항목.
+official_uno_geometry.json : Arduino 원본에서 읽은 실제 좌표.
+
+CAD 모델 생성과 MCP는 이 PC 안에서 실행했습니다. 유료 CAD API 사용 없음.
+Arduino 원본 하드웨어 라이선스: CC BY-SA 4.0.
+https://docs.arduino.cc/hardware/uno-rev3/
+이 모델에서 유래한 PCB 형상과 좌표 파일도 CC BY-SA 4.0으로 제공합니다.
+Arduino 원본은 tmp/source/arduino/cad/A000066-cad-files 안에 보관했습니다.
+
+프린터 전체 CAD를 확정하기 위해 남은 정보:
+- TAU 납품품 몸통/고정구멍/포크/스트로크: 판매처 자료끼리 충돌.
+- 학교 롤러 2개의 치수와 축 결합 방식.
+- IRF520 실제 보드와 5V 구동 시 전압강하·전류·열 시험.
+- 펀치/다이 성형·복귀와 다이 해제 기구 검증.
+
+추가 부품 구매 없이 진행한다는 사용자 조건은 유지합니다.
+확인 실패를 새 부품이 있는 것으로 가정해 해결하지 않습니다.

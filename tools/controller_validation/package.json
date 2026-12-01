@@ -1,0 +1,7 @@
+{
+  "name": "ces2026-uno-precheck-validation",
+  "private": true,
+  "type": "module",
+  "description": "Local AVR execution checks; no hosted simulation service",
+  "dependencies": {"avr8js": "0.21.1"}
+}

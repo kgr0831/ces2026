@@ -1,0 +1,221 @@
+{
+  "actual_physical_test": false,
+  "fixture_release": "Conditional fit-check prototype. Confirm actual Uno, fasteners, print fit and stock thickness first.",
+  "printer_assembly_complete": false,
+  "free_local_cad": true,
+  "hosted_api_used": false,
+  "official_board_holes_mm": [
+    [
+      66.04,
+      35.56,
+      3.2
+    ],
+    [
+      66.04,
+      7.62,
+      3.2
+    ],
+    [
+      15.24,
+      50.8,
+      3.2
+    ],
+    [
+      13.97,
+      2.54,
+      3.2
+    ]
+  ],
+  "mounts_on_base_mm": [
+    [
+      78.04,
+      47.56
+    ],
+    [
+      78.04,
+      19.62
+    ],
+    [
+      25.97,
+      14.54
+    ]
+  ],
+  "base_mm": [
+    100,
+    80,
+    6
+  ],
+  "base_volume_mm3": 47836.574350160256,
+  "valid_shapes": true,
+  "objects": [
+    {
+      "name": "B01_Plywood100x80x6",
+      "solids": 1,
+      "volume_mm3": 47836.574350160256
+    },
+    {
+      "name": "F01_Foot",
+      "solids": 1,
+      "volume_mm3": 770.2714691342416
+    },
+    {
+      "name": "N01_M3Nut",
+      "solids": 1,
+      "volume_mm3": 45.908843985365294
+    },
+    {
+      "name": "S01_Spacer",
+      "solids": 1,
+      "volume_mm3": 95.97565556716819
+    },
+    {
+      "name": "W01_M3Washer",
+      "solids": 1,
+      "volume_mm3": 15.22101640664255
+    },
+    {
+      "name": "A01_M3x20SocketBolt",
+      "solids": 1,
+      "volume_mm3": 207.2338939662064
+    },
+    {
+      "name": "F02_Foot",
+      "solids": 1,
+      "volume_mm3": 770.2714691342417
+    },
+    {
+      "name": "N02_M3Nut",
+      "solids": 1,
+      "volume_mm3": 45.90884398536538
+    },
+    {
+      "name": "S02_Spacer",
+      "solids": 1,
+      "volume_mm3": 95.97565556716818
+    },
+    {
+      "name": "W02_M3Washer",
+      "solids": 1,
+      "volume_mm3": 15.221016406642553
+    },
+    {
+      "name": "A02_M3x20SocketBolt",
+      "solids": 1,
+      "volume_mm3": 207.23389396620632
+    },
+    {
+      "name": "F03_Foot",
+      "solids": 1,
+      "volume_mm3": 770.2714691342417
+    },
+    {
+      "name": "N03_M3Nut",
+      "solids": 1,
+      "volume_mm3": 45.90884398536537
+    },
+    {
+      "name": "S03_Spacer",
+      "solids": 1,
+      "volume_mm3": 95.97565556716816
+    },
+    {
+      "name": "W03_M3Washer",
+      "solids": 1,
+      "volume_mm3": 15.221016406642548
+    },
+    {
+      "name": "A03_M3x20SocketBolt",
+      "solids": 1,
+      "volume_mm3": 207.23389396620635
+    },
+    {
+      "name": "U01_OfficialUnoPCB",
+      "solids": 1,
+      "volume_mm3": 5725.24134034789
+    },
+    {
+      "name": "U01_Header_IOL",
+      "solids": 1,
+      "volume_mm3": 395.1888000000005
+    },
+    {
+      "name": "U01_Header_IOH",
+      "solids": 1,
+      "volume_mm3": 493.9860000000007
+    },
+    {
+      "name": "U01_Header_AD",
+      "solids": 1,
+      "volume_mm3": 296.39160000000004
+    },
+    {
+      "name": "U01_Header_POWER",
+      "solids": 1,
+      "volume_mm3": 395.1887999999999
+    }
+  ],
+  "unintended_intersections_mm3": [],
+  "coupon_holes_mm": [
+    {
+      "x": 8,
+      "y": 8,
+      "diameter": 2.0
+    },
+    {
+      "x": 21,
+      "y": 8,
+      "diameter": 2.1
+    },
+    {
+      "x": 34,
+      "y": 8,
+      "diameter": 2.2
+    },
+    {
+      "x": 47,
+      "y": 8,
+      "diameter": 2.3
+    },
+    {
+      "x": 8,
+      "y": 24,
+      "diameter": 3.0
+    },
+    {
+      "x": 21,
+      "y": 24,
+      "diameter": 3.2
+    },
+    {
+      "x": 34,
+      "y": 24,
+      "diameter": 3.4
+    },
+    {
+      "x": 47,
+      "y": 24,
+      "diameter": 3.6
+    }
+  ],
+  "coupon_pegs_mm": [
+    {
+      "x": 61,
+      "y": 17.5,
+      "diameter": 7.8,
+      "height": 12
+    },
+    {
+      "x": 73,
+      "y": 17.5,
+      "diameter": 8.0,
+      "height": 12
+    }
+  ],
+  "remaining_interfaces": [
+    "Actual roller dimensions",
+    "TAU drawing variant and mounting thread depth",
+    "IRF520 board revision and 5V gate test",
+    "Punch/die force and recovery",
+    "Die lift/release mechanism"
+  ]
+}

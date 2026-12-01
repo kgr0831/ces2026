@@ -1,0 +1,21 @@
+﻿pin,role,status,precheck_output
+D0,USB serial RX,Reserved for serial,False
+D1,USB serial TX,Reserved for serial,False
+D2,Q1 / dot 1,RevB net; actual actuation unqualified,True
+D3,Q2 / dot 2,RevB net; actual actuation unqualified,True
+D4,Q3 / dot 3,RevB net; actual actuation unqualified,True
+D5,Q4 / dot 4,RevB net; actual actuation unqualified,True
+D6,Q5 / dot 5,RevB net; actual actuation unqualified,True
+D7,Q6 / dot 6,RevB net; actual actuation unqualified,True
+D8,ULN2003 IN1,RevB net; actual feed unqualified,True
+D9,ULN2003 IN2,RevB net; actual feed unqualified,True
+D10,ULN2003 IN3,RevB net; actual feed unqualified,True
+D11,ULN2003 IN4,RevB net; actual feed unqualified,True
+D12,STOP/abort input reservation,No contact installed or assumed,False
+D13,Onboard LED / unused for actuation,Avoid actuator connection; bootloader activity excluded,False
+A0,HOME input reservation,No detector installed or assumed,False
+A1,DIE_OPEN input reservation,No detector installed or assumed,False
+A2,Q7 die-close output reservation,Use order spare set only after mechanical/electrical qualification,True
+A3,Q8 die-open output reservation,Use order spare set only after mechanical/electrical qualification,True
+A4,DIE_CLOSED input reservation,No detector installed or assumed,False
+A5,Unassigned,No extra sensor function assumed,False

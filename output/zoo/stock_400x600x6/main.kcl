@@ -1,0 +1,18 @@
+@settings(kclVersion = 3.0, defaultLengthUnit = mm)
+
+// Purchased stock only: order line 31, plywood 400 x 600 x 6 mm.
+// Nominal order dimensions; actual thickness and size remain unmeasured.
+// This is NOT a finished printer base or a drilling template.
+stockWidth = 400mm
+stockLength = 600mm
+stockThickness = 6mm
+
+stockOutline = sketch(on = XY) {
+  bottom = line(start = [0mm, 0mm], end = [stockWidth, 0mm])
+  right = line(start = [stockWidth, 0mm], end = [stockWidth, stockLength])
+  top = line(start = [stockWidth, stockLength], end = [0mm, stockLength])
+  left = line(start = [0mm, stockLength], end = [0mm, 0mm])
+}
+
+stockRegion = region(segments = [stockOutline.bottom, stockOutline.right])
+plywoodStock = extrude(stockRegion, length = stockThickness)

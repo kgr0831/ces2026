@@ -1,0 +1,7720 @@
+{
+  "native": "head_fastened_revD.FCStd",
+  "drawings": [
+    {
+      "file": "00_head.svg",
+      "camera_direction": [
+        1,
+        -1,
+        1
+      ],
+      "note": "Full proposed head, base and feet omitted. No actuators/rollers modeled.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "J01_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K01_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H01_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S01_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J02_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K02_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H02_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S02_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J03_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K03_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H03_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S03_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J04_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K04_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H04_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S04_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J05_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K05_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H05_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S05_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J06_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K06_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H06_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S06_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "F00_IntegralSupportProposal",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G01_LowerGuide",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G02_BedAndPrintedSlideRails",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G03_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G04_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G05_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G06_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "D01_MovingDieCarrier",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "F01_ToggleBridgeAndStops",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "T01_UpperToggleLink",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "T02_LowerToggleLink",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TS_A_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TS_B_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TS_K_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W01_RockerAndEmptyWeightCup",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W01_CupCover",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W01_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W02_RockerAndEmptyWeightCup",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W02_CupCover",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W02_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P2_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P3_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P3_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P3_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P3_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K3_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K3_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K3_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K4_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K4_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K4_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P5_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P5_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P5_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P5_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K5_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K5_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K5_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P6_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P6_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P6_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P6_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K6_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K6_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K6_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G3_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G3_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G3_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G4_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G4_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G4_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1A_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1A_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1A_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1B_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1B_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1B_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2A_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2A_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2A_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2B_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2B_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2B_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TK_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TK_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TK_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TK_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.5
+    },
+    {
+      "file": "01_fasteners.svg",
+      "camera_direction": [
+        0,
+        -1,
+        0.7
+      ],
+      "note": "Actual nominal hardware BReps, rigidly reoriented for identification. Length is measured below the head.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "P4_Bolt",
+          "shift": null,
+          "clip": null,
+          "catalog_reorientation": {
+            "from_point": [
+              24.370508075688775,
+              5.731604390859822,
+              -24.0
+            ],
+            "to_point": [
+              0,
+              0,
+              20
+            ],
+            "target_axis": [
+              0,
+              0,
+              -1
+            ]
+          }
+        },
+        {
+          "name": "K4_Bolt",
+          "shift": null,
+          "clip": null,
+          "catalog_reorientation": {
+            "from_point": [
+              12.726279441628826,
+              7.9,
+              -18.5
+            ],
+            "to_point": [
+              14,
+              0,
+              20
+            ],
+            "target_axis": [
+              0,
+              0,
+              -1
+            ]
+          }
+        },
+        {
+          "name": "P4_Nut",
+          "shift": null,
+          "clip": null,
+          "catalog_reorientation": {
+            "from_point": [
+              16.670508075688772,
+              19.06839560914018,
+              -24.0
+            ],
+            "to_point": [
+              29,
+              0,
+              12
+            ],
+            "target_axis": [
+              0,
+              0,
+              -1
+            ]
+          }
+        },
+        {
+          "name": "P4_WasherHead",
+          "shift": null,
+          "clip": null,
+          "catalog_reorientation": {
+            "from_point": [
+              24.370508075688775,
+              5.731604390859822,
+              -24.0
+            ],
+            "to_point": [
+              43,
+              0,
+              12
+            ],
+            "target_axis": [
+              0,
+              0,
+              -1
+            ]
+          }
+        }
+      ],
+      "arrows": [],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.02
+    },
+    {
+      "file": "02_sleeve.svg",
+      "camera_direction": [
+        1,
+        -1,
+        1
+      ],
+      "note": "",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "J04_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S04_PivotSleeve",
+          "shift": [
+            8,
+            -13.8564,
+            0
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [
+        [
+          [
+            32.25,
+            -6.5,
+            -24
+          ],
+          [
+            25.25,
+            5.6,
+            -24
+          ]
+        ]
+      ],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.02
+    },
+    {
+      "file": "03_pivot.svg",
+      "camera_direction": [
+        1,
+        -2,
+        1.2
+      ],
+      "note": "Actual pivot detail, frame/lever cropped to shown XYZ box. Bolt/washer/nut exploded.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "F00_IntegralSupportProposal",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": [
+            8,
+            -1,
+            -40,
+            34,
+            29,
+            -18
+          ]
+        },
+        {
+          "name": "J04_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": [
+            8,
+            -1,
+            -32,
+            34,
+            29,
+            -18
+          ]
+        },
+        {
+          "name": "S04_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_Bolt",
+          "shift": [
+            4.0,
+            -6.92820323027551,
+            -0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_Nut",
+          "shift": [
+            -4.0,
+            6.92820323027551,
+            0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_WasherHead",
+          "shift": [
+            2.0,
+            -3.464101615137755,
+            -0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_WasherNut",
+          "shift": [
+            -2.0,
+            3.464101615137755,
+            0.0
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [
+        [
+          [
+            28.870508075688775,
+            -2.0626242432001263,
+            -24.0
+          ],
+          [
+            24.370508075688775,
+            5.731604390859822,
+            -24.0
+          ]
+        ]
+      ],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.01
+    },
+    {
+      "file": "04_keeper.svg",
+      "camera_direction": [
+        1,
+        -1,
+        1
+      ],
+      "note": "Rod upper shaft omitted; keeper raised9, bolt15, washer12 and nut lowered5mm.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "J04_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": [
+            3,
+            -2,
+            -32,
+            29,
+            24,
+            -17
+          ]
+        },
+        {
+          "name": "H04_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": [
+            0,
+            -2,
+            -32,
+            9,
+            7,
+            -13
+          ]
+        },
+        {
+          "name": "K04_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            9
+          ],
+          "clip": null
+        },
+        {
+          "name": "K4_Bolt",
+          "shift": [
+            0,
+            0,
+            15
+          ],
+          "clip": null
+        },
+        {
+          "name": "K4_WasherHead",
+          "shift": [
+            0,
+            0,
+            12
+          ],
+          "clip": null
+        },
+        {
+          "name": "K4_Nut",
+          "shift": [
+            0,
+            0,
+            -5
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [
+        [
+          [
+            12.73,
+            7.9,
+            -6
+          ],
+          [
+            12.73,
+            7.9,
+            -17
+          ]
+        ],
+        [
+          [
+            12.73,
+            7.9,
+            -32
+          ],
+          [
+            12.73,
+            7.9,
+            -27
+          ]
+        ]
+      ],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.02
+    },
+    {
+      "file": "05_nut_fork.svg",
+      "camera_direction": [
+        1,
+        -2,
+        -0.6
+      ],
+      "note": "Underside view. Low-load loading tool is removed after engaging the bolt; no printed wrench torque claim.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "J04_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": [
+            3,
+            -2,
+            -40,
+            44,
+            35,
+            -17
+          ]
+        },
+        {
+          "name": "K4_Nut",
+          "shift": [
+            0,
+            0,
+            -0.2
+          ],
+          "clip": null
+        },
+        {
+          "name": "PLA nut fork",
+          "shift": null,
+          "clip": null
+        }
+      ],
+      "arrows": [],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.02
+    },
+    {
+      "file": "05b_fork_only.svg",
+      "camera_direction": [
+        1,
+        -1,
+        1
+      ],
+      "note": "Nut resting on loading fork, lever hidden to reveal placement. Tool shape is the saved fit-check BRep.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "K4_Nut",
+          "shift": [
+            0,
+            0,
+            -0.2
+          ],
+          "clip": null
+        },
+        {
+          "name": "PLA nut fork",
+          "shift": null,
+          "clip": null
+        }
+      ],
+      "arrows": [],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.0
+    },
+    {
+      "file": "06_row1.svg",
+      "camera_direction": [
+        1,
+        -1,
+        0.6
+      ],
+      "note": "Stage after installing rows1 through1; guides, actuator interfaces and base omitted.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "F00_IntegralSupportProposal",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J01_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S01_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H01_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K01_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J04_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S04_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H04_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K04_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K4_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K4_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K4_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.11
+    },
+    {
+      "file": "06_row2.svg",
+      "camera_direction": [
+        1,
+        -1,
+        0.6
+      ],
+      "note": "Stage after installing rows1 through2; guides, actuator interfaces and base omitted.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "F00_IntegralSupportProposal",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J01_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S01_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H01_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K01_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J02_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S02_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H02_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K02_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P2_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J04_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S04_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H04_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K04_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K4_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K4_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K4_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J05_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S05_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H05_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K05_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P5_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P5_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P5_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P5_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K5_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K5_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K5_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.17
+    },
+    {
+      "file": "06_row3.svg",
+      "camera_direction": [
+        1,
+        -1,
+        0.6
+      ],
+      "note": "Stage after installing rows1 through3; guides, actuator interfaces and base omitted.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "F00_IntegralSupportProposal",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J01_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S01_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H01_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K01_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J02_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S02_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H02_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K02_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P2_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J03_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S03_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H03_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K03_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P3_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P3_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P3_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P3_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K3_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K3_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K3_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J04_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S04_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H04_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K04_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K4_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K4_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K4_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J05_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S05_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H05_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K05_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P5_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P5_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P5_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P5_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K5_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K5_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K5_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J06_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S06_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H06_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K06_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P6_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P6_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P6_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P6_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K6_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K6_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K6_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.25
+    },
+    {
+      "file": "07_guide_corner.svg",
+      "camera_direction": [
+        1,
+        -1,
+        0.65
+      ],
+      "note": "One real guide corner, cropped. Lower guide+8, spacer+14, bed+24mm; final bolt shown beside stack.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "F00_IntegralSupportProposal",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": [
+            10,
+            -46,
+            -26,
+            26,
+            -30,
+            7
+          ]
+        },
+        {
+          "name": "G01_LowerGuide",
+          "shift": [
+            0,
+            0,
+            8
+          ],
+          "clip": [
+            10,
+            -46,
+            -26,
+            26,
+            -30,
+            7
+          ]
+        },
+        {
+          "name": "G05_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            14
+          ],
+          "clip": null
+        },
+        {
+          "name": "G02_BedAndPrintedSlideRails",
+          "shift": [
+            0,
+            0,
+            24
+          ],
+          "clip": [
+            10,
+            -46,
+            -26,
+            26,
+            -30,
+            7
+          ]
+        },
+        {
+          "name": "G3_Bolt",
+          "shift": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G3_Nut",
+          "shift": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G3_WasherHead",
+          "shift": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [
+        [
+          [
+            21,
+            -38,
+            24
+          ],
+          [
+            21,
+            -38,
+            7
+          ]
+        ]
+      ],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.02
+    },
+    {
+      "file": "08_guides.svg",
+      "camera_direction": [
+        1,
+        -1,
+        1
+      ],
+      "note": "Upper bed lifted17mm. Four7mm spacers rest on lower guide. Actual outer dimensions50x96.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "G01_LowerGuide",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G03_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G04_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G05_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G06_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G02_BedAndPrintedSlideRails",
+          "shift": [
+            0,
+            0,
+            17
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [
+        [
+          [
+            0,
+            -40,
+            16
+          ],
+          [
+            0,
+            -40,
+            0
+          ]
+        ]
+      ],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.03
+    },
+    {
+      "file": "09_weight.svg",
+      "camera_direction": [
+        1,
+        -1,
+        1.1
+      ],
+      "note": "Empty weight cup. Nuts go through outside windows before cover bolts. No arbitrary payload quantity.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "W01_RockerAndEmptyWeightCup",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W01_CupCover",
+          "shift": [
+            0,
+            0,
+            16
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1A_Bolt",
+          "shift": [
+            0,
+            0,
+            22
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1A_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1A_WasherHead",
+          "shift": [
+            0,
+            0,
+            19
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1B_Bolt",
+          "shift": [
+            0,
+            0,
+            22
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1B_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1B_WasherHead",
+          "shift": [
+            0,
+            0,
+            19
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [
+        [
+          [
+            73,
+            -38,
+            29.5
+          ],
+          [
+            73,
+            -32,
+            29.5
+          ]
+        ],
+        [
+          [
+            73,
+            -10,
+            29.5
+          ],
+          [
+            73,
+            -16,
+            29.5
+          ]
+        ]
+      ],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.03
+    },
+    {
+      "file": "10_balance_pivot.svg",
+      "camera_direction": [
+        1,
+        -2,
+        1
+      ],
+      "note": "Real counterbalance pivot detail. Unit2 has reversed bolt direction so both heads face outside.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "G02_BedAndPrintedSlideRails",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": [
+            23,
+            -34,
+            -3,
+            44,
+            -14,
+            19
+          ]
+        },
+        {
+          "name": "W01_RockerAndEmptyWeightCup",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": [
+            22,
+            -34,
+            -1,
+            44,
+            -14,
+            19
+          ]
+        },
+        {
+          "name": "W01_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_Bolt",
+          "shift": [
+            -0.0,
+            -8.0,
+            -0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_Nut",
+          "shift": [
+            0.0,
+            8.0,
+            0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_WasherHead",
+          "shift": [
+            -0.0,
+            -4.0,
+            -0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_WasherNut",
+          "shift": [
+            0.0,
+            4.0,
+            0.0
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.02
+    },
+    {
+      "file": "10b_balance_pivot2.svg",
+      "camera_direction": [
+        1,
+        2,
+        1
+      ],
+      "note": "Opposite side, real unit2 BReps and reversed M3x20 direction. Frame/rocker cropped around the pivot.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "G02_BedAndPrintedSlideRails",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": [
+            23,
+            14,
+            -3,
+            44,
+            34,
+            19
+          ]
+        },
+        {
+          "name": "W02_RockerAndEmptyWeightCup",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": [
+            22,
+            14,
+            -1,
+            44,
+            34,
+            19
+          ]
+        },
+        {
+          "name": "W02_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_Bolt",
+          "shift": [
+            -0.0,
+            8.0,
+            -0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_Nut",
+          "shift": [
+            0.0,
+            -8.0,
+            0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_WasherHead",
+          "shift": [
+            -0.0,
+            4.0,
+            -0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_WasherNut",
+          "shift": [
+            0.0,
+            -4.0,
+            0.0
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.02
+    },
+    {
+      "file": "11_lower_toggle.svg",
+      "camera_direction": [
+        1,
+        -1,
+        0.7
+      ],
+      "note": "Standalone subassembly before installing on rails; bolt and two washers/nut exploded along real X axis.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "D01_MovingDieCarrier",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "T02_LowerToggleLink",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TS_B_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_Bolt",
+          "shift": [
+            10.000000000000002,
+            -0.0,
+            -0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_Nut",
+          "shift": [
+            -10.000000000000002,
+            0.0,
+            0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_WasherHead",
+          "shift": [
+            5.000000000000001,
+            -0.0,
+            -0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_WasherNut",
+          "shift": [
+            -5.000000000000001,
+            0.0,
+            0.0
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [
+        [
+          [
+            13.100000000000003,
+            0.0,
+            13.024009607687692
+          ],
+          [
+            3.100000000000001,
+            0.0,
+            13.024009607687692
+          ]
+        ]
+      ],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.03
+    },
+    {
+      "file": "12_upper_toggle.svg",
+      "camera_direction": [
+        1,
+        -1,
+        0.7
+      ],
+      "note": "Standalone subassembly before installing on rails; bolt and two washers/nut exploded along real X axis.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "F01_ToggleBridgeAndStops",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "T01_UpperToggleLink",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TS_A_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_Bolt",
+          "shift": [
+            10.000000000000002,
+            -0.0,
+            -0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_Nut",
+          "shift": [
+            -10.000000000000002,
+            0.0,
+            0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_WasherHead",
+          "shift": [
+            5.000000000000001,
+            -0.0,
+            -0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_WasherNut",
+          "shift": [
+            -5.000000000000001,
+            0.0,
+            0.0
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [
+        [
+          [
+            17.500000000000004,
+            0.0,
+            43.00000000000001
+          ],
+          [
+            7.500000000000002,
+            0.0,
+            43.00000000000001
+          ]
+        ]
+      ],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.01
+    },
+    {
+      "file": "13_knee.svg",
+      "camera_direction": [
+        1,
+        -1,
+        0.4
+      ],
+      "note": "Sleeve through both link eyes. Clamp contacts sleeve, not rotating link faces.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "T01_UpperToggleLink",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "T02_LowerToggleLink",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TS_K_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TK_Bolt",
+          "shift": [
+            10.000000000000002,
+            -0.0,
+            -0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TK_Nut",
+          "shift": [
+            -10.000000000000002,
+            0.0,
+            0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TK_WasherHead",
+          "shift": [
+            5.000000000000001,
+            -0.0,
+            -0.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TK_WasherNut",
+          "shift": [
+            -5.000000000000001,
+            0.0,
+            0.0
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.02
+    },
+    {
+      "file": "14_upper_complete.svg",
+      "camera_direction": [
+        1,
+        -1,
+        1
+      ],
+      "note": "Completed upper mechanism. Actual fasteners included; upper motor/coil drive interface unresolved.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "G01_LowerGuide",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G02_BedAndPrintedSlideRails",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G03_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G04_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G05_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G06_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "D01_MovingDieCarrier",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "F01_ToggleBridgeAndStops",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "T01_UpperToggleLink",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "T02_LowerToggleLink",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TS_A_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TS_B_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TS_K_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W01_RockerAndEmptyWeightCup",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W01_CupCover",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W01_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W02_RockerAndEmptyWeightCup",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W02_CupCover",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W02_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G3_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G3_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G3_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G4_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G4_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G4_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1A_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1A_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1A_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1B_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1B_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1B_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2A_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2A_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2A_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2B_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2B_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2B_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TK_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TK_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TK_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TK_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.23
+    },
+    {
+      "file": "15_foot.svg",
+      "camera_direction": [
+        1,
+        -1,
+        1.2
+      ],
+      "note": "",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "B01_CaptiveNutFoot15mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FT1_Nut",
+          "shift": [
+            0,
+            0,
+            7
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [
+        [
+          [
+            -140,
+            -100,
+            -135
+          ],
+          [
+            -140,
+            -100,
+            -141
+          ]
+        ]
+      ],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.0
+    },
+    {
+      "file": "16_base_foot.svg",
+      "camera_direction": [
+        1,
+        -1,
+        -0.2
+      ],
+      "note": "Corner of actual base only; bolt/washer exploded, nut already captive. Bottom screw-tip clearance1.5mm nominal.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "B00_ProposedBase380x220x6",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": [
+            -150,
+            -110,
+            -160,
+            -124,
+            -84,
+            -128
+          ]
+        },
+        {
+          "name": "B01_CaptiveNutFoot15mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FT1_Bolt",
+          "shift": [
+            -0.0,
+            -0.0,
+            8.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FT1_Nut",
+          "shift": [
+            0.0,
+            0.0,
+            -8.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FT1_WasherHead",
+          "shift": [
+            -0.0,
+            -0.0,
+            4.0
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.0
+    },
+    {
+      "file": "17_base_frame.svg",
+      "camera_direction": [
+        1,
+        -1,
+        0.7
+      ],
+      "note": "Frame-to-base detail cropped from real BReps. Through bolt, washer on each side, exposed nut accessible below.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "B00_ProposedBase380x220x6",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": [
+            -62,
+            -56,
+            -151,
+            -38,
+            -32,
+            -128
+          ]
+        },
+        {
+          "name": "F00_IntegralSupportProposal",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": [
+            -62,
+            -56,
+            -136,
+            -38,
+            -32,
+            -128
+          ]
+        },
+        {
+          "name": "FM1_Bolt",
+          "shift": [
+            -0.0,
+            -0.0,
+            8.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM1_Nut",
+          "shift": [
+            0.0,
+            0.0,
+            -8.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM1_WasherHead",
+          "shift": [
+            -0.0,
+            -0.0,
+            4.0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM1_WasherNut",
+          "shift": [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.01
+    },
+    {
+      "file": "18_base_top.svg",
+      "camera_direction": [
+        0,
+        0,
+        1
+      ],
+      "note": "Top view of proposed380x220 base. Eight existing geometry holes only; final feed/electronics holes not released.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "B00_ProposedBase380x220x6",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "B01_CaptiveNutFoot15mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "B02_CaptiveNutFoot15mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "B03_CaptiveNutFoot15mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "B04_CaptiveNutFoot15mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.02
+    },
+    {
+      "file": "19_full.svg",
+      "camera_direction": [
+        1,
+        -1,
+        0.75
+      ],
+      "note": "All169 nominal solids in final positions. Incomplete printer: actuators and feed excluded.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "B00_ProposedBase380x220x6",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "B01_CaptiveNutFoot15mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "B02_CaptiveNutFoot15mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "B03_CaptiveNutFoot15mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "B04_CaptiveNutFoot15mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J01_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K01_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H01_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S01_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J02_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K02_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H02_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S02_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J03_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K03_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H03_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S03_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J04_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K04_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H04_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S04_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J05_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K05_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H05_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S05_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "J06_Lever",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K06_RemovableKeeper",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "H06_LFormPunch",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "S06_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "F00_IntegralSupportProposal",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G01_LowerGuide",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G02_BedAndPrintedSlideRails",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G03_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G04_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G05_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G06_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "D01_MovingDieCarrier",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "F01_ToggleBridgeAndStops",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "T01_UpperToggleLink",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "T02_LowerToggleLink",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TS_A_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TS_B_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TS_K_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W01_RockerAndEmptyWeightCup",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W01_CupCover",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W01_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W02_RockerAndEmptyWeightCup",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W02_CupCover",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W02_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P1_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P2_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P3_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P3_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P3_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P3_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K3_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K3_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K3_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P4_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K4_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K4_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K4_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P5_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P5_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P5_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P5_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K5_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K5_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K5_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P6_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P6_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P6_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "P6_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K6_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K6_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "K6_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G3_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G3_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G3_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G4_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G4_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G4_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1A_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1A_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1A_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1B_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1B_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1B_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2A_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2A_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2A_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2B_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2B_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2B_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TK_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TK_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TK_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TK_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM1_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM2_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM3_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM3_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM3_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM3_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM4_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM4_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM4_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FM4_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FT1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FT1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FT1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FT2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FT2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FT2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FT3_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FT3_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FT3_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FT4_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FT4_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "FT4_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.69
+    },
+    {
+      "file": "21_carrier_insert.svg",
+      "camera_direction": [
+        1,
+        -1,
+        1
+      ],
+      "note": "Actual lower-link/carrier subassembly raised20mm on its verified vertical insertion path. Upper bridge absent.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "G01_LowerGuide",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G02_BedAndPrintedSlideRails",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G03_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G04_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G05_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G06_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W01_RockerAndEmptyWeightCup",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W01_CupCover",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W01_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W02_RockerAndEmptyWeightCup",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W02_CupCover",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W02_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G3_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G3_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G3_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G4_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G4_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G4_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1A_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1A_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1A_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1B_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1B_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1B_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2A_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2A_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2A_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2B_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2B_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2B_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "D01_MovingDieCarrier",
+          "shift": [
+            0,
+            0,
+            20
+          ],
+          "clip": null
+        },
+        {
+          "name": "T02_LowerToggleLink",
+          "shift": [
+            0,
+            0,
+            20
+          ],
+          "clip": null
+        },
+        {
+          "name": "TS_B_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            20
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_Bolt",
+          "shift": [
+            0,
+            0,
+            20
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_Nut",
+          "shift": [
+            0,
+            0,
+            20
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_WasherHead",
+          "shift": [
+            0,
+            0,
+            20
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_WasherNut",
+          "shift": [
+            0,
+            0,
+            20
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [
+        [
+          [
+            -18,
+            -15,
+            20.2
+          ],
+          [
+            -18,
+            -15,
+            0.2
+          ]
+        ]
+      ],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.19
+    },
+    {
+      "file": "22_bridge_insert.svg",
+      "camera_direction": [
+        1,
+        -1,
+        1
+      ],
+      "note": "Actual bridge/upper-link subassembly raised16mm on verified path. BR nuts preloaded; BR bolts and knee fasteners absent.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "G01_LowerGuide",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G02_BedAndPrintedSlideRails",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G03_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G04_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G05_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G06_GuideSpacer7mm",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W01_RockerAndEmptyWeightCup",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W01_CupCover",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W01_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W02_RockerAndEmptyWeightCup",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W02_CupCover",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "W02_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G3_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G3_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G3_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G4_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G4_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "G4_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW1_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1A_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1A_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1A_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1B_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1B_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC1B_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "CW2_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2A_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2A_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2A_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2B_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2B_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "WC2B_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR1_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "BR2_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "D01_MovingDieCarrier",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "T02_LowerToggleLink",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TS_B_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "TB_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null
+        },
+        {
+          "name": "F01_ToggleBridgeAndStops",
+          "shift": [
+            0,
+            0,
+            16
+          ],
+          "clip": null
+        },
+        {
+          "name": "T01_UpperToggleLink",
+          "shift": [
+            0,
+            0,
+            16
+          ],
+          "clip": null
+        },
+        {
+          "name": "TS_A_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            16
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_Bolt",
+          "shift": [
+            0,
+            0,
+            16
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_Nut",
+          "shift": [
+            0,
+            0,
+            16
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_WasherHead",
+          "shift": [
+            0,
+            0,
+            16
+          ],
+          "clip": null
+        },
+        {
+          "name": "TA_WasherNut",
+          "shift": [
+            0,
+            0,
+            16
+          ],
+          "clip": null
+        }
+      ],
+      "arrows": [
+        [
+          [
+            14,
+            -28,
+            66
+          ],
+          [
+            14,
+            -28,
+            50
+          ]
+        ]
+      ],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.22
+    },
+    {
+      "file": "23_closed.svg",
+      "camera_direction": [
+        1,
+        0,
+        0
+      ],
+      "note": "Side orthographic view, actual closed pose. Guides/balances hidden; no change of part scale.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "D01_MovingDieCarrier",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        },
+        {
+          "name": "F01_ToggleBridgeAndStops",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        },
+        {
+          "name": "T01_UpperToggleLink",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        },
+        {
+          "name": "T02_LowerToggleLink",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        },
+        {
+          "name": "TS_A_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        },
+        {
+          "name": "TS_B_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        },
+        {
+          "name": "TS_K_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        },
+        {
+          "name": "TA_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        },
+        {
+          "name": "TA_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        },
+        {
+          "name": "TA_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        },
+        {
+          "name": "TA_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        },
+        {
+          "name": "TB_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        },
+        {
+          "name": "TB_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        },
+        {
+          "name": "TB_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        },
+        {
+          "name": "TB_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        },
+        {
+          "name": "TK_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        },
+        {
+          "name": "TK_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        },
+        {
+          "name": "TK_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        },
+        {
+          "name": "TK_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": 0.6,
+            "die_z_shift_mm": 0.0
+          }
+        }
+      ],
+      "arrows": [],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.05
+    },
+    {
+      "file": "24_open.svg",
+      "camera_direction": [
+        1,
+        0,
+        0
+      ],
+      "note": "Same actual parts and camera in open pose. Guides/balances hidden. Parts retain true dimensions.",
+      "source_native": "head_fastened_revD.FCStd",
+      "items": [
+        {
+          "name": "D01_MovingDieCarrier",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        },
+        {
+          "name": "F01_ToggleBridgeAndStops",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        },
+        {
+          "name": "T01_UpperToggleLink",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        },
+        {
+          "name": "T02_LowerToggleLink",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        },
+        {
+          "name": "TS_A_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        },
+        {
+          "name": "TS_B_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        },
+        {
+          "name": "TS_K_PivotSleeve",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        },
+        {
+          "name": "TA_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        },
+        {
+          "name": "TA_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        },
+        {
+          "name": "TA_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        },
+        {
+          "name": "TA_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        },
+        {
+          "name": "TB_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        },
+        {
+          "name": "TB_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        },
+        {
+          "name": "TB_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        },
+        {
+          "name": "TB_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        },
+        {
+          "name": "TK_Bolt",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        },
+        {
+          "name": "TK_Nut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        },
+        {
+          "name": "TK_WasherHead",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        },
+        {
+          "name": "TK_WasherNut",
+          "shift": [
+            0,
+            0,
+            0
+          ],
+          "clip": null,
+          "pose": {
+            "knee_y_mm": -5,
+            "die_z_shift_mm": 1.6917191448504099
+          }
+        }
+      ],
+      "arrows": [],
+      "projection": "FreeCAD TechDraw projectToSVG, whole compound hidden-line removal",
+      "seconds": 0.06
+    }
+  ],
+  "count": 28,
+  "native_sha256": "8e2c7de748de6c57ccb923e30fbb9329bbd4dc11cba57ace6b87fdfe53b73e31",
+  "AI_image_generation": false,
+  "unknown_factory_parts_drawn": false,
+  "scope": "Actual BRep hidden-line projections; exploded positions/crops recorded; no manufacturing approval."
+}

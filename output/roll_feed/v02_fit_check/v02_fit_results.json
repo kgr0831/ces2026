@@ -1,0 +1,518 @@
+{
+  "files": {
+    "source": "head_layout_v02.step",
+    "source_sha256": "c8b29733d6da979c3bc96d25f0e7b51d5f70b23551221025b48e1d38dabcfc13",
+    "feed": "Braille_Roll_Feed.FCStd",
+    "feed_sha256": "08692173419cfc72bb1e9fdeb3b5b68c56787a764652849caf1da288ebaf4730"
+  },
+  "registration": {
+    "translation_mm": [
+      0,
+      0,
+      -60.0
+    ],
+    "rotation_deg": 0,
+    "station_centers_xy_mm": [
+      [
+        -1.2,
+        -2.4
+      ],
+      [
+        -1.2,
+        0.0
+      ],
+      [
+        -1.2,
+        2.4
+      ],
+      [
+        1.2,
+        -2.4
+      ],
+      [
+        1.2,
+        0.0
+      ],
+      [
+        1.2,
+        2.4
+      ]
+    ],
+    "raw_paper_Z_mm": [
+      60.0,
+      60.2
+    ],
+    "registered_paper_Z_mm": [
+      0.0,
+      0.1999999999999993
+    ],
+    "paper_motion": "-X",
+    "v02_strike": "-Z; dots below web"
+  },
+  "counts": {
+    "v02_solids_no_paper": 35,
+    "v02_printed_instances": 16,
+    "v02_reference_solids_no_paper": 19,
+    "feed_parts_or_compounds_including_base": 58,
+    "unknown_servo_envelopes": 2
+  },
+  "rest": {
+    "internal": [],
+    "replacement": [],
+    "servo_envelopes": [],
+    "nearest_replacement": {
+      "distance_mm": 8.0,
+      "pairs": [
+        [
+          "front_bracket",
+          "S1Plate"
+        ]
+      ]
+    },
+    "nearest_servo_envelope": {
+      "distance_mm": 12.0,
+      "pairs": [
+        [
+          "front_bracket",
+          "S1ServoSpace"
+        ]
+      ]
+    },
+    "retaining_legacy_head": {
+      "count_at_FCStd_object_level": 27,
+      "pairs_v02_vs_three_legacy_objects": [
+        [
+          "front_bracket",
+          "RevDMechanism",
+          512.0
+        ],
+        [
+          "front_slider_1",
+          "RevDMechanism",
+          25.67768
+        ],
+        [
+          "front_pin_REFERENCE_1",
+          "RevDMechanism",
+          8.14922
+        ],
+        [
+          "front_pin_REFERENCE_1",
+          "DieExitRelief",
+          2.35619
+        ],
+        [
+          "front_slider_2",
+          "RevDMechanism",
+          7.19447
+        ],
+        [
+          "front_pin_REFERENCE_2",
+          "RevDMechanism",
+          1.70879
+        ],
+        [
+          "front_pin_REFERENCE_2",
+          "DieExitRelief",
+          12.42815
+        ],
+        [
+          "front_slider_3",
+          "RevDMechanism",
+          140.94217
+        ],
+        [
+          "front_slider_3",
+          "RevDBed",
+          249.3058
+        ],
+        [
+          "front_pin_REFERENCE_3",
+          "RevDMechanism",
+          18.7626
+        ],
+        [
+          "front_pin_REFERENCE_3",
+          "DieExitRelief",
+          2.35619
+        ],
+        [
+          "back_bracket",
+          "RevDMechanism",
+          512.0
+        ],
+        [
+          "back_slider_1",
+          "DieExitRelief",
+          43.94794
+        ],
+        [
+          "back_pin_REFERENCE_1",
+          "DieExitRelief",
+          12.42815
+        ],
+        [
+          "back_slider_2",
+          "RevDMechanism",
+          36.9836
+        ],
+        [
+          "back_pin_REFERENCE_2",
+          "RevDMechanism",
+          13.59767
+        ],
+        [
+          "back_pin_REFERENCE_2",
+          "DieExitRelief",
+          2.35619
+        ],
+        [
+          "back_slider_3",
+          "RevDMechanism",
+          144.95353
+        ],
+        [
+          "back_slider_3",
+          "RevDBed",
+          249.3058
+        ],
+        [
+          "back_pin_REFERENCE_3",
+          "RevDMechanism",
+          9.86372
+        ],
+        [
+          "back_pin_REFERENCE_3",
+          "DieExitRelief",
+          9.78699
+        ],
+        [
+          "pin_guide",
+          "RevDMechanism",
+          857.2557
+        ],
+        [
+          "pin_guide",
+          "RevDBed",
+          2083.39477
+        ],
+        [
+          "pin_guide",
+          "DieExitRelief",
+          2549.35286
+        ],
+        [
+          "die_REFERENCE",
+          "RevDBed",
+          1383.45133
+        ],
+        [
+          "die_pedestal",
+          "RevDMechanism",
+          3990.41258
+        ],
+        [
+          "die_pedestal",
+          "RevDBed",
+          1194.72
+        ]
+      ]
+    }
+  },
+  "stroke": {
+    "channels": 6,
+    "samples_per_channel": 11,
+    "internal_clashes": [],
+    "feed_hardware_clashes": [],
+    "all_moving_members_continuous_AABB_clearance_lower_bound_mm": 5.2
+  },
+  "operating_cases": {
+    "probes": [
+      "blank_path_supply_32.0_rewind_32.0",
+      "blank_path_supply_32.0_rewind_55.4",
+      "blank_path_supply_55.4_rewind_32.0",
+      "blank_path_supply_55.4_rewind_55.4",
+      "full_supply",
+      "full_rewind",
+      "S1_arm_0deg",
+      "S1_arm_5deg",
+      "S1_arm_10deg",
+      "S1_arm_15deg",
+      "S1_arm_20deg",
+      "S1_arm_25deg",
+      "S1_arm_30deg",
+      "S2_arm_0deg",
+      "S2_arm_2.5deg",
+      "S2_arm_5deg",
+      "S2_arm_7.5deg",
+      "S2_arm_10deg",
+      "S2_arm_12.5deg",
+      "S2_arm_15deg"
+    ],
+    "head_overlaps": []
+  },
+  "downward_dots": {
+    "gauge": "Full six-dot cell, base diameter 1.6 mm, half-ellipsoids below Z=0; flat web; translations after a strike.",
+    "samples": [
+      {
+        "dot_height_mm": 0.4,
+        "cell_translation_X_mm": 0.0,
+        "clashes": []
+      },
+      {
+        "dot_height_mm": 0.4,
+        "cell_translation_X_mm": -0.25,
+        "clashes": [
+          {
+            "part": "die_REFERENCE",
+            "volume_mm3": 0.01873
+          }
+        ]
+      },
+      {
+        "dot_height_mm": 0.4,
+        "cell_translation_X_mm": -0.5,
+        "clashes": [
+          {
+            "part": "die_REFERENCE",
+            "volume_mm3": 0.4483
+          }
+        ]
+      },
+      {
+        "dot_height_mm": 0.4,
+        "cell_translation_X_mm": -6.2,
+        "clashes": [
+          {
+            "part": "die_REFERENCE",
+            "volume_mm3": 3.24916
+          }
+        ]
+      },
+      {
+        "dot_height_mm": 0.4,
+        "cell_translation_X_mm": -12.4,
+        "clashes": [
+          {
+            "part": "die_pedestal",
+            "volume_mm3": 2.99646
+          }
+        ]
+      },
+      {
+        "dot_height_mm": 0.4,
+        "cell_translation_X_mm": -43.4,
+        "clashes": [
+          {
+            "part": "ExitDeck",
+            "volume_mm3": 3.24916
+          }
+        ]
+      },
+      {
+        "dot_height_mm": 0.9,
+        "cell_translation_X_mm": 0.0,
+        "clashes": []
+      },
+      {
+        "dot_height_mm": 0.9,
+        "cell_translation_X_mm": -0.25,
+        "clashes": [
+          {
+            "part": "die_REFERENCE",
+            "volume_mm3": 0.04215
+          }
+        ]
+      },
+      {
+        "dot_height_mm": 0.9,
+        "cell_translation_X_mm": -0.5,
+        "clashes": [
+          {
+            "part": "die_REFERENCE",
+            "volume_mm3": 1.0072
+          }
+        ]
+      },
+      {
+        "dot_height_mm": 0.9,
+        "cell_translation_X_mm": -6.2,
+        "clashes": [
+          {
+            "part": "die_REFERENCE",
+            "volume_mm3": 7.3106
+          }
+        ]
+      },
+      {
+        "dot_height_mm": 0.9,
+        "cell_translation_X_mm": -12.4,
+        "clashes": [
+          {
+            "part": "die_pedestal",
+            "volume_mm3": 6.74204
+          }
+        ]
+      },
+      {
+        "dot_height_mm": 0.9,
+        "cell_translation_X_mm": -43.4,
+        "clashes": [
+          {
+            "part": "ExitDeck",
+            "volume_mm3": 7.3106
+          }
+        ]
+      }
+    ],
+    "guide_center_clearance_lower_meter_at_nip_mm": 4.941
+  },
+  "mount": {
+    "v02_feet_Z": -60.0,
+    "retained_base_top_Z": -135.0,
+    "support_gap_mm": 75.0,
+    "bracket_slots_center_xy_length_xy_mm": [
+      [
+        -38.0,
+        -71.0,
+        3.6,
+        9.0
+      ],
+      [
+        38.0,
+        -71.0,
+        3.6,
+        9.0
+      ],
+      [
+        -38.0,
+        -35.0,
+        3.6,
+        9.0
+      ],
+      [
+        38.0,
+        -35.0,
+        3.6,
+        9.0
+      ],
+      [
+        38.0,
+        71.0,
+        3.6,
+        9.0
+      ],
+      [
+        -38.0,
+        71.0,
+        3.6,
+        9.0
+      ],
+      [
+        38.0,
+        35.0,
+        3.6,
+        9.0
+      ],
+      [
+        -38.0,
+        35.0,
+        3.6,
+        9.0
+      ]
+    ]
+  },
+  "file_comparison": {
+    "bracket": {
+      "instances": [
+        "front_bracket",
+        "back_bracket"
+      ],
+      "standalone_STEP_matches": [
+        true,
+        true
+      ],
+      "STL_closed": true,
+      "STL_relative_volume_difference": 1.01e-06
+    },
+    "guide": {
+      "instances": [
+        "front_guide_1",
+        "front_guide_2",
+        "front_guide_3",
+        "back_guide_1",
+        "back_guide_2",
+        "back_guide_3"
+      ],
+      "standalone_STEP_matches": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "STL_closed": true,
+      "STL_relative_volume_difference": 5e-08
+    },
+    "pin_guide": {
+      "instances": [
+        "pin_guide"
+      ],
+      "standalone_STEP_matches": [
+        true
+      ],
+      "STL_closed": true,
+      "STL_relative_volume_difference": -1.5e-07
+    },
+    "die_pedestal": {
+      "instances": [
+        "die_pedestal"
+      ],
+      "standalone_STEP_matches": [
+        true
+      ],
+      "STL_closed": true,
+      "STL_relative_volume_difference": 8e-08
+    },
+    "slider_1": {
+      "instances": [
+        "front_slider_1",
+        "back_slider_1"
+      ],
+      "standalone_STEP_matches": [
+        true,
+        true
+      ],
+      "STL_closed": true,
+      "STL_relative_volume_difference": 5.4e-07
+    },
+    "slider_2": {
+      "instances": [
+        "front_slider_2",
+        "back_slider_2"
+      ],
+      "standalone_STEP_matches": [
+        true,
+        true
+      ],
+      "STL_closed": true,
+      "STL_relative_volume_difference": 7.7e-07
+    },
+    "slider_3": {
+      "instances": [
+        "front_slider_3",
+        "back_slider_3"
+      ],
+      "standalone_STEP_matches": [
+        true,
+        true
+      ],
+      "STL_closed": true,
+      "STL_relative_volume_difference": -1.8e-07
+    }
+  },
+  "additional_bracket_STEP_matches_front": true,
+  "threshold_mm3": 0.001,
+  "scope": "CAD geometry in the stated pose. No riser in supplied assembly. Actuator dimensions are reference envelopes. No physical measurements, compliance or deflection test."
+}

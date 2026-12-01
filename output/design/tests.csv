@@ -1,0 +1,10 @@
+﻿test_id,date,operator,PC_version,FW_version,paper_gsm,paper_thickness_mm,pulse_ms,step_per_mm,expected,actual,photo_or_trace,result,notes
+TC-01,,,,,,,,,,,,,
+TC-02,,,,,,,,,,,,,
+TC-03,,,,,,,,,,,,,
+TC-04,,,,,,,,,,,,,
+TC-05,,,,,,,,,,,,,
+TC-06,,,,,,,,,,,,,
+TC-07,,,,,,,,,,,,,
+TC-08,,,,,,,,,,,,,
+TC-09,,,,,,,,,,,,,

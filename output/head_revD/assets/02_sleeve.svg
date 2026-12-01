@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-9.020212119288448 5.627584538185172 84.34121576868924 41.26195126390535" width="1200" height="587" role="img">
+  <title>02_sleeve</title>
+  <rect x="-9.020212119288448" y="5.627584538185172" width="84.34121576868924" height="41.26195126390535" fill="white" />
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#087b9b" />
+    </marker>
+  </defs>
+  <g>
+    <g fill="none" stroke="rgb(0, 0, 0)" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="1.0" transform="scale(1, -1)">
+      <path id="1" d=" M 57.222 -31.6259 L 57.222 -31.2692 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="2" d=" M 57.222 -25.0939 L 57.222 -23.4609 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="3" d=" M 20.7714 -35.4391 L 22.9455 -30.7546 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="4" d=" M 15.329 -32.9133 L 17.503 -28.2288 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+    </g>
+    <g fill="none" stroke="rgb(0, 0, 0)" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="1.0" transform="scale(1, -1)">
+      <path d="M52.1867 -33.8566 A4 2.3094 0 0 1 56.0504 -33.2589" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="2" d=" M 52.1867 -33.8566 L 23.0397 -29.3475 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="3" d=" M 17.3895 -28.4734 L 2.92452 -26.2357 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M56.0504 -33.2589 A4 2.3094 0 0 1 57.222 -31.6259" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M1.20297 -25.6783 A4 2.3094 0 0 1 2.92452 -26.2357" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M52.1867 -25.6916 A4 2.3094 0 0 1 56.0504 -25.0939" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="7" d=" M 52.1867 -33.8566 L 52.1867 -25.6916 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M56.0504 -25.0939 A4 2.3094 0 0 1 57.222 -23.4609" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M57.222 -23.4609 A4 2.3094 0 0 1 54.2573 -21.2302" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M56.652 -26.282 A4 2.3094 0 0 1 57.222 -25.0939" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="11" d=" M 56.652 -31.181 L 56.652 -26.282 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="12" d=" M 52.1867 -25.6916 L 17.4134 -20.3122 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="13" d=" M 17.4134 -20.3122 L 17.4134 -22.4351 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="14" d=" M 10.6519 -21.3891 L 17.4134 -22.4351 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="15" d=" M 10.6519 -22.3689 L 10.6519 -21.3891 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="16" d=" M 10.6519 -22.3689 L 7.16287 -21.8291 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="17" d=" M 7.16287 -23.7887 L 7.16287 -21.8291 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="18" d=" M 7.16287 -23.7887 L 7.10525 -23.7798 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="19" d=" M 7.10525 -23.7798 L 7.10525 -21.8202 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="20" d=" M 7.10525 -21.8202 L 2.92452 -21.1734 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="21" d=" M 2.92452 -26.2357 L 2.92452 -21.1734 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M25.1891 -25.5976 A3.05 2.40546 -24.8961 0 0 25.0096 -26.4258" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M25.0096 -26.4258 A3.05 2.40546 -24.8961 0 0 19.4765 -23.8578" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M19.4765 -23.8578 A3.05 2.40546 -24.8961 0 0 25.1891 -25.5976" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M1.20297 -20.616 A4 2.3094 0 0 1 2.92452 -21.1734" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="26" d=" M 1.20297 -25.6783 L 1.20297 -20.616 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="27" d=" M 7.33732 -17.0744 L 12.4637 -17.8674 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="28" d=" M 18.5647 -17.8314 L 12.7225 -16.9276 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="29" d=" M 19.484 -15.8508 L 54.2573 -21.2302 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="30" d=" M 3.11127 -19.5143 L 1.20297 -20.616 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="31" d=" M 4.94975 -20.4124 L 4.80833 -20.4941 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="32" d=" M 4.94975 -20.4124 L 4.94975 -18.4528 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="33" d=" M 7.33732 -17.0744 L 4.94975 -18.4528 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="34" d=" M 19.484 -15.8508 L 17.4134 -20.3122 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="35" d=" M 64.5284 -32.3995 L 65.0978 -31.1726 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="36" d=" M 56.652 -31.181 L 64.5284 -32.3995 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="37" d=" M 65.0978 -31.1726 L 65.0978 -26.2736 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="38" d=" M 65.0978 -26.2736 L 57.222 -25.0552 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M63.2468 -29.5062 A1.7 1.34075 -24.8961 0 0 60.5839 -28.2703" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="40" d=" M 64.5284 -27.5005 L 65.0978 -26.2736 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="41" d=" M 56.652 -26.282 L 64.5284 -27.5005 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="42" d=" M 64.5284 -32.3995 L 64.5284 -27.5005 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M63.2727 -29.7557 A1.7 1.34075 -24.8961 0 0 63.1727 -30.2174" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M63.1727 -30.2174 A1.7 1.34075 -24.8961 0 0 60.0886 -28.7861" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M60.0886 -28.7861 A1.7 1.34075 -24.8961 0 0 63.2727 -29.7557" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="46" d=" M 17.4134 -21.8374 L 10.9107 -20.8314 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="47" d=" M 10.9107 -20.8314 L 10.6519 -21.3891 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="48" d=" M 7.16287 -21.8291 L 8.98026 -20.7798 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="49" d=" M 4.94975 -18.4528 L 8.98026 -20.7798 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="50" d=" M 12.4637 -18.4651 L 17.8816 -19.3033 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M15.7871 -21.2805 A1.7 0.981495 0 0 1 16.285 -20.5864" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M16.285 -20.5864 A1.7 0.981495 0 0 1 12.885 -20.5864" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M12.885 -20.5864 A1.7 0.981495 0 0 1 13.2485 -21.193" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M15.217 -21.4976 A1.7 0.981495 0 0 1 15.7871 -21.2805" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="55" d=" M 4.94975 -20.4124 L 7.2832 -21.7596 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="56" d=" M 3.11127 -19.5143 L 7.10525 -21.8202 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="57" d=" M 12.4637 -18.4651 L 12.4637 -17.4853 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="58" d=" M 12.7225 -16.9276 L 12.4637 -17.4853 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="59" d=" M 12.4637 -17.4853 L 18.3059 -18.3891 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M23.122 -29.94 A3 2.36603 -24.8961 0 0 22.9455 -30.7546" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M17.503 -28.2288 A3 2.36603 -24.8961 0 0 23.122 -29.94" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M20.948 -34.6245 A3 2.36603 -24.8961 0 0 20.7714 -35.4391" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M20.7714 -35.4391 A3 2.36603 -24.8961 0 0 15.329 -32.9133" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M15.329 -32.9133 A3 2.36603 -24.8961 0 0 20.948 -34.6245" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M19.6922 -34.4302 A1.7 1.34075 -24.8961 0 0 19.5922 -34.8918" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M19.5922 -34.8918 A1.7 1.34075 -24.8961 0 0 16.5082 -33.4605" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M16.5082 -33.4605 A1.7 1.34075 -24.8961 0 0 19.6922 -34.4302" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+    </g>
+  </g>
+  <line x1="18.2079996155536" y1="35.41553919774012" x2="21.814244199604993" y2="27.617996849880335" stroke="white" stroke-width="6" vector-effect="non-scaling-stroke" />
+  <line x1="18.2079996155536" y1="35.41553919774012" x2="21.814244199604993" y2="27.617996849880335" stroke="#087b9b" stroke-width="2.5" vector-effect="non-scaling-stroke" marker-end="url(#arrow)" />
+  <polyline points="19.445436482630058,31.230994220485524 60.982996968723626,13.054735765688136 73.63417933402701,13.054735765688136" fill="none" stroke="#5b6f7b" stroke-width=".8" vector-effect="non-scaling-stroke" />
+  <circle cx="19.445436482630058" cy="31.230994220485524" r="0.17571086618476925" fill="#15576e" stroke="white" stroke-width="0.08434121576868923" />
+  <text x="73.63417933402701" y="12.559592350521271" font-family="Arial, sans-serif" font-size="1.794493952525303" font-weight="bold" text-anchor="end" fill="#15576e" stroke="white" stroke-width="0.33736486307475694" paint-order="stroke">S04: 8.4</text>
+  <polyline points="45.96194077712559,26.5361388801511 5.317794561388722,41.11286262514378 -7.333387803914664,41.11286262514378" fill="none" stroke="#5b6f7b" stroke-width=".8" vector-effect="non-scaling-stroke" />
+  <circle cx="45.96194077712559" cy="26.5361388801511" r="0.17571086618476925" fill="#15576e" stroke="white" stroke-width="0.08434121576868923" />
+  <text x="-7.333387803914664" y="40.61771920997691" font-family="Arial, sans-serif" font-size="1.794493952525303" font-weight="bold" text-anchor="start" fill="#15576e" stroke="white" stroke-width="0.33736486307475694" paint-order="stroke">J04</text>
+</svg>

@@ -1,0 +1,42 @@
+import os
+import sys
+import json
+from pathlib import Path
+import FreeCAD as App
+import FreeCADGui as Gui
+from PySide import QtCore
+
+
+def start_project_bridge():
+    report_path = Path(r"C:\CES2026\output\freecad\startup_status.json")
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        addon = Path(App.getUserAppDataDir()) / "Mod" / "FreeCADMCP"
+        if not (addon / "InitGui.py").is_file():
+            addon = Path(os.environ["APPDATA"]) / "FreeCAD" / "v1-1" / "Mod" / "FreeCADMCP"
+        sys.path.insert(0, str(addon))
+        Gui.activateWorkbench("FreeCADMCPAddonWorkbench")
+        from rpc_server import rpc_server
+
+        settings = rpc_server.load_settings()
+        settings["remote_enabled"] = False
+        rpc_server.save_settings(settings)
+        message = rpc_server.start_rpc_server()
+        source = Path(r"C:\CES2026\output\freecad\stock_400x600x6.FCStd")
+        if source.is_file() and not App.listDocuments():
+            App.openDocument(str(source))
+            Gui.activeDocument().activeView().viewAxonometric()
+            Gui.activeDocument().activeView().fitAll()
+        report_path.write_text(json.dumps({
+            "ok": True, "rpc": message,
+            "user_app_data_dir": App.getUserAppDataDir(),
+            "freecad_version": App.Version(),
+            "hosted_api_used": False,
+        }, indent=2), encoding="utf-8")
+        App.Console.PrintMessage(message + "\n")
+    except Exception as error:
+        report_path.write_text(json.dumps({"ok": False, "error": str(error)}, indent=2), encoding="utf-8")
+        App.Console.PrintError(str(error) + "\n")
+
+
+QtCore.QTimer.singleShot(1500, start_project_bridge)

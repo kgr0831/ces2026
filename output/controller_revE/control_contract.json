@@ -1,0 +1,245 @@
+{
+  "revision": "E",
+  "status": "Engineering proposal; no actual runtime or assembly release",
+  "inventory_source": "Original order PDF; physical counts and dimensions unverified",
+  "spares_reassigned_conditionally": {
+    "TAU_12V": 2,
+    "IRF520": 2,
+    "1N5822": 2,
+    "10kOhm": 2
+  },
+  "counts_if_all_eight_channels_qualified": {
+    "TAU_used": 8,
+    "TAU_unassigned": 0,
+    "IRF520_used": 8,
+    "IRF520_unassigned": 0,
+    "1N5822_used": 8,
+    "1N5822_unassigned": 12,
+    "10kOhm_used": 8,
+    "10kOhm_unassigned": 12,
+    "28BYJ_used": 1,
+    "28BYJ_unassigned": 1,
+    "ULN2003_used": 1,
+    "ULN2003_unassigned": 1
+  },
+  "pins": [
+    {
+      "pin": "D0",
+      "role": "USB serial RX",
+      "status": "Reserved for serial",
+      "precheck_output": false
+    },
+    {
+      "pin": "D1",
+      "role": "USB serial TX",
+      "status": "Reserved for serial",
+      "precheck_output": false
+    },
+    {
+      "pin": "D2",
+      "role": "Q1 / dot 1",
+      "status": "RevB net; actual actuation unqualified",
+      "precheck_output": true
+    },
+    {
+      "pin": "D3",
+      "role": "Q2 / dot 2",
+      "status": "RevB net; actual actuation unqualified",
+      "precheck_output": true
+    },
+    {
+      "pin": "D4",
+      "role": "Q3 / dot 3",
+      "status": "RevB net; actual actuation unqualified",
+      "precheck_output": true
+    },
+    {
+      "pin": "D5",
+      "role": "Q4 / dot 4",
+      "status": "RevB net; actual actuation unqualified",
+      "precheck_output": true
+    },
+    {
+      "pin": "D6",
+      "role": "Q5 / dot 5",
+      "status": "RevB net; actual actuation unqualified",
+      "precheck_output": true
+    },
+    {
+      "pin": "D7",
+      "role": "Q6 / dot 6",
+      "status": "RevB net; actual actuation unqualified",
+      "precheck_output": true
+    },
+    {
+      "pin": "D8",
+      "role": "ULN2003 IN1",
+      "status": "RevB net; actual feed unqualified",
+      "precheck_output": true
+    },
+    {
+      "pin": "D9",
+      "role": "ULN2003 IN2",
+      "status": "RevB net; actual feed unqualified",
+      "precheck_output": true
+    },
+    {
+      "pin": "D10",
+      "role": "ULN2003 IN3",
+      "status": "RevB net; actual feed unqualified",
+      "precheck_output": true
+    },
+    {
+      "pin": "D11",
+      "role": "ULN2003 IN4",
+      "status": "RevB net; actual feed unqualified",
+      "precheck_output": true
+    },
+    {
+      "pin": "D12",
+      "role": "STOP/abort input reservation",
+      "status": "No contact installed or assumed",
+      "precheck_output": false
+    },
+    {
+      "pin": "D13",
+      "role": "Onboard LED / unused for actuation",
+      "status": "Avoid actuator connection; bootloader activity excluded",
+      "precheck_output": false
+    },
+    {
+      "pin": "A0",
+      "role": "HOME input reservation",
+      "status": "No detector installed or assumed",
+      "precheck_output": false
+    },
+    {
+      "pin": "A1",
+      "role": "DIE_OPEN input reservation",
+      "status": "No detector installed or assumed",
+      "precheck_output": false
+    },
+    {
+      "pin": "A2",
+      "role": "Q7 die-close output reservation",
+      "status": "Use order spare set only after mechanical/electrical qualification",
+      "precheck_output": true
+    },
+    {
+      "pin": "A3",
+      "role": "Q8 die-open output reservation",
+      "status": "Use order spare set only after mechanical/electrical qualification",
+      "precheck_output": true
+    },
+    {
+      "pin": "A4",
+      "role": "DIE_CLOSED input reservation",
+      "status": "No detector installed or assumed",
+      "precheck_output": false
+    },
+    {
+      "pin": "A5",
+      "role": "Unassigned",
+      "status": "No extra sensor function assumed",
+      "precheck_output": false
+    }
+  ],
+  "states": [
+    {
+      "id": "UNQUALIFIED",
+      "action": "All actuator output commands LOW",
+      "entry": "Boot/reset/STOP/fault/communication loss",
+      "exit": "Hardware release and real runtime implementation are missing"
+    },
+    {
+      "id": "VERIFY_OPEN",
+      "action": "No dot pulse or feed until open state verified",
+      "entry": "HOME or blank cell",
+      "exit": "OPEN true, CLOSED false; qualified sensing/timeout required"
+    },
+    {
+      "id": "HOME",
+      "action": "Bounded home search, with clear-then-assert proof if initially active",
+      "entry": "Open die and qualified sensing",
+      "exit": "Stable home detection before time/step/travel limit"
+    },
+    {
+      "id": "READY",
+      "action": "Accept one command at a time; no automatic retry",
+      "entry": "Successful HOME",
+      "exit": "Valid cell within calibrated travel and line limit"
+    },
+    {
+      "id": "CLOSE",
+      "action": "Q7 only, measured pulse <=100ms; then all solenoids OFF",
+      "entry": "Nonzero cell, valid HOME, feed stopped",
+      "exit": "Closed feedback valid and OPEN inactive"
+    },
+    {
+      "id": "DOTS",
+      "action": "Only selected dots1..6 in order, one solenoid maximum including Q7/Q8",
+      "entry": "Closed state verified",
+      "exit": "Every selected punch returned by a validated method"
+    },
+    {
+      "id": "OPEN",
+      "action": "Q8 only, measured pulse <=100ms; then all solenoids OFF",
+      "entry": "All punches safely returned",
+      "exit": "Open feedback valid and CLOSED inactive"
+    },
+    {
+      "id": "FEED",
+      "action": "No solenoid energized; calibrated cell travel only",
+      "entry": "Open die and verified punch clearance",
+      "exit": "Motor command complete, position within qualified travel"
+    },
+    {
+      "id": "DONE",
+      "action": "Completion response only now",
+      "entry": "Whole clamp/print/release/feed sequence finished",
+      "exit": "Next single command; current precheck NEVER sends real DONE or OK"
+    }
+  ],
+  "solenoid_simultaneous_max_including_open_close": 1,
+  "srs_single_pulse_limit_ms": 100,
+  "srs_initial_test_range_ms": [
+    20,
+    80
+  ],
+  "actual_qualified_settings": {
+    "dot_pulse_ms": null,
+    "close_pulse_ms": null,
+    "open_pulse_ms": null,
+    "coil_cooldown_ms": null,
+    "punch_return_method_and_limit": null,
+    "driver_temperature_limit": null,
+    "coil_temperature_limit": null,
+    "home_detection_method": null,
+    "home_timeout_ms": null,
+    "home_step_limit": null,
+    "feed_steps_per_mm": null,
+    "feed_step_period_us": null,
+    "feed_travel_limit_mm": null,
+    "maximum_cells_per_line": null,
+    "open_closed_sensor_mounting_and_thresholds": null
+  },
+  "proposed_protocol_policy": {
+    "precheck_baud": 115200,
+    "format": "ASCII LF or CRLF, max31 printable chars",
+    "mask": "Exactly2 hex digits,00..3F",
+    "real_runtime_protocol_finalized": false,
+    "retry": "No automatic retry of ambiguous actuation; STOP, re-home and inspect job. Runtime duplicate guard still required.",
+    "precheck_commands": "PING STATUS INPUTS VERSION HELP PLAN xx STOP or !; motion commands rejected"
+  },
+  "power_budget": "I_adapter = I_active_TAU + (5V*I_motor)/(V_adapter*eta_buck) + I_misc; measure all inputs, do not insert guessed efficiencies/currents",
+  "release_gaps": [
+    "Actual solenoid mount/fork/force and IRF5205V performance",
+    "Actual feedback structure and qualification",
+    "Punch return and die clearance",
+    "Actual roller/coupler/travel calibration",
+    "Thermal duty limits and timeout behavior",
+    "Actual runtime, duplicate protection and hardware pulse measurement"
+  ],
+  "physical_actuation_verified": false,
+  "printer_complete": false
+}

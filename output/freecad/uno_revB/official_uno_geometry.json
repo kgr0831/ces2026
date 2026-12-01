@@ -1,0 +1,245 @@
+{
+  "source": "C:\\CES2026\\tmp\\source\\arduino\\cad\\A000066-cad-files\\UNO-TH_Rev3e.brd",
+  "license": "Arduino CC BY-SA 4.0",
+  "holes_mm": [
+    [
+      66.04,
+      35.56,
+      3.2
+    ],
+    [
+      66.04,
+      7.62,
+      3.2
+    ],
+    [
+      15.24,
+      50.8,
+      3.2
+    ],
+    [
+      13.97,
+      2.54,
+      3.2
+    ]
+  ],
+  "headers": [
+    {
+      "name": "IOL",
+      "pins": [
+        {
+          "pad": "1",
+          "x": 63.5,
+          "y": 50.8,
+          "net": "IO0"
+        },
+        {
+          "pad": "2",
+          "x": 60.96,
+          "y": 50.8,
+          "net": "IO1"
+        },
+        {
+          "pad": "3",
+          "x": 58.42,
+          "y": 50.8,
+          "net": "IO2"
+        },
+        {
+          "pad": "4",
+          "x": 55.88,
+          "y": 50.8,
+          "net": "IO3"
+        },
+        {
+          "pad": "5",
+          "x": 53.34,
+          "y": 50.8,
+          "net": "IO4"
+        },
+        {
+          "pad": "6",
+          "x": 50.8,
+          "y": 50.8,
+          "net": "IO5"
+        },
+        {
+          "pad": "7",
+          "x": 48.26,
+          "y": 50.8,
+          "net": "IO6"
+        },
+        {
+          "pad": "8",
+          "x": 45.72,
+          "y": 50.8,
+          "net": "IO7"
+        }
+      ]
+    },
+    {
+      "name": "IOH",
+      "pins": [
+        {
+          "pad": "1",
+          "x": 41.656,
+          "y": 50.8,
+          "net": "IO8"
+        },
+        {
+          "pad": "2",
+          "x": 39.116,
+          "y": 50.8,
+          "net": "IO9"
+        },
+        {
+          "pad": "3",
+          "x": 36.576,
+          "y": 50.8,
+          "net": "SS"
+        },
+        {
+          "pad": "4",
+          "x": 34.036,
+          "y": 50.8,
+          "net": "MOSI"
+        },
+        {
+          "pad": "5",
+          "x": 31.496,
+          "y": 50.8,
+          "net": "MISO"
+        },
+        {
+          "pad": "6",
+          "x": 28.956,
+          "y": 50.8,
+          "net": "SCK"
+        },
+        {
+          "pad": "7",
+          "x": 26.416,
+          "y": 50.8,
+          "net": "GND"
+        },
+        {
+          "pad": "8",
+          "x": 23.876,
+          "y": 50.8,
+          "net": "AREF"
+        },
+        {
+          "pad": "9",
+          "x": 21.336,
+          "y": 50.8,
+          "net": "AD4/SDA"
+        },
+        {
+          "pad": "10",
+          "x": 18.796,
+          "y": 50.8,
+          "net": "AD5/SCL"
+        }
+      ]
+    },
+    {
+      "name": "AD",
+      "pins": [
+        {
+          "pad": "1",
+          "x": 50.8,
+          "y": 2.54,
+          "net": "AD0"
+        },
+        {
+          "pad": "2",
+          "x": 53.34,
+          "y": 2.54,
+          "net": "AD1"
+        },
+        {
+          "pad": "3",
+          "x": 55.88,
+          "y": 2.54,
+          "net": "AD2"
+        },
+        {
+          "pad": "4",
+          "x": 58.42,
+          "y": 2.54,
+          "net": "AD3"
+        },
+        {
+          "pad": "5",
+          "x": 60.96,
+          "y": 2.54,
+          "net": "AD4/SDA"
+        },
+        {
+          "pad": "6",
+          "x": 63.5,
+          "y": 2.54,
+          "net": "AD5/SCL"
+        }
+      ]
+    },
+    {
+      "name": "POWER",
+      "pins": [
+        {
+          "pad": "1",
+          "x": 27.94,
+          "y": 2.54,
+          "net": null
+        },
+        {
+          "pad": "2",
+          "x": 30.48,
+          "y": 2.54,
+          "net": "+5V"
+        },
+        {
+          "pad": "3",
+          "x": 33.02,
+          "y": 2.54,
+          "net": "RESET"
+        },
+        {
+          "pad": "4",
+          "x": 35.56,
+          "y": 2.54,
+          "net": "+3V3"
+        },
+        {
+          "pad": "5",
+          "x": 38.1,
+          "y": 2.54,
+          "net": "+5V"
+        },
+        {
+          "pad": "6",
+          "x": 40.64,
+          "y": 2.54,
+          "net": "GND"
+        },
+        {
+          "pad": "7",
+          "x": 43.18,
+          "y": 2.54,
+          "net": "GND"
+        },
+        {
+          "pad": "8",
+          "x": 45.72,
+          "y": 2.54,
+          "net": "VIN"
+        }
+      ]
+    }
+  ],
+  "pcb_thickness_mm": 1.6,
+  "pcb_thickness_status": "nominal visualization; confirm actual PCB before tightening",
+  "header_height_mm": 8.5,
+  "header_height_source": "Eagle element value H8.5",
+  "omitted": "USB, DC jack, ICs, small components and tracks; not a complete 3D board model"
+}

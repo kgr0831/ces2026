@@ -1,0 +1,8 @@
+{
+  "archive": "A4_holder_print_pack.zip",
+  "files": 46,
+  "zip_CRC_verified": true,
+  "sha256": "46d1e611aa09f4dd7eddb153246acfbee5de93ce56567c4bc29a0b84085486cb",
+  "native_sha256": "4b2441e018312d624644de764fd774f35a8233ef672c395233e59d32fe3346df",
+  "excluded": "FreeCAD backups, Python caches and independent macro smoke-test working directory"
+}

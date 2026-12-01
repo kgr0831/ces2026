@@ -1,0 +1,44 @@
+Zoo 시작 파일 — 한글 점자 프린터
+
+중지된 구성입니다. 사용자 요구에 따라 추가 사용료 없는 FreeCAD로 전환했습니다.
+현재 시작 안내: C:\CES2026\tools\freecad\README.txt
+아래 내용은 이전 Zoo 작업 기록이며 현재 연결 상태를 뜻하지 않습니다.
+
+폴더: stock_400x600x6
+
+main.kcl: 주문서 31번 합판 원자재의 명목 규격 400 x 600 x 6 mm.
+AGENTS.md: 실측값을 지어내지 않도록 하는 프로젝트 지침.
+FIRST_PROMPT.txt: 이전 점검 요청의 기록. 현재는 사용하지 않습니다.
+
+브라우저로 열기
+1. https://app.zoo.dev/ 에 로그인합니다.
+2. Create project를 눌러 프로젝트를 만듭니다.
+3. Code Editor를 열고 main.kcl의 내용으로 새 프로젝트 코드를 바꿉니다.
+4. Project Files에서 New File로 AGENTS.md를 만들고 이 폴더의 동명 파일 내용을 넣습니다.
+5. 모델이 실행되고 Bodies에 솔리드 하나가 보이는지 확인합니다.
+6. Export에서 STEP을 선택해 내려받을 수 있습니다.
+
+현재 작업 방식
+사용자 요청에 따라 내장 AI Zookeeper는 사용하지 않습니다.
+Codex가 KCL을 직접 작성하고 Zoo MCP 또는 코드 편집기로 실행합니다.
+KCL 작성 자체는 Zoo의 내장 AI 사용량을 쓰지 않습니다.
+MCP의 호스팅 CAD 엔진/API 요청은 Zoo 사용량으로 계산될 수 있습니다.
+서버는 .venv-zoo에 설치되어 있고 프로젝트 .codex/config.toml에 등록했습니다.
+API 토큰 설정은 tools\zoo\Set-ZooToken.cmd를 사용합니다.
+토큰 없이도 가능한 로컬 검사는 tools\zoo\probe_mcp.py로 확인합니다.
+API 토큰 설정과 실제 MCP CAD 실행·그림·STEP 내보내기 검사를 완료했습니다.
+설치판에서는 CES2026 CAD 라이브러리의 stock_400x600x6 프로젝트를 엽니다.
+실제 MCP 검사 기록: mcp_run_20261104_170954_967811\evaluation.json
+CAD 검사 그림: mcp_run_20261104_170954_967811\cad_views_1.png
+
+보관과 사용 범위
+무료 웹버전의 Personal Cloud 화면은 프로젝트를 AI 학습에 사용한다고 안내합니다.
+원본 SRS/주문서와 개인 정보는 이 시작 폴더에 포함하지 않았습니다.
+본 모델은 원자재 확인 및 CAD 사용 시작용이며 가공·천공 지시서가 아닙니다.
+부품의 실제 크기와 고정구멍을 확인한 뒤 장착부를 설계해야 합니다.
+
+기존 로컬 참고 자료
+C:\CES2026\output\design\inventory.csv
+C:\CES2026\output\design\measurements.csv
+C:\CES2026\output\pdf\beginner_assembly_manual.pdf
+CSV의 빈 measured_value는 미확정 값입니다.

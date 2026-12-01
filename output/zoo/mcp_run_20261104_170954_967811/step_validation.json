@@ -1,0 +1,17 @@
+{
+  "file": "C:\\CES2026\\output\\zoo\\mcp_run_20261104_170954_967811\\step\\output.step",
+  "step_valid": true,
+  "solid_count": 1,
+  "closed_shell_count": 1,
+  "bounds_min": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "bounds_max": [
+    400.0,
+    600.0,
+    6.0
+  ],
+  "mm_unit": true
+}

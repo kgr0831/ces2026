@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Braille Studio · 처음 시작하기</title>
+<style>
+:root{color-scheme:light;--ink:#18343c;--muted:#536b73;--line:#ccdadd;--teal:#146a6b;--wash:#edf4f3}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f3f6f5;color:var(--ink);font:16px/1.8 "Malgun Gothic","Apple SD Gothic Neo",Arial,sans-serif}main{max-width:1120px;margin:auto;padding:48px 28px 80px}header{padding:12px 0 26px}.eyebrow{font-size:13px;letter-spacing:.08em;color:var(--teal);font-weight:700}h1{font-size:40px;line-height:1.3;margin:14px 0}h2{font-size:26px;line-height:1.5;margin:0 0 14px}h3{font-size:19px;margin:24px 0 10px}p{margin:12px 0}.lead{font-size:20px;color:var(--muted)}a{color:#105f73;text-underline-offset:3px}nav{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}nav a,.action{display:inline-block;padding:8px 15px;border:1px solid #b8ced0;border-radius:8px;background:white;text-decoration:none}section{background:white;border:1px solid var(--line);border-radius:14px;padding:30px;margin:26px 0}.step{display:block;font-weight:700;font-size:13px;color:var(--teal);margin-bottom:10px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}.card{border:1px solid var(--line);border-radius:10px;padding:20px}.card h3{margin-top:0}.note{border-left:4px solid var(--teal);background:var(--wash);padding:14px 18px;margin:18px 0}.check{border-left-color:#b97832;background:#fff4e5}ol,ul{padding-left:25px}li{margin:12px 0}strong{font-weight:700}figure{margin:24px 0}img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:white}figcaption{font-size:13px;color:var(--muted);margin-top:9px}code{font:14px/1.6 Consolas,Menlo,monospace;background:#edf2f3;border-radius:4px;padding:2px 5px;overflow-wrap:anywhere}pre{max-width:100%;overflow-x:auto;background:#17343c;color:#f1f7f7;border-radius:8px;padding:16px;font:14px/1.8 Consolas,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere}pre code{background:none;color:inherit;padding:0}table{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}th,td{padding:10px 12px;border:1px solid var(--line);text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#edf4f3}.scroll-table{overflow-x:auto}.flow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:20px 0}.flow span{padding:8px 12px;background:var(--wash);border-radius:7px}.flow b{color:var(--teal)}.numbering{display:flex;align-items:center;gap:25px;flex-wrap:wrap}.dot-grid{display:grid;grid-template-columns:44px 44px;gap:12px 22px;padding:20px;border:1px solid var(--line);border-radius:10px}.dot-grid span{display:grid;place-items:center;border-radius:50%;width:44px;height:44px;background:var(--teal);color:white;font-weight:bold}.small{font-size:14px;color:var(--muted)}details{border:1px solid var(--line);border-radius:10px;margin:20px 0;padding:18px;background:white}summary{cursor:pointer;font-weight:700}footer{font-size:13px;color:var(--muted);padding:12px 0}button{font:inherit}@media(max-width:700px){main{padding:26px 16px 50px}h1{font-size:30px}h2{font-size:23px}section{padding:22px 18px}.cards{grid-template-columns:1fr}table{font-size:13px}th,td{padding:8px}.lead{font-size:18px}}@media print{body{background:white}main{padding:0}nav{display:none}section{break-inside:avoid}img{max-height:140mm;object-fit:contain}details{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<header>
+<div class="eyebrow">CES2026 / BRAILLE STUDIO</div>
+<h1>글자를 입력하고,<br>종이에 점이 찍히는 순서를 본다.</h1>
+<p class="lead">처음에는 장치를 연결하지 않고 2D 데모부터 실행하세요. 실제 종이를 움직이거나 솔레노이드를 구동하는 시험은 별도의 USB 단계에서 진행합니다.</p>
+<p>앱 사용에 계정·결제·클라우드 연결은 필요하지 않습니다. 소스로 처음 실행할 때는 프로그램 의존성을 내려받기 위한 인터넷이 필요합니다.</p>
+<nav aria-label="시작 안내 목차"><a href="#launch">앱 실행</a><a href="#demo">2D 데모</a><a href="#data">점자 데이터 입력</a><a href="#usb">USB 한 셀 시험</a><a href="#holder">A4 고정틀</a><a href="#help">막혔을 때</a></nav>
+</header>
+
+<section id="launch"><span class="step">01 / 앱을 연다</span><h2>Windows와 macOS 중 내 컴퓨터를 선택한다.</h2>
+<div class="cards">
+<article class="card"><h3>Windows · 포터블 앱</h3><ol>
+<li>받은 파일이 ZIP이면 <strong>폴더 전체를 압축 해제</strong>합니다.</li>
+<li><code>release/BrailleStudio-win32-x64</code> 폴더를 엽니다.</li>
+<li><strong>BrailleStudio.exe</strong>를 실행합니다. EXE만 다른 곳으로 옮기면 필요한 파일을 찾지 못할 수 있으므로 같은 폴더의 파일을 함께 보관합니다.</li>
+</ol><p class="small">이 실행 방식에는 별도 Node 설치가 필요하지 않습니다.</p></article>
+<article class="card"><h3>macOS · 소스로 실행</h3><ol>
+<li><strong>Node.js 22.19 이상</strong>과 함께 제공되는 npm이 필요합니다. 터미널에서 <code>node --version</code>과 <code>npm --version</code>으로 확인합니다.</li>
+<li>터미널에 <code>cd </code>를 입력하고 <strong>braille-studio 폴더를 터미널로 끌어 놓은 뒤</strong> Enter를 누릅니다.</li>
+<li>아래 명령을 입력합니다. 처음에는 인터넷에 연결하고 설치가 끝날 때까지 기다립니다.</li>
+</ol><pre><code>sh Start-Studio.command</code></pre><p class="small">이 macOS 실행 경로는 준비했으며 실제 Mac에서는 아직 시험하지 않았습니다.</p></article>
+</div>
+<details><summary>Windows에서 개발 소스로 실행하려면</summary><p>Node.js 22.19 이상이 설치된 상태에서 이 폴더의 <strong>Start-Studio.cmd</strong>를 실행합니다. 첫 실행은 <code>npm ci</code>로 의존성을 설치하므로 인터넷이 필요합니다. 이 창에서 오류가 발생하면 마지막 오류 문구를 확인하세요.</p></details>
+<figure><img src="docs/images/04-desktop.png" alt="Windows 데스크톱에서 실행한 Braille Studio의 실제 화면"><figcaption>실제로 실행한 데스크톱 앱 화면입니다. 아래 단계는 이 앱의 버튼 이름을 기준으로 설명합니다.</figcaption></figure>
+</section>
+
+<section id="demo"><span class="step">02 / 먼저 2D 데모를 본다</span><h2>한글을 입력하고 ‘데모 실행’을 누른다.</h2>
+<div class="flow" aria-label="데모 진행 순서"><span>한글 입력</span><b>→</b><span>점자 자동 변환</span><b>→</b><span>데모 실행</span><b>→</b><span>A4 탑뷰에 점 표시</span></div>
+<ol>
+<li>위쪽 모드를 <strong>2D 데모</strong>로 둡니다. 왼쪽의 <strong>한글 입력</strong>을 선택하고 <code>안녕하세요</code>를 입력합니다.</li>
+<li><strong>변환된 점자</strong>와 셀 수가 나타나는지 봅니다. 한글을 조합하는 중에는 입력을 마친 뒤 잠깐 기다립니다. 오류가 보이면 문장이나 지원 범위를 먼저 확인합니다.</li>
+<li><strong>데모 실행</strong>을 누릅니다. 가운데 흰 종이가 A4를 위에서 본 모습입니다. 연한 점은 예정된 위치, 강조된 점은 현재 순서, 진한 점은 표시가 끝난 점입니다.</li>
+<li>천천히 보려면 <strong>점 표시 간격</strong>을 늘립니다. <strong>한 셀씩 보기</strong>로 한 칸씩 확인하거나 <strong>일시정지</strong> 후 <strong>데모 계속</strong>을 누를 수 있습니다.</li>
+<li>처음 상태로 돌아가려면 <strong>새 종이로 초기화</strong>를 누릅니다. 데모가 끝난 상태에서는 <strong>처음부터 다시</strong>를 누릅니다.</li>
+</ol>
+<figure><img src="docs/images/01-ready.png" alt="안녕하세요를 입력한 뒤 변환된 점자와 A4 예정 점을 표시하는 실제 앱 준비 화면"><figcaption>준비 화면: 왼쪽은 입력과 변환 결과, 가운데는 A4 종이, 오른쪽은 셀 진행 상태입니다.</figcaption></figure>
+<figure><img src="docs/images/02-done.png" alt="2D 데모가 끝나 종이 위 점들과 완료 셀 수가 표시된 실제 앱 화면"><figcaption>데모 완료 화면: 화면에 표시된 점은 구동 순서를 보여주는 시뮬레이션입니다. 실제 종이 성형이나 하드웨어 시험 결과를 뜻하지 않습니다.</figcaption></figure>
+<p class="note">앱의 점자 그림은 <strong>읽는 면</strong> 기준입니다. 실제로 종이 뒷면에서 밀어 올리는 구조라면 헤드의 좌우 거울 배열을 별도로 맞춰야 합니다.</p>
+</section>
+
+<section id="data"><span class="step">03 / 준비된 점자도 넣을 수 있다</span><h2>‘점자 데이터’에 6점 점자 또는 HEX를 입력한다.</h2>
+<ol>
+<li>진행 중이라면 정지한 뒤 초기화합니다. 왼쪽에서 <strong>점자 데이터</strong>를 선택합니다.</li>
+<li>아래 예시 중 하나를 붙여 넣습니다. HEX는 <strong>00~3F 범위의 두 자리 16진수</strong>를 공백으로 구분합니다.</li>
+<li>변환 결과를 확인한 뒤 동일하게 <strong>데모 실행</strong>을 누릅니다. <strong>점자 데이터 저장</strong>으로 결과를 JSON 파일에 저장할 수 있습니다.</li>
+</ol>
+<pre><code>15 2A 3F 00
+
+또는
+
+⠕⠪⠿⠀</code></pre>
+<p><code>00</code>은 점이 없는 빈 셀입니다. 줄바꿈도 종이 배치에 반영됩니다. 저장한 JSON 파일 전체를 입력칸에 붙여 넣는 형식은 아니며, 직접 입력에는 점자 문자나 HEX 셀 목록을 사용합니다.</p>
+<div class="numbering"><div class="dot-grid" role="img" aria-label="읽는 면 기준 왼쪽 위부터 점1 점2 점3, 오른쪽 위부터 점4 점5 점6"><span>1</span><span>4</span><span>2</span><span>5</span><span>3</span><span>6</span></div><div><strong>읽는 면에서 보는 점 번호</strong><p>왼쪽 위에서 아래로1·2·3<br>오른쪽 위에서 아래로4·5·6</p><p class="small">예: <code>01</code>=점1, <code>08</code>=점4, <code>3F</code>=점1~6 모두</p></div></div>
+</section>
+
+<section id="usb"><span class="step">04 / 실물은 한 셀씩 확인한다</span><h2>USB 연결 → 첫 셀 → 종이 수동 이동 → 다음 셀</h2>
+<p class="note check">실제 보드 보유 여부, IRF520 모듈의 동작, 코일 전류·발열, 펀치·다이의 성형은 아직 시험하지 않았습니다. 이 단계는 준비된 보드와 확인된 배선을 연결하는 절차입니다. 배선과 기구를 확인할 수 없는 상태에서는 2D 데모를 사용하세요.</p>
+<h3>먼저 Uno에 코드를 올린다.</h3>
+<ol>
+<li>외부 코일 전원을 끈 상태에서 <strong>Arduino Uno를 USB로 PC에 연결</strong>합니다.</li>
+<li>Arduino IDE에서 <a href="firmware/BRAILLE_LIVE/BRAILLE_LIVE.ino">firmware/BRAILLE_LIVE/BRAILLE_LIVE.ino</a>를 엽니다.</li>
+<li>보드를 <strong>Arduino Uno</strong>로, 포트를 연결한 Uno의 포트로 선택하고 <strong>업로드</strong>합니다. 이 업로드는 사용자가 수동으로 해야 합니다.</li>
+<li>업로드가 끝나면 Arduino IDE의 <strong>시리얼 모니터·시리얼 플로터를 닫습니다</strong>. 다른 프로그램이 같은 포트를 열어 두면 앱이 연결하지 못할 수 있습니다.</li>
+</ol>
+<h3>배선의 기준을 확인한다.</h3>
+<p><strong>솔레노이드의12V를 Uno 출력핀에 직접 연결하면 안 됩니다.</strong> 각 출력핀은 구동 모듈의 SIG로 연결하는 신호선입니다. 실제 단자 인쇄·풀다운·보호 다이오드·전원 차단 구성은 <a href="firmware/README.txt">firmware/README.txt</a>와 기존 회로도를 대조하세요. 이 표만으로 전원 배선을 완성하지 않습니다.</p>
+<table><thead><tr><th>Uno 신호핀</th><th>구동 모듈의 SIG</th><th>읽는 면 점 번호</th></tr></thead><tbody><tr><td>D2</td><td>Q1</td><td>1</td></tr><tr><td>D3</td><td>Q2</td><td>2</td></tr><tr><td>D4</td><td>Q3</td><td>3</td></tr><tr><td>D5</td><td>Q4</td><td>4</td></tr><tr><td>D6</td><td>Q5</td><td>5</td></tr><tr><td>D7</td><td>Q6</td><td>6</td></tr></tbody></table>
+<p>Uno와 구동부는 <strong>공통 GND</strong>를 사용합니다. 기존 보호 다이오드 안은 코일 양단에서 <strong>띠가 있는 K쪽이+12V</strong>, 반대 A쪽이 스위칭되는 코일 음극입니다. 모듈의 실제 배선과 부품 방향을 확인하기 전에는 코일 전원을 넣지 않습니다.</p>
+<h3>앱에서 한 셀을 출력한다.</h3>
+<ol>
+<li>앱 위쪽의 <strong>USB 실물 출력</strong>을 선택합니다. USB 출력은 데스크톱 앱에서 사용합니다.</li>
+<li>왼쪽 <strong>Arduino Uno 포트</strong> 옆의 <strong>↻</strong>를 누릅니다. 해당 포트를 선택하고 <strong>장치 연결</strong>을 누릅니다.</li>
+<li>Uno 응답 후 상단에 <strong>준비됨</strong>이 표시되는지 봅니다. 연결만으로는 솔레노이드가 켜지지 않습니다.</li>
+<li>앱에 표시된 타격 목표에 종이·펀치·다이를 맞추고 <strong>첫 셀 출력</strong>을 누릅니다. 기본 타격 펄스는20ms이며 이 값도 실물 성형·열시험의 합격값이 아닙니다.</li>
+<li>앱이 Uno의 <strong>DOT / DONE</strong> 응답을 받는 동안 기다립니다. <strong>종이 이동 대기</strong>가 나타나면 현재 종이의 성형 상태와 펀치 복귀를 직접 확인합니다.</li>
+<li>다음 타격 목표에 맞게 <strong>종이를 수동으로 이동</strong>합니다. 화면의 좌표는 종이 위 타격 목표입니다. 헤드가 고정되어 있으면 종이는 목표 변화와 반대 방향으로 움직여 맞춥니다.</li>
+<li>정렬을 마친 뒤 <strong>종이 이동 완료 · 다음 셀</strong>을 누릅니다. 마지막 셀까지 이 과정을 반복합니다. 종이는 자동으로 이송되지 않습니다.</li>
+</ol>
+<figure><img src="docs/images/03-usb-waiting.png" alt="Uno 응답을 받은 뒤 종이 이동 대기와 다음 셀 버튼을 표시한 USB 모드의 실제 앱 화면"><figcaption>USB 모드의 대기 화면입니다. 화면은 앱의 동작 예시이며 실제 코일 전류·종이 성형을 측정한 증거는 아닙니다.</figcaption></figure>
+<p class="note">USB 모드의 진한 점은 <strong>Uno에서 출력 신호 응답을 받았다는 표시</strong>입니다. 점이 실제로 제대로 솟았는지는 종이를 보고 확인해야 합니다.</p>
+<p>중단하려면 <strong>■ 정지 · 모두 OFF</strong>를 누릅니다. 이는 소프트웨어 정지 요청이며 물리적인 전원 차단기를 대신하지 않습니다. 오류나 연결 끊김 뒤에는 현재 종이와 배선을 확인하고 <strong>새 종이로 초기화</strong>한 후 진행합니다. 결과가 불분명한 셀은 자동으로 재출력하지 않습니다.</p>
+</section>
+
+<section id="holder"><span class="step">05 / A4 종이 고정틀을 준비한다</span><h2>작은 맞춤 시험편을 먼저 출력한다.</h2>
+<p>앱 오른쪽 <strong>A4 고정틀 파일</strong>에서 조립도와 다운로드를 엽니다. 이 설명서에서도 아래 파일을 바로 열 수 있습니다.</p>
+<p><a class="action" href="public/holder/ASSEMBLY.html">실제 CAD 단계별 조립도</a> <a class="action" href="public/holder/A4_holder_print_pack.zip" download>STL·CAD·조립 설명 ZIP</a></p>
+<ol>
+<li>ZIP을 압축 해제하고 <strong>ASSEMBLY.html</strong>을 엽니다. 그림은 실제 CAD 형상에서 뽑은 조립도입니다.</li>
+<li><strong>FIT_FIRST_M3_coupon_print1.stl</strong>을 먼저1개 출력합니다. 보유 M3 볼트·너트가 실제 출력물에 맞는지 확인합니다.</li>
+<li>틀4개·연결 발4개·클램프4개를 설명서 순서로 출력·조립합니다. M3×20 볼트·너트·와셔 각8개를 사용합니다. 종이에 나사 구멍을 뚫지 않습니다.</li>
+</ol>
+<table><tbody><tr><th>A4 용지</th><td>210×297mm</td></tr><tr><th>틀 전체 외형</th><td>244×332mm</td></tr><tr><th>가장 큰 출력 부품</th><td>약121.8×165.8mm · 프린터와 브림 여유 확인</td></tr><tr><th>중앙 개구</th><td>190×277mm · 종이 가장자리 약10mm 지지</td></tr></tbody></table>
+<p class="small">독립적인 종이 고정 시제품입니다. 실물 출력·끼움·PLA 고정력은 아직 시험하지 않았으며, 헤드 장착·펀치와 다이 정렬·자동 이송 기능은 포함하지 않습니다.</p>
+</section>
+
+<section id="help"><span class="step">06 / 화면이 예상과 다를 때</span><h2>현재 상태에 맞는 항목을 확인한다.</h2>
+<table><thead><tr><th>보이는 상태</th><th>확인할 것</th></tr></thead><tbody>
+<tr><td>글자를 바꿀 수 없음</td><td>데모 재생·일시정지 중이거나 USB 출력이 진행된 상태일 수 있습니다. 정지 후 새 종이로 초기화합니다.</td></tr>
+<tr><td>점자 변환 오류</td><td>오류 문구와 ‘지원 범위와 점자 표’를 펼쳐 봅니다. 미검증 문자·문장부호를 임의 점자로 바꿔 출력하지 않습니다.</td></tr>
+<tr><td>USB 포트 목록이 비어 있음</td><td>데스크톱 앱인지, 실제 Uno가 데이터 통신 가능한 USB 연결로 연결되었는지 확인하고 ↻를 누릅니다. 보드가 없다면 데모로 진행합니다.</td></tr>
+<tr><td>포트가 있어도 연결 안 됨</td><td>포트 선택, 펌웨어 업로드, Arduino 시리얼 모니터 종료를 확인합니다. 앱의 오류 문구와 통신 기록을 읽습니다.</td></tr>
+<tr><td>다음 셀 버튼이 아직 눌리지 않음</td><td>출력 중에는 Uno 응답을 기다립니다. 오류가 났다면 현재 종이를 확인하고 초기화합니다. 연결만으로는 다음 셀을 진행하지 않습니다.</td></tr>
+<tr><td>점이 좌우 반대로 나옴</td><td>앱은 읽는 면 기준입니다. 종이를 어느 면에서 누르는지와 실제6개 헤드의 거울 배열을 확인합니다.</td></tr>
+<tr><td>Mac에서 실행 명령 실패</td><td>현재 터미널 위치가 braille-studio인지, Node가22.19 이상인지, 첫 npm 설치에 인터넷이 가능한지 확인합니다. 실제 Mac 실행은 미시험입니다.</td></tr>
+</tbody></table>
+</section>
+
+<details><summary>개발·검증 정보와 파일 위치</summary>
+<p>앱은 로컬 Electron·React 환경에서 실행합니다. 한국어 점자 표는 포함된 Liblouis를 사용하며, 앱의 ‘지원 범위와 점자 표’에서 적용 프로필과 경고를 볼 수 있습니다. 모든 한국어 표기·문장부호 조합의 정확성을 보증하는 교정 도구는 아닙니다.</p>
+<ul><li><code>Start-Studio.cmd</code> / <code>Start-Studio.command</code>: 소스 실행</li><li><code>firmware/BRAILLE_LIVE/BRAILLE_LIVE.ino</code>: Arduino IDE 업로드 코드</li><li><code>firmware/README.txt</code>: 배선·펄스·USB 프로토콜과 미검증 항목</li><li><code>public/holder/ASSEMBLY.html</code>: 실제 CAD 조립 설명</li><li><code>public/holder/A4_holder_print_pack.zip</code>: STL·FCStd·STEP·시험편·검증 기록</li></ul>
+<p>Windows 포터블 실행, 오프라인 한글 변환, 고정틀 안내·ZIP 저장, 점자 JSON 저장을 확인했습니다. 소프트웨어 단위 테스트40개, 브라우저 시나리오15개, 컴파일한 Uno HEX의 가상 왕복 검사9개를 수행했습니다. USB 포트 목록은 확인했으나 실제 포트를 열어 보드를 구동하지는 않았습니다.</p>
+<p>소프트웨어·가상 AVR·통신 모의 검증과 실제 코일 구동은 서로 다른 검사입니다. 실제 보드 업로드·12V 코일 구동·발열·종이 성형은 이번 작업에서 검증하지 않았습니다.</p>
+<p><a href="https://www.figma.com/design/XpXTHkZKPc6XxcvHXfTIl5/ces2026?node-id=9-229">Figma 화면·와이어플로우</a>는 별도 디자인 자료입니다. 앱 실행에는 Figma 계정이 필요하지 않습니다.</p>
+<figure><img src="docs/images/figma-wireflow.png" alt="Figma에 정리한 앱 화면과 와이어플로우의 실제 캡처"><figcaption>Figma에 정리한 화면 흐름입니다. 조작 방법은 위의 실제 앱 화면과 버튼 설명을 기준으로 따라가면 됩니다.</figcaption></figure>
+</details>
+<footer>처음에는 ‘2D 데모’ → 한글 입력 → ‘데모 실행’ 순서로 시작하세요. 실물은 한 셀씩 출력하고 종이를 직접 이동합니다.</footer>
+</main></body></html>

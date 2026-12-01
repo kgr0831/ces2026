@@ -1,0 +1,549 @@
+{
+  "release": "REVIEW ONLY - DO NOT FABRICATE",
+  "printer_complete": false,
+  "actual_measurements": false,
+  "force_test": false,
+  "previous_goal_turn_classification": "progress: new Uno circuit/fixture book and verified CAD files",
+  "source_geometry": "RevA proposed D20 coordinates and lever tiers; own engineering changes explicitly parameterized",
+  "parameters": {
+    "kind": "kinematic engineering proposal, not measured hardware",
+    "coordinate_mapping": {
+      "CAD_X": "reading X",
+      "CAD_Y": "minus reading Y",
+      "CAD_Z": "up from paper underside"
+    },
+    "reading_point_xy_mm": [
+      [
+        -1.2,
+        -2.4
+      ],
+      [
+        -1.2,
+        0
+      ],
+      [
+        -1.2,
+        2.4
+      ],
+      [
+        1.2,
+        -2.4
+      ],
+      [
+        1.2,
+        0
+      ],
+      [
+        1.2,
+        2.4
+      ]
+    ],
+    "lever_tiers_z_mm": [
+      -24,
+      -56,
+      -88
+    ],
+    "input_arm_mm": 40,
+    "output_arm_mm": 20,
+    "lever_width_mm": 8,
+    "lever_height_mm": 10,
+    "central_material_limit_abs_x_mm": 3.3,
+    "punch_stock_diameter_mm": 2,
+    "punch_neck_diameter_mm": 1.5,
+    "guide_hole_diameter_mm": 1.6,
+    "punch_neck_start_z_mm": -15,
+    "punch_tip_max_off_z_mm": -0.2,
+    "bend_centerline_radius_mm": 2,
+    "punch_leg_length_mm": 4,
+    "keeper_slot_height_mm": 2.4,
+    "keeper_slot_width_y_mm": 2.6,
+    "lever_output_rise_mm": 1.2,
+    "theta_max_deg": 3.439812767515196,
+    "bushing_od_mm": 6,
+    "lever_bore_mm": 6.1,
+    "bearing_radial_play_target_mm": 0.05,
+    "bearing_play_in_simulation": false,
+    "paper_thickness_assumed_mm": 0.2,
+    "paper_thickness_measured": false,
+    "die_cavity_radius_mm": 1,
+    "die_cavity_depth_mm": 0.7,
+    "toggle_link_centers_mm": 15,
+    "toggle_knee_closed_x_mm": 0.6,
+    "toggle_knee_open_x_mm": -5,
+    "actuator_interface": "omitted; factory fork, mount, spring and force not measured",
+    "hardware_geometry": "fasteners omitted from this kinematic review; no fastener collision claim",
+    "coil_study_only": {
+      "cube_mm": [
+        30,
+        30,
+        30
+      ],
+      "top_below_input_joint_mm": 12,
+      "actual_TAU_geometry": false
+    },
+    "counterbalance_proposal": {
+      "contact_x_mm": 13,
+      "pivot_x_mm": 33,
+      "weight_x_mm": 73,
+      "contact_radius_mm": 3,
+      "arms_mm": [
+        20,
+        40
+      ],
+      "weight_payload": "Existing spare M3 nuts, quantity not set or measured",
+      "basis": "Two mirrored weight rockers bias carrier upward; not a demonstrated physical latch"
+    },
+    "punch_fabrication": "SUS grade, bend feasibility, neck machining and real tolerance not validated",
+    "toggle_open_lift_mm": 1.6917191448504099
+  },
+  "stock_rod_centerline_sum_mm": 364.4495559215388,
+  "stock_rod_cut_blanks_sum_mm": 396,
+  "raw_rod_stock_mm": 1000,
+  "own_proposal_solid_volume_mm3": 192586.14105664866,
+  "valid_shapes": true,
+  "actual_part_count": 42,
+  "reference_keepout_count": 6,
+  "static_overlaps": [],
+  "motion_pose_count": 60,
+  "motion_overlaps": [],
+  "toggle_pose_count": 8,
+  "toggle_overlaps": [],
+  "toggle_samples": [
+    {
+      "knee_x": 0.6,
+      "die_shift_mm": 0.0,
+      "die_underside_z_mm": 0.1999999999999993
+    },
+    {
+      "knee_x": 0.3,
+      "die_shift_mm": -0.018009007567659552,
+      "die_underside_z_mm": 0.18199099243233974
+    },
+    {
+      "knee_x": 0,
+      "die_shift_mm": -0.024009607687688117,
+      "die_underside_z_mm": 0.17599039231231117
+    },
+    {
+      "knee_x": -1,
+      "die_shift_mm": 0.04273129812078125,
+      "die_underside_z_mm": 0.24273129812078054
+    },
+    {
+      "knee_x": -2,
+      "die_shift_mm": 0.24385289767529983,
+      "die_underside_z_mm": 0.4438528976752991
+    },
+    {
+      "knee_x": -3,
+      "die_shift_mm": 0.5821134789141738,
+      "die_underside_z_mm": 0.782113478914173
+    },
+    {
+      "knee_x": -4,
+      "die_shift_mm": 1.0623258027103901,
+      "die_underside_z_mm": 1.2623258027103894
+    },
+    {
+      "knee_x": -5,
+      "die_shift_mm": 1.6917191448504099,
+      "die_underside_z_mm": 1.8917191448504092
+    }
+  ],
+  "insertion_sample_count": 28,
+  "insertion_samples": [
+    {
+      "stage": "lower_guide_from_above",
+      "translation_z_mm": 20
+    },
+    {
+      "stage": "lower_guide_from_above",
+      "translation_z_mm": 10
+    },
+    {
+      "stage": "lower_guide_from_above",
+      "translation_z_mm": 5
+    },
+    {
+      "stage": "lower_guide_from_above",
+      "translation_z_mm": 0
+    },
+    {
+      "stage": "bed_and_rails_from_above",
+      "translation_z_mm": 20
+    },
+    {
+      "stage": "bed_and_rails_from_above",
+      "translation_z_mm": 10
+    },
+    {
+      "stage": "bed_and_rails_from_above",
+      "translation_z_mm": 5
+    },
+    {
+      "stage": "bed_and_rails_from_above",
+      "translation_z_mm": 0
+    },
+    {
+      "stage": "counterbalance_into_ears",
+      "translation_z_mm": 20
+    },
+    {
+      "stage": "counterbalance_into_ears",
+      "translation_z_mm": 10
+    },
+    {
+      "stage": "counterbalance_into_ears",
+      "translation_z_mm": 5
+    },
+    {
+      "stage": "counterbalance_into_ears",
+      "translation_z_mm": 0
+    },
+    {
+      "stage": "carrier_over_rails",
+      "translation_z_mm": 70
+    },
+    {
+      "stage": "carrier_over_rails",
+      "translation_z_mm": 40
+    },
+    {
+      "stage": "carrier_over_rails",
+      "translation_z_mm": 10
+    },
+    {
+      "stage": "carrier_over_rails",
+      "translation_z_mm": 0
+    },
+    {
+      "stage": "lower_link_from_above",
+      "translation_z_mm": 20
+    },
+    {
+      "stage": "lower_link_from_above",
+      "translation_z_mm": 10
+    },
+    {
+      "stage": "lower_link_from_above",
+      "translation_z_mm": 5
+    },
+    {
+      "stage": "lower_link_from_above",
+      "translation_z_mm": 0
+    },
+    {
+      "stage": "upper_link_into_uninstalled_bridge",
+      "translation_z_mm": -15
+    },
+    {
+      "stage": "upper_link_into_uninstalled_bridge",
+      "translation_z_mm": -10
+    },
+    {
+      "stage": "upper_link_into_uninstalled_bridge",
+      "translation_z_mm": -5
+    },
+    {
+      "stage": "upper_link_into_uninstalled_bridge",
+      "translation_z_mm": 0
+    },
+    {
+      "stage": "bridge_with_upper_link_from_above",
+      "translation_z_mm": 20
+    },
+    {
+      "stage": "bridge_with_upper_link_from_above",
+      "translation_z_mm": 10
+    },
+    {
+      "stage": "bridge_with_upper_link_from_above",
+      "translation_z_mm": 5
+    },
+    {
+      "stage": "bridge_with_upper_link_from_above",
+      "translation_z_mm": 0
+    }
+  ],
+  "insertion_overlaps": [],
+  "punch_pair_surface_gaps": [
+    {
+      "a": 1,
+      "b": 2,
+      "surface_gap_mm": 0.3999999999999999
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "surface_gap_mm": 2.8
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "surface_gap_mm": 0.4
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "surface_gap_mm": 1.3941125496954276
+    },
+    {
+      "a": 1,
+      "b": 6,
+      "surface_gap_mm": 3.366563145999495
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "surface_gap_mm": 0.3999999999999999
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "surface_gap_mm": 1.3941125496954276
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "surface_gap_mm": 0.3999999999999999
+    },
+    {
+      "a": 2,
+      "b": 6,
+      "surface_gap_mm": 1.394112549695428
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "surface_gap_mm": 3.366563145999495
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "surface_gap_mm": 1.394112549695428
+    },
+    {
+      "a": 3,
+      "b": 6,
+      "surface_gap_mm": 0.3999999999999998
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "surface_gap_mm": 0.3999999999999999
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "surface_gap_mm": 2.8
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "surface_gap_mm": 0.3999999999999999
+    }
+  ],
+  "keepout_intersections": [],
+  "open_state_self_hold_demonstrated": false,
+  "open_hold_issue": "Without counterbalance, carrier gravity returns knee toward0. A20:40 gravity counterbalance using existing spare nuts is now modeled. It holds either stop only if net carrier bias is upward and exceeds actual friction. Payload/mass, force and retention are unmeasured; automatic feeding is NOT released.",
+  "counterbalance_max_angle_deg": 4.883528339902772,
+  "counterbalance_contacts": [
+    {
+      "knee_x": 0.6,
+      "unit": 1,
+      "gap_mm": 0.0,
+      "contact_xyz_mm": [
+        13.0,
+        -27.0,
+        14.2
+      ],
+      "expected_pad_z_mm": 14.2
+    },
+    {
+      "knee_x": 0.6,
+      "unit": 2,
+      "gap_mm": 0.0,
+      "contact_xyz_mm": [
+        13.0,
+        21.0,
+        14.2
+      ],
+      "expected_pad_z_mm": 14.2
+    },
+    {
+      "knee_x": 0.3,
+      "unit": 1,
+      "gap_mm": 1.7763568394002505e-15,
+      "contact_xyz_mm": [
+        12.997306938288228,
+        -27.0,
+        14.181990992432338
+      ],
+      "expected_pad_z_mm": 14.18199099243234
+    },
+    {
+      "knee_x": 0.3,
+      "unit": 2,
+      "gap_mm": 1.7763568394002505e-15,
+      "contact_xyz_mm": [
+        12.997306938288228,
+        21.0,
+        14.181990992432338
+      ],
+      "expected_pad_z_mm": 14.18199099243234
+    },
+    {
+      "knee_x": 0,
+      "unit": 1,
+      "gap_mm": 1.7763568394002505e-15,
+      "contact_xyz_mm": [
+        12.996413291990237,
+        -27.0,
+        14.175990392312313
+      ],
+      "expected_pad_z_mm": 14.175990392312311
+    },
+    {
+      "knee_x": 0,
+      "unit": 2,
+      "gap_mm": 1.7763568394002505e-15,
+      "contact_xyz_mm": [
+        12.996413291990237,
+        21.0,
+        14.175990392312313
+      ],
+      "expected_pad_z_mm": 14.175990392312311
+    },
+    {
+      "knee_x": -1,
+      "unit": 1,
+      "gap_mm": 1.7763568394002505e-15,
+      "contact_xyz_mm": [
+        13.00645638593708,
+        -27.0,
+        14.242731298120782
+      ],
+      "expected_pad_z_mm": 14.24273129812078
+    },
+    {
+      "knee_x": -1,
+      "unit": 2,
+      "gap_mm": 1.7763568394002505e-15,
+      "contact_xyz_mm": [
+        13.00645638593708,
+        21.0,
+        14.242731298120782
+      ],
+      "expected_pad_z_mm": 14.24273129812078
+    },
+    {
+      "knee_x": -2,
+      "unit": 1,
+      "gap_mm": 0.0,
+      "contact_xyz_mm": [
+        13.038100832379614,
+        -27.0,
+        14.4438528976753
+      ],
+      "expected_pad_z_mm": 14.4438528976753
+    },
+    {
+      "knee_x": -2,
+      "unit": 2,
+      "gap_mm": 0.0,
+      "contact_xyz_mm": [
+        13.038100832379614,
+        21.0,
+        14.4438528976753
+      ],
+      "expected_pad_z_mm": 14.4438528976753
+    },
+    {
+      "knee_x": -3,
+      "unit": 1,
+      "gap_mm": 0.0,
+      "contact_xyz_mm": [
+        13.096018915197352,
+        -27.0,
+        14.782113478914173
+      ],
+      "expected_pad_z_mm": 14.782113478914173
+    },
+    {
+      "knee_x": -3,
+      "unit": 2,
+      "gap_mm": 0.0,
+      "contact_xyz_mm": [
+        13.096018915197352,
+        21.0,
+        14.782113478914173
+      ],
+      "expected_pad_z_mm": 14.782113478914173
+    },
+    {
+      "knee_x": -4,
+      "unit": 1,
+      "gap_mm": 0.0,
+      "contact_xyz_mm": [
+        13.188450109276323,
+        -27.0,
+        15.26232580271039
+      ],
+      "expected_pad_z_mm": 15.26232580271039
+    },
+    {
+      "knee_x": -4,
+      "unit": 2,
+      "gap_mm": 0.0,
+      "contact_xyz_mm": [
+        13.188450109276323,
+        21.0,
+        15.26232580271039
+      ],
+      "expected_pad_z_mm": 15.26232580271039
+    },
+    {
+      "knee_x": -5,
+      "unit": 1,
+      "gap_mm": 0.0,
+      "contact_xyz_mm": [
+        13.327995235211935,
+        -27.0,
+        15.89171914485041
+      ],
+      "expected_pad_z_mm": 15.89171914485041
+    },
+    {
+      "knee_x": -5,
+      "unit": 2,
+      "gap_mm": 0.0,
+      "contact_xyz_mm": [
+        13.327995235211935,
+        21.0,
+        15.89171914485041
+      ],
+      "expected_pad_z_mm": 15.89171914485041
+    }
+  ],
+  "head_swept_max_x_mm": 87.19488377225007,
+  "feed_station_rule": "RevA feed axisX+40 is NOT retained with this head. Reserve all feed hardware upstream of the reviewed head motion envelope plus clearance. Actual roller axis requires measured diameter/shaft geometry.",
+  "rod_bend_issue": "R2 centerline onØ2 stock gives outer-fiber engineering strain estimate50% under a neutral-axis simplification. SUS grade/condition and bend method unverified. CAD shape is not proof it can be formed. A physical trial is mandatory.",
+  "stls_released": false,
+  "closed_hold_issue": "Positive stop reacts punching compression. Zero-load retention and preload are not proved.",
+  "motion_sampling_scope": "One moving dot at a time; other dots at nominal maximum-off positions. Nominal rigid parts only; samples are not a continuous collision proof.",
+  "scope_exclusions": [
+    "Factory actuator/fork/mount/spring and wire shapes",
+    "Fasteners and tool access",
+    "Physical tolerances and bearing play",
+    "Elastic deformation, forces and wear",
+    "Roller feed and automatic clamp actuation"
+  ],
+  "forbidden_inferences": [
+    "No collision in sampled ideal geometry does not prove continuous or physical motion",
+    "Orange boxes are not actual parts",
+    "CAD validity is not strength or printability validation",
+    "Rod blank study is not an approved cut list"
+  ],
+  "purchase_new_components": false,
+  "hosted_api_used": false
+}

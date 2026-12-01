@@ -1,0 +1,10 @@
+{
+  "current_head.svg": "Unchanged FreeCAD BRep projection from head_revD/assets/14_upper_complete.svg; same native RevD",
+  "pin_map.svg": "Official Arduino Eagle header coordinates from freecad/uno_revB/official_uno_geometry.json; outline is schematic",
+  "channel7.svg": "reserved_wiring.csv, Q7 logical nets; module physical pin order and supply part unqualified",
+  "channel8.svg": "reserved_wiring.csv, Q8 logical nets; module physical pin order and supply part unqualified",
+  "sequence.svg": "control_contract.json engineering state proposal, not actual timing or achieved behavior",
+  "expected_masks.svg": "head_revD/point_coordinates.csv reading coordinates + compiled PRECHECK emulation masks; expected symbols only",
+  "usb_precheck.svg": "Logical isolation diagram for USB-only precheck, not component shapes or physical layout",
+  "AI_created_engineering_images": false
+}

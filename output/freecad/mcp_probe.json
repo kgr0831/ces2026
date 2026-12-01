@@ -1,0 +1,30 @@
+{
+  "server": "FreeCADMCP",
+  "tool_names": [
+    "create_document",
+    "create_object",
+    "edit_object",
+    "delete_object",
+    "execute_code_async",
+    "execute_code_headless",
+    "get_async_status",
+    "execute_code",
+    "get_view",
+    "insert_part_from_library",
+    "get_objects",
+    "get_object",
+    "get_parts_list",
+    "reload_document",
+    "list_documents",
+    "get_rpc_status",
+    "run_fem_analysis"
+  ],
+  "health": [
+    "{\n  \"success\": true,\n  \"rpc_server\": \"running\",\n  \"gui_dispatch\": {\n    \"state\": \"healthy\",\n    \"task_id\": 0,\n    \"operation\": \"\",\n    \"running_for_seconds\": 0.0,\n    \"timeout_seconds\": 0.0\n  },\n  \"async_jobs_running\": [],\n  \"addon_version\": \"0.1.28\",\n  \"protocol_version\": 1,\n  \"execute_code_timeout\": 90,\n  \"max_execute_code_timeout\": 1800,\n  \"version_check\": \"ok\"\n}"
+  ],
+  "execution_is_error": false,
+  "execution": [
+    "Code executed successfully: Python code executed successfully.\nOutput: {\"source\": \"Parts order line 31, nominal stock dimensions\", \"freecad_version\": [\"1\", \"1\", \"4\", \"20260928 (Git shallow)\", \"Unknown\", \"2026/09/28 13:46:34\", \"(HEAD detached at 4fd3bf320)\", \"4fd3bf320d9566a27e60069fc8387448aaa3a094\"], \"valid_shape\": true, \"solid_count\": 1, \"dimensions_mm\": [400.0, 600.0, 6.0], \"volume_mm3\": 1440000.0, \"surface_area_mm2\": 492000.0, \"images\": [\"C:\\\\CES2026\\\\output\\\\freecad\\\\stock_isometric.png\", \"C:\\\\CES2026\\\\output\\\\freecad\\\\stock_top.png\", \"C:\\\\CES2026\\\\output\\\\freecad\\\\stock_front.png\"], \"native_file\": \"C:\\\\CES2026\\\\output\\\\freecad\\\\stock_400x600x6.FCStd\", \"step_file\": \"C:\\\\CES2026\\\\output\\\\freecad\\\\stock_400x600x6.step\", \"hosted_api_used\": false, \"cad_usage_fee\": 0, \"actual_measurements_available\": false, \"printer_assembly_complete\": false, \"display_color\": \"Identification only, not a measured material finish\"}\n"
+  ],
+  "hosted_api_used": false
+}

@@ -1,0 +1,63 @@
+제작 확정 작업 상태: 실물 정보 대기 (blocked)
+전체 목표는 미완료입니다. 재개 조건과 남은 검증은 BUILD_STATUS.txt를 보세요.
+
+점자 프린터 - 현재 통합본 Rev E
+
+먼저 열기: pdf/assembly_manual_revE.pdf
+제어10쪽 + 실제 CAD 기구26쪽 + 회로·Uno36쪽 = 총72쪽.
+전체 프린터 제작 승인본이 아닙니다. 미확인 치수·실물 시험은 보류했습니다.
+
+바로 찾아가기
+- 기구 조립 그림: PDF 실제 쪽11~36 / D00~D25
+- 전원·6채널 배선·Uno 장착대: PDF 실제 쪽37~72 / 00~35
+- 제어·핀·개폐 예약·USB 점검: PDF 실제 쪽1~10 / E00~E09
+
+화면에서 확대
+controller_revE/controller_review.html
+head_revD/assembly_review.html
+uno_revB/uno_assembly_book.html
+
+수정 가능한 실제 CAD
+freecad/head_revD/head_fastened_revD.FCStd 및 .step
+freecad/uno_revB/uno_mount_fit_check.FCStd
+헤드 기구49개 + 명목 체결품120개 = 169개 단일 솔리드.
+실제 솔레노이드·롤러의 미확인 형상을 가정해 넣지 않았습니다.
+이번 제어 작업에서 기구 형상을 바꾸지 않았습니다.
+
+새 제어 검토
+- 예비 TAU·IRF520 각2개를 Q7 닫기·Q8 열기에 조건부 배정.
+- A2·A3 출력 예약, A0·A1·A4·D12 입력 예약. 검출부 실물은 없습니다.
+- reserved_wiring.csv의18개 논리 연결은 예약용이며 현재 배선·통전 지시가 아닙니다.
+- 예비품을 배정하면 TAU·IRF520 잔량은0개입니다. 실제 재고 수량 확인 전입니다.
+- 실제 펄스·복귀·냉각·온도·이송 설정값은 null로 유지했습니다.
+
+프로그램 사전 점검
+controller_revE/software/UNO_PRECHECK/UNO_PRECHECK.ino
+공식 Uno 컴파일과 로컬 AVR 실행161개 검사를 확인했습니다.
+12개 구동 GPIO HIGH 이벤트0건. 실제 보드·USB·코일은 사용하지 않았습니다.
+이 프로그램에는 구동 허용 모드가 없고 HOME·CELL·SPACE를 거부합니다.
+PLAN은 계획만 보여줍니다. CONFIRMED라는 글자는 실제 센서 판정이 아닙니다.
+컴파일·에뮬레이터 시험은 실제 전류·열·성형·이송 시험의 합격이 아닙니다.
+
+검증과 근거
+controller_revE/control_contract.json 및 pin_allocation.csv
+controller_revE/figure_sources.json 및 reserved_wiring.csv
+freecad/head_revD/build_review.json 및 validation.json
+head_revD/drawing_manifest.json 및 fastener_schedule.csv
+uno_revB/wiring_revB.csv
+tmp/qa_controller_revE: 빌드·에뮬레이션·PDF 검사 기록
+design_completion_audit.json: 전체 목표의 미완료 항목
+
+아직 확인하지 못한 것
+사용자는 지금 실물을 확인할 수 없다고 답변했습니다.
+Uno·USB 보유, TAU 치수·포크·힘·전류·복귀, 롤러·축·커플러,
+SUS 가공·성형·강도, 실제 PLA 끼움·균형·마찰·수명,
+IRF5205V 구동·열, 실제 검출부와 운영 펌웨어·PC 한글 변환.
+
+무료 로컬 CAD·MCP·컴파일·에뮬레이션을 사용했고 새 구매 부품은 넣지 않았습니다.
+전체 제작용 STL은 없습니다. FIT_CHECK_STL은 낮은 하중의 맞춤 시험용입니다.
+Rev C 기구와 Rev D 부품을 섞지 마세요. Rev A의 이송축 X+40도 그대로 결합하지 마세요.
+센서가 주문서에 없다는 이유로 자동 검출 불가능이라고 단정하지 않습니다.
+기존 Rev D·Rev B PDF는 출처·이력입니다. 최신 컴파일 상태는 Rev E를 우선합니다.
+
+현재 한 묶음: braille_printer_design_revE.zip

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4.4091739699268055 16.64143676082882 43.53383601873287 22.33183520102621" width="1200" height="616" role="img">
+  <title>Nut resting on loading fork, lever hidden to reveal placement. Tool shape is the saved fit-check BRep.</title>
+  <rect x="4.4091739699268055" y="16.64143676082882" width="43.53383601873287" height="22.33183520102621" fill="white" />
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#087b9b" />
+    </marker>
+  </defs>
+  <g>
+    <g fill="none" stroke="rgb(0, 0, 0)" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="1.0" transform="scale(1, -1)">
+      <path id="1" d=" M 12.3396 -22.3928 L 15.4068 -21.9183 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="2" d=" M 11.5178 -24.1636 L 11.5178 -26.1232 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="3" d=" M 11.5178 -24.1636 L 12.3396 -22.3928 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="4" d=" M 17.6522 -23.2146 L 17.6522 -25.1742 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="5" d=" M 15.4068 -21.9183 L 17.6522 -23.2146 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="6" d=" M 13.7631 -25.46 L 11.5178 -24.1636 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="7" d=" M 17.6522 -23.2146 L 16.8303 -24.9855 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="8" d=" M 16.8303 -24.9855 L 13.7631 -25.46 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M13.5243 -23.0768 A1.5 0.866025 180 0 0 16.085 -23.6891" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M16.085 -23.6891 A1.5 0.866025 180 0 0 13.085 -23.6891" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path d="M13.085 -23.6891 A1.5 0.866025 180 0 0 13.5243 -23.0768" vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="12" d=" M 13.7631 -27.4196 L 11.5178 -26.1232 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="13" d=" M 17.6522 -25.1742 L 16.8303 -26.9451 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="14" d=" M 16.8303 -26.9451 L 13.7631 -27.4196 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="15" d=" M 13.7631 -25.46 L 13.7631 -27.4196 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="16" d=" M 16.8303 -24.9855 L 16.8303 -26.9451 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="17" d=" M 9.686 -27.2817 L 10.2813 -25.9991 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="18" d=" M 9.686 -28.9147 L 9.686 -27.2817 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="19" d=" M 11.6766 -26.2149 L 10.2813 -25.9991 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="20" d=" M 11.5202 -24.1585 L 11.1613 -24.103 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="21" d=" M 11.1613 -24.103 L 11.7566 -22.8203 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="22" d=" M 11.7566 -22.8203 L 12.1154 -22.8758 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="23" d=" M 17.6522 -23.7324 L 42.6662 -27.602 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="24" d=" M 40.5956 -32.0635 L 42.6662 -27.602 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="25" d=" M 9.686 -27.2817 L 40.5956 -32.0635 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="26" d=" M 11.5178 -25.7911 L 11.1613 -25.7359 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="27" d=" M 40.5956 -33.6964 L 42.6662 -29.235 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="28" d=" M 9.686 -28.9147 L 40.5956 -33.6964 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="29" d=" M 40.5956 -33.6964 L 40.5956 -32.0635 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="30" d=" M 11.1613 -25.7359 L 11.1613 -24.103 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+      <path id="31" d=" M 42.6662 -29.235 L 42.6662 -27.602 " vector-effect="non-scaling-stroke" stroke-width="1.15" />
+    </g>
+  </g>
+  <polyline points="14.587612895878475,24.017246927989063 11.809926093111393,21.107803801034063 5.279850690301463,21.107803801034063" fill="none" stroke="#5b6f7b" stroke-width=".8" vector-effect="non-scaling-stroke" />
+  <circle cx="14.587612895878475" cy="24.017246927989063" r="0.09069549170569348" fill="#15576e" stroke="white" stroke-width="0.04353383601873287" />
+  <text x="5.279850690301463" y="20.839821778621747" font-family="Arial, sans-serif" font-size="0.9262518301858057" font-weight="bold" text-anchor="start" fill="#15576e" stroke="white" stroke-width="0.17413534407493148" paint-order="stroke">M3 nut</text>
+  <polyline points="31.112698372208094,29.39387691339814 40.54225786547509,35.6234966817011 47.072333268285014,35.6234966817011" fill="none" stroke="#5b6f7b" stroke-width=".8" vector-effect="non-scaling-stroke" />
+  <circle cx="31.112698372208094" cy="29.39387691339814" r="0.09069549170569348" fill="#15576e" stroke="white" stroke-width="0.04353383601873287" />
+  <text x="47.072333268285014" y="35.35551465928879" font-family="Arial, sans-serif" font-size="0.9262518301858057" font-weight="bold" text-anchor="end" fill="#15576e" stroke="white" stroke-width="0.17413534407493148" paint-order="stroke">PLA fork</text>
+</svg>

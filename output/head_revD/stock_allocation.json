@@ -1,0 +1,23 @@
+{
+  "source": "Order PDF, not physical count",
+  "head": {
+    "M3x20": 23,
+    "M3x12": 12,
+    "M3 nut": 35,
+    "M3 washer": 50
+  },
+  "uno_additional": {
+    "M3x20": 3,
+    "M3 nut": 3,
+    "M3 washer": 3
+  },
+  "order": {
+    "M3x20": 39,
+    "M3x12": 108,
+    "M3x8": 59,
+    "M3 nut": 210,
+    "M3 washer": 150
+  },
+  "remaining_excludes_balance_payload_and_unresolved_interfaces": true,
+  "printer_complete": false
+}

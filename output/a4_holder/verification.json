@@ -1,0 +1,183 @@
+{
+  "native_physical_single_solids": 36,
+  "native_reference_paper": 1,
+  "STEP_single_solids": 36,
+  "STL_files": [
+    {
+      "file": "F01_BL_print1.stl",
+      "quantity": 1,
+      "facets": 1320,
+      "closed_solid": true,
+      "measured_STL_build_mm": [
+        121.80000305175781,
+        165.8000030517578,
+        8.0
+      ]
+    },
+    {
+      "file": "F02_BR_print1.stl",
+      "quantity": 1,
+      "facets": 1708,
+      "closed_solid": true,
+      "measured_STL_build_mm": [
+        121.80000305175781,
+        165.8000030517578,
+        6.599999904632568
+      ]
+    },
+    {
+      "file": "F03_TL_print1.stl",
+      "quantity": 1,
+      "facets": 2144,
+      "closed_solid": true,
+      "measured_STL_build_mm": [
+        121.80000305175781,
+        165.8000030517578,
+        8.0
+      ]
+    },
+    {
+      "file": "F04_TR_print1.stl",
+      "quantity": 1,
+      "facets": 2548,
+      "closed_solid": true,
+      "measured_STL_build_mm": [
+        121.80000305175781,
+        165.8000030517578,
+        6.599999904632568
+      ]
+    },
+    {
+      "file": "S01_SpliceFoot_print4.stl",
+      "quantity": 4,
+      "facets": 908,
+      "closed_solid": true,
+      "measured_STL_build_mm": [
+        46.0,
+        16.0,
+        15.0
+      ]
+    },
+    {
+      "file": "C01_ToeClamp_print4.stl",
+      "quantity": 4,
+      "facets": 668,
+      "closed_solid": true,
+      "measured_STL_build_mm": [
+        26.0,
+        12.0,
+        5.0
+      ]
+    },
+    {
+      "file": "FIT_FIRST_M3_coupon_print1.stl",
+      "quantity": 1,
+      "facets": 2636,
+      "closed_solid": true,
+      "measured_STL_build_mm": [
+        60.0,
+        26.0,
+        6.0
+      ]
+    }
+  ],
+  "paper_reference_mm": [
+    210,
+    297,
+    0.2
+  ],
+  "part_build_xy_limit_mm": 180,
+  "largest_measured_STL_xy_mm": 165.8000030517578,
+  "central_vertical_access_opening_mm": [
+    190.0,
+    277.0
+  ],
+  "contacts": [
+    {
+      "clamp": "B",
+      "gap_mm": 0.0,
+      "actual_BRep_contact_xyz_mm": [
+        117.0,
+        22.018990983563597,
+        6.2
+      ]
+    },
+    {
+      "clamp": "T",
+      "gap_mm": 0.0,
+      "actual_BRep_contact_xyz_mm": [
+        127.0,
+        309.9810090164364,
+        6.2
+      ]
+    },
+    {
+      "clamp": "L",
+      "gap_mm": 0.0,
+      "actual_BRep_contact_xyz_mm": [
+        22.018990983563583,
+        171.0,
+        6.2
+      ]
+    },
+    {
+      "clamp": "R",
+      "gap_mm": 0.0,
+      "actual_BRep_contact_xyz_mm": [
+        221.9810090164364,
+        161.0,
+        6.2
+      ]
+    }
+  ],
+  "nominal_collision_results": [],
+  "nut_loading_positions": 32,
+  "frame_quarter_loading_positions": 16,
+  "bolt_insertion_positions": 40,
+  "key_access_checks": 8,
+  "paper_insert_positions": 4,
+  "clamp_lift_and_swing_positions": 44,
+  "bolt_tip_clearances": [
+    {
+      "joint": "B1",
+      "screw_tip_above_feet_bottom_mm": 6.54580171850518
+    },
+    {
+      "joint": "B2",
+      "screw_tip_above_feet_bottom_mm": 1.5
+    },
+    {
+      "joint": "T1",
+      "screw_tip_above_feet_bottom_mm": 1.5
+    },
+    {
+      "joint": "T2",
+      "screw_tip_above_feet_bottom_mm": 6.54580171850518
+    },
+    {
+      "joint": "L1",
+      "screw_tip_above_feet_bottom_mm": 1.5
+    },
+    {
+      "joint": "L2",
+      "screw_tip_above_feet_bottom_mm": 6.54580171850518
+    },
+    {
+      "joint": "R1",
+      "screw_tip_above_feet_bottom_mm": 6.54580171850518
+    },
+    {
+      "joint": "R2",
+      "screw_tip_above_feet_bottom_mm": 1.5
+    }
+  ],
+  "actual_3D_printing_or_load_test_performed": false,
+  "scope_limits": [
+    "Nominal rigid geometry and sampled poses only",
+    "No helical thread, preload, friction or PLA stiffness model",
+    "No actual actuator mount or die alignment qualification",
+    "Contact at nominal paper0.2mm; actual fit must be checked"
+  ],
+  "native_sha256": "4b2441e018312d624644de764fd774f35a8233ef672c395233e59d32fe3346df",
+  "step_sha256": "4244ba0b73eaf47145b506846f3a838a4b4d97df5a42f6b4606d5ff47d73ca06"
+}

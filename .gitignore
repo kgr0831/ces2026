@@ -1,0 +1,16 @@
+# 로컬 환경
+.venv-*/
+.codex/
+__pycache__/
+*.pyc
+node_modules/
+tmp/
+
+# 빌드 산출물 (소스에서 다시 만들 수 있음, 100MB 초과 포함)
+braille-studio/dist/
+braille-studio/release/
+output/*.zip
+out.zip
+
+.DS_Store
+*.log

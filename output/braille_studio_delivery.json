@@ -1,0 +1,19 @@
+{
+  "packages": [
+    {
+      "path": "output\\BrailleStudio_Windows.zip",
+      "files": 146,
+      "bytes": 194996132,
+      "sha256": "ab7228c4ccfc465ba4296452ca78caff21c316584c78063773547ef174a4520f"
+    },
+    {
+      "path": "output\\BrailleStudio_Source_Windows_macOS.zip",
+      "files": 172,
+      "bytes": 39058906,
+      "sha256": "e38a783e6cfbf43c9da8ba0c4827cabd833b025757e6f1304e1954540f04c933"
+    }
+  ],
+  "windowsTested": true,
+  "macOSTested": false,
+  "actualHardwareTested": false
+}

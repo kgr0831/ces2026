@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>점자 프린터 타격 헤드 v03 · 제작 및 조립</title>
+<style>
+:root{color-scheme:light;font:16px/1.7 "Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:#203643;background:#eef3f3}
+*{box-sizing:border-box}body{margin:0}main{max-width:1110px;margin:0 auto;background:white;padding:42px clamp(20px,5vw,72px) 68px}
+h1,h2,h3{line-height:1.35;letter-spacing:-.035em;color:#193748}h1{font-size:clamp(32px,5vw,52px);margin:6px 0 12px}
+h2{font-size:28px;border-top:1px solid #cfdbde;margin:48px 0 18px;padding-top:24px}h3{font-size:20px;margin:22px 0 6px}
+p{margin:10px 0 14px}a{color:#086b72;text-underline-offset:3px}strong{color:#16394a}
+nav,.downloads{display:flex;flex-wrap:wrap;gap:8px 18px}nav{padding:10px 0 18px}.downloads a{border:1px solid #9ab7b8;padding:7px 12px;border-radius:5px;text-decoration:none}
+.lead{font-size:19px}.panel{border-left:4px solid #45958c;background:#f0f7f5;padding:9px 20px;margin:14px 0}
+.table{overflow:auto}table{border-collapse:collapse;text-align:left;font-size:15px;width:100%;margin:10px 0 16px}
+th,td{border-bottom:1px solid #d8e2e4;padding:9px 10px;vertical-align:top}th{background:#edf4f4;color:#234653}
+td:first-child{font-weight:600}th:first-child,td:first-child{padding-left:8px}.num{white-space:nowrap}
+code,pre{font:14px/1.6 Consolas,monospace}pre{overflow:auto;background:#f1f4f5;padding:12px}.figure{width:100%;border:1px solid #d8e2e4;margin:12px 0 0}
+li{margin:.55em 0}small,.muted{color:#4d6571}section{scroll-margin-top:10px}.tight{margin:6px 0}footer{border-top:1px solid #d8e2e4;margin-top:40px;padding-top:12px}
+@media print{main{max-width:none;padding:0}nav,.downloads{display:none}h2,h3,tr{break-inside:avoid}.figure{max-height:17cm;object-fit:contain}}
+</style>
+<main>
+<header><h1>점자 프린터 타격 헤드 v03</h1>
+<p class="lead">기존 고정대와 여섯 점의 좌표를 기준으로 핀 좌석과 가이드 고정을 수정했습니다. 중앙 핀 가이드와 다이 받침은 기존 출력물을 그대로 사용할 수 있습니다.</p>
+<div class="downloads"><a href="04_assembly/head_v03_independent.step">독립 수정 조립 STEP</a>
+<a href="04_assembly/head_v03_OFF.step">연결부 검토 포함 전체 STEP</a>
+<a href="06_preview/02_socket_and_guide.png">변경부 단면 PNG</a><a href="#measure">실측 회신 항목</a></div>
+<nav><a href="#pins">핀 길이·좌석</a><a href="#mount">가이드</a><a href="#link">작동·복귀</a><a href="#print">출력 수량·방향</a><a href="#assembly">조립 순서</a><a href="#test">검사·시험</a><a href="#source">CAD 원본·코드</a></nav></header>
+<div class="panel"><strong>지금 출력할 독립 부품은 <code>01_print_plastic</code>에 있습니다.</strong> <code>02_linkage_STUDY_ONLY</code>의 요크·포크 연결자와 그에 맞춘 가이드·슬라이더는 실측 전 검토본입니다. 두 폴더의 가이드와 슬라이더는 대체 관계입니다. <code>03_hardware_REFERENCE</code>에는 구매품과 금속핀의 STEP만 들어 있습니다.</div>
+<a href="06_preview/01_assembly.png"><img class="figure" src="06_preview/01_assembly.png" alt="전체 조립과 높이를 엇갈리게 배치한 여섯 핀 좌석"></a>
+
+<section id="pins"><h2>금속핀 절단 길이와 좌석</h2>
+<p>Ø1.00 mm 핀을 평평하게 절단하고 윗끝의 버를 제거합니다. 아래 표의 길이는 <strong>마감한 전체 길이</strong>입니다. 두 뱅크 이름은 원본 STEP의 <code>front</code>(Y가 작은 쪽)와 <code>back</code>(Y가 큰 쪽)을 따릅니다. 원점은 점자 셀의 XY 중심이며 Z는 고정대 바닥에서 잽니다.</p>
+<div class="table"><table><thead><tr><th>원본 채널</th><th>슬라이더 파일명</th><th>핀 XY (mm)</th><th>홈 입구 Z</th><th>막힌 면 Z</th><th>핀 길이 (mm)</th></tr></thead><tbody>
+<tr><td>앞 1</td><td>slider_1</td><td>−1.2, −2.4</td><td>75.2</td><td>77.6</td><td><b>16.4</b></td></tr>
+<tr><td>뒤 1</td><td>slider_1</td><td>+1.2, +2.4</td><td>75.2</td><td>77.6</td><td><b>16.4</b></td></tr>
+<tr><td>앞 2</td><td>slider_2_front</td><td>+1.2, −2.4</td><td>82.2</td><td>84.6</td><td><b>23.4</b></td></tr>
+<tr><td>앞 3</td><td>slider_3_front</td><td>−1.2, 0</td><td>82.2</td><td>84.6</td><td><b>23.4</b></td></tr>
+<tr><td>뒤 2</td><td>slider_2_back</td><td>−1.2, +2.4</td><td>89.2</td><td>91.6</td><td><b>30.4</b></td></tr>
+<tr><td>뒤 3</td><td>slider_3_back</td><td>+1.2, 0</td><td>89.2</td><td>91.6</td><td><b>30.4</b></td></tr></tbody></table></div>
+<p>기존 18 / 25 / 32 mm 재고를 각각 1.60 mm 짧게 마감하면 두 개씩 확보할 수 있습니다. 긴 재고 한 개는 뒤 2번, 중간 재고 한 개는 앞 3번에 배정합니다. 앞 3번은 끝을 7 mm 낮추고 뒤 2번은 끝을 7 mm 높였습니다. 기둥과 구동 위치는 원본 그대로입니다. 출력한 뒤쪽 부품은 앞쪽 대비 수직축을 중심으로 180° 돌려 조립합니다.</p>
+<div class="table"><table><thead><tr><th>좌석 설계치</th><th>치수와 용도</th></tr></thead><tbody>
+<tr><td>막음부</td><td>다리 끝 전체 두께 4.00 중 1.60 mm를 남겼습니다. Ø1.20 × 깊이 2.40 mm의 홈 바닥은 평면입니다. 0.20 mm 레이어 기준 막음부 8층을 확보하면서 핀이 2.40 mm 들어갑니다. Ø1.00 끝면의 명목 접촉 면적은 0.785 mm²입니다. 허용 하중은 실험으로 결정합니다.</td></tr>
+<tr><td>옆벽과 보강</td><td>구멍 둘레와 접착제 포켓 둘레 모두 최소 <b>0.90 mm</b>입니다. 바깥 반지름 1.50 mm인 둥근 좌석을 다리 몸통 쪽으로 연장했습니다. 같은 높이의 두 핀 좌석이 서로 대각선에 놓이도록 배치했습니다.</td></tr>
+<tr><td>보조 접착</td><td>입구에서 다리 쪽으로 길이 1.45 mm를 더 판 폭 1.20, 깊이 0.80 mm의 포켓입니다. 입구보다 0.15 mm 들어간 허용 형상은 핀당 1.36 mm³입니다. 핀이 막힌 면에 먼저 닿게 하고 가는 도구로 포켓에만 글루를 옮겨 담습니다. 막힌 면과 핀 위에는 글루를 바르지 않습니다.</td></tr>
+<tr><td>핀 높이</td><td>모든 핀 끝 Z 61.20 → 59.20 → 61.20 mm. 종이 윗면 Z 60.20, 다이 윗면 Z 60.00입니다. 따라서 무전원 간격 +1.00, 최대 하강에서 종이 윗면 아래 1.00 mm, 다이 구멍 진입은 0.80 mm입니다. 실제 양각 높이는 종이의 변형에 따라 달라집니다.</td></tr>
+</tbody></table></div>
+<a href="06_preview/02_socket_and_guide.png"><img class="figure" src="06_preview/02_socket_and_guide.png" alt="막힌 홈 단면, 접착제 포켓, 고정대 받침과 가이드의 접착면"></a></section>
+
+<section id="mount"><h2>가이드의 위치 결정과 접착</h2>
+<p>원본 가이드의 벽 접촉면과 높이를 기준으로, 고정대에 <strong>아래 받침, 왼쪽 기준턱, 오른쪽 회전 억제턱</strong>을 만들었습니다. 앞 뱅크는 X가 작은 쪽 턱에 밀착하며, 뒤 뱅크는 전체를 180° 돌린 같은 배치입니다. 맞은편 턱에 0.20 mm 여유를 두고 후면의 마른 평면으로 전후 좌표를 결정합니다. 한 가이드당 받침 접촉면은 64 mm², 측면 기준턱은 91 mm², 후면 마른 기준면은 271 mm²입니다.</p>
+<p>가이드 뒷면에는 11 × 10 × 0.45 mm 도포 홈이 두 개 있습니다. 각 홈의 1 mm 폭 배출로는 옆면으로 열립니다. 아래 홈 뒤에도 가장 얇은 곳에 3.55 mm의 재료가 남고, 도포 홈은 슬라이더 통로와 통하지 않습니다. 접착 전 빈 맞춤으로 걸림을 확인하고, 홈 안에만 소량 도포한 뒤 받침·왼쪽 턱·후면 기준면 순서로 앉힙니다. 흘러나온 접착제는 바깥 옆면에서 닦고 재질과 접착제에 맞는 경화 시간 동안 고정합니다.</p>
+<p>기존의 하강 정지턱을 고정대로 옮겨 다리 뒤꿈치를 직접 받도록 했습니다. 원본 가이드의 아래 돌출부가 막던 슬라이더 삽입 경로도 열렸습니다. 가이드의 바깥쪽 이탈·박리는 접착부가 맡습니다. 실제 반복 시험에서 들뜸이 있으면 가이드의 닫힌 뒷부분만 눌러 주는 탈착식 누름판 하나를 채널에 추가하는 것이 최소 보완입니다. 접착 강도 수치는 설계에 가정하지 않았습니다.</p></section>
+
+<section id="link"><h2>포크 연결과 2 mm 타격 행정</h2>
+<p>out.zip의 g0–g9는 CAD 도해입니다. 작업공간 부품 목록의 TAU-0826B 판매 사진에는 스프링이 감긴 긴 축 끝의 두 갈래 포크와 횡구멍이 보입니다. 반대편에는 짧은 축 끝이 있습니다. 검토 조립은 <strong>포크를 위쪽</strong>에 두고, 통전하면 포크가 몸체 쪽으로 들어가 내려가며 전원을 끄면 내장 스프링이 다시 포크를 올리는 배치입니다. 정지 사진에서 포크의 위치를 식별했고 작동 방향은 스프링 배치로 판단했습니다. 보유품에서의 방향과 실제 행정은 무전원·통전 두 상태의 측정 대상입니다. <a href="https://www.devicemart.co.kr/goods/view?no=14040474">TAU-0826B 제품 사진과 외형도</a></p>
+<p>원본 STEP의 아래쪽 짧은 원통은 무전원에서 다리 위 8.00 mm에 있습니다. 새 검토형의 관통볼트는 반대쪽 포크에 끼우고, 요크의 양옆 세로 장공을 함께 통과시킵니다. 아랫축은 피난 구멍으로 들어갑니다. <strong>포크 볼트 규격은 축 구멍 실측 후 결정합니다.</strong> <a href="06_preview/04_fork_and_access.png">두 축 끝과 숄더 볼트의 확대 분해도</a></p>
+<p>장공만 두면 자중·마찰에 따라 다리가 언제 내려오는지 달라집니다. 검토형에는 채널당 압축 스프링 한 개를 추가했습니다. 통전 시 포크와 함께 내려가는 중앙 연결자가 이 스프링을 통해 요크와 다리를 누릅니다. 다리는 고정대 정지턱에서 2 mm로 제한되고, 남는 축 이동은 장공과 스프링 압축으로 흡수합니다. 전원을 끄면 내장 스프링이 축을 올립니다. 볼트가 장공 위끝에 닿은 뒤 요크·다리·핀을 함께 들어 올립니다.</p>
+<div class="table"><table><thead><tr><th>검토 상태</th><th>축 하강량</th><th>다리 하강량</th><th>볼트의 장공 내 상대 이동</th><th>추가 스프링 좌면 사이</th></tr></thead><tbody>
+<tr><td>무전원</td><td>0</td><td>0</td><td>0 · 위끝 접촉</td><td>20 mm</td></tr>
+<tr><td>통전, 정지턱 도달</td><td>2</td><td>2</td><td>0</td><td>20 mm</td></tr>
+<tr><td>통전 끝</td><td>10</td><td>2</td><td>8 아래</td><td>12 mm</td></tr>
+<tr><td>전원 차단, 볼트가 위끝에 재접촉</td><td>2</td><td>2</td><td>0</td><td>20 mm</td></tr>
+<tr><td>복귀 완료</td><td>0</td><td>0</td><td>0</td><td>20 mm</td></tr></tbody></table></div>
+<p><strong>위 표의 10 mm와 행정 시점은 CAD 예시입니다.</strong> 2 mm까지 다리가 축을 따라가는 것은 추가 스프링의 예압이 마찰과 종이의 부하를 이길 때의 기준 경로입니다. 실제 부하가 크면 다리 하강이 늦거나 끝까지 도달하지 못할 수 있습니다. 사용 길이 20 mm에서의 스프링력, 12 mm에서 필요한 솔레노이드 힘, 실제 종이 성형력, 무전원 복귀 여유를 함께 실측해 스프링을 선정합니다.</p>
+<div class="table"><table><thead><tr><th>검토형의 가정값 (mm)</th><th>조립 및 간섭 조건</th></tr></thead><tbody>
+<tr><td>몸체·축</td><td>본체는 원본의 22 × 24 × 26 외피입니다. 무전원 포크 구멍 중심은 본체 윗면 +24, 짧은 축은 아래로 2 돌출·Ø3입니다. 내장 스프링 외피 OD 11.4 / ID 6.6, 좌면 간격 16 → 6입니다. 실제 스프링의 완전 밀착 높이와 전선은 실측해야 합니다.</td></tr>
+<tr><td>포크·볼트</td><td>포크 안폭 2.8 / 바깥폭 6.0 / 관통 Ø2.6, 양 귀 두께 각 1.6. 연결자 혀 두께 2.2. 검토 볼트 민축 Ø2.4 × 19.90, 머리 Ø4.8 × 2.0, 너트 대변 4.1 × 높이 2.35. 나사산은 외피만 있습니다. 이 수치는 주문 규격으로 사용할 수 없습니다.</td></tr>
+<tr><td>장공·측면 여유</td><td>장공 폭 2.80 / 전체 길이 12.80 / 볼트 중심 유효 이동 10.40. 축 10·다리 2 예시에서 아래끝까지 2.40이 남습니다. 좌우 민축 끝과 요크 바깥면 사이에 각 0.35를 남기며 너트는 숄더에 걸립니다. 축과 기둥은 동축이고 좌우 장공이 대칭입니다. 너트로 양쪽 장공판을 압착하면 복귀가 걸립니다.</td></tr>
+<tr><td>추가 스프링·상부 공간</td><td>압축 스프링 외피 OD 10 / ID 7. 다리가 일시적으로 움직이지 않을 때도 축 10에서 좌면 간격 10, 장공 잔여 0.40입니다. 이 조건에서 여유 1 mm를 두려면 선정 스프링 밀착 높이는 9 mm 이하여야 합니다. 완성 검토형 높이는 210.8 mm로 기존 고정대 위에 53.6 mm가 더 필요합니다.</td></tr>
+<tr><td>하부 요크 체결</td><td>검토 슬라이더 기둥에는 별도의 Ø2.10 횡공과 위쪽 Ø4.40 × 깊이 3.00 피난 홈이 있습니다. 하부 체결핀 민축 Ø2.00은 상부 포크 볼트와 별도입니다. 검토 가이드 양옆 윗부분에는 깊이 7.40의 조립 홈이 있고, 그 아래 12.60 mm 길이의 사면 베어링이 남습니다.</td></tr>
+</tbody></table></div>
+<a href="06_preview/03_linkage_motion.png"><img class="figure" src="06_preview/03_linkage_motion.png" alt="가정 행정 10 mm의 무전원, 정지턱 도달, 통전 끝, 복귀, 원위치"></a></section>
+
+<section id="print"><h2>부품별 수량과 출력 방향</h2>
+<p>다음은 독립 수정본 1세트입니다. STL과 부품 STEP은 같은 바닥 방향으로 배치했습니다. 조립 위치는 전체 STEP에 들어 있습니다.</p>
+<div class="table"><table><thead><tr><th>01_print_plastic</th><th>수량</th><th>출력 또는 재사용</th></tr></thead><tbody>
+<tr><td>bracket</td><td>2</td><td>넓은 바닥판을 베드에 놓고 벽을 세웁니다. 받침 아래 경사는 일체형입니다. 본체 체결공은 v02 위치를 유지했으므로 보유품의 장착면과 대조합니다.</td></tr>
+<tr><td>guide</td><td>6</td><td>사각 통로를 수직으로 세웁니다. 돌출된 슬리브 아래 바깥에만 제거 가능한 지지를 둡니다. 통로와 접착제 홈은 비워 둡니다.</td></tr>
+<tr><td>slider_1</td><td>2</td><td>다리의 넓은 밑면 아래, 기둥 위, 핀 홈 입구 아래.</td></tr>
+<tr><td>slider_2_front</td><td>1</td><td>다리 밑면 아래, 기둥 위. 앞 2번 전용.</td></tr>
+<tr><td>slider_3_front</td><td>1</td><td>낮아진 핀 끝이 베드에 닿습니다. 7 mm 떠 있는 기둥 바닥과 다리 뿌리를 외부 지지로 받칩니다. 핀 좌석 내부에는 지지를 넣지 않습니다.</td></tr>
+<tr><td>slider_2_back</td><td>1</td><td>기둥 뿌리 아래, 기둥 위. 7 mm 올라간 원위부와 경사 아래만 지지하고 포켓은 비웁니다.</td></tr>
+<tr><td>slider_3_back</td><td>1</td><td>다리 밑면 아래, 기둥 위. 뒤 3번 전용.</td></tr>
+<tr><td>pin_guide</td><td>1</td><td>기존품 재사용 가능. 새로 출력하면 넓은 윗면을 베드로 뒤집고 여섯 구멍은 수직으로 둡니다.</td></tr>
+<tr><td>die_pedestal</td><td>1</td><td>기존품 재사용 가능. 바닥판 아래, 다이 자리 위.</td></tr>
+</tbody></table></div>
+<p>0.90 mm 벽에는 예를 들어 0.25 mm 노즐·0.30 mm 선폭의 연속 외벽 3줄 또는 0.4 mm 노즐·0.45 mm 선폭의 2줄이 들어갑니다. 먼저 한 개를 슬라이스해 좌석 둘레의 실제 경로와 막음부가 연속인지 확인합니다. 시제품은 0.12–0.16 mm 레이어로 시작하고 포켓을 막는 첫 층 번짐과 구멍 수축을 확인합니다. Ø1.20 막힌 홈을 마감할 때는 깊이 제한을 써서 막음면을 보존합니다. 최종 재질의 반복 수명은 출력 후 시험 대상입니다.</p>
+<p><code>02_linkage_STUDY_ONLY</code>에서 가이드와 5종 슬라이더는 위와 같은 수량·방향으로 교체합니다. 검토판 전체에는 추가로 <code>yoke_STUDY_ONLY</code> 6개와 <code>follower_STUDY_ONLY</code> 6개가 들어갑니다. 요크는 양 긴 기둥의 뒷면을 베드로 눕혔고, 연결자는 포크 볼트 축을 베드에 수직으로 눕혀 배치했습니다. 지지가 필요한 검토 형상이며 최종 출력·가공이나 재질 선정은 실측 후입니다.</p>
+<p>조립 참고품은 금속핀 세 길이 각 2, 솔레노이드 몸체·플런저·내장 스프링 각 6, 추가 압축 스프링 6, 상부 숄더 볼트·너트 각 6, 하부 체결핀·너트 각 6, 금속 다이 1입니다. 스프링 STEP은 밀림과 접촉을 검사하기 위한 환형 외피입니다. 본체 부착 나사의 체결 깊이·배선·실제 공구는 현품 확인 대상입니다.</p></section>
+
+<section id="assembly"><h2>간섭을 피하는 조립 순서</h2>
+<ol>
+<li><strong>가이드 단품에서 시작합니다.</strong> 가이드를 고정대 밖에 두고 슬라이더를 아래에서 올려 끼웁니다. 뱅크별 1·2·3을 표시합니다. 접착 전 마른 상태로 2 mm 왕복과 기둥 방향을 대조합니다.</li>
+<li><strong>검토 연결형은 채널을 하나씩 작업대에서 체결합니다.</strong> 요크를 위에서 기둥에 내려 앉혀 하부 핀과 너트를 설치합니다. 솔레노이드를 열린 요크의 앞에서 넣고, 상부 좌면에 추가 스프링을 놓습니다. 연결자를 위에서 넣어 혀를 포크 사이에 맞추고 어깨볼트를 두 장공과 포크에 통과시킵니다. 너트는 숄더에 체결합니다. 예시 직선 공구 외경은 상부 드라이버 6.7 / 소켓 7.0, 하부 5.2 / 5.8 mm입니다. 이웃을 설치한 뒤에는 여러 채널에서 공구 경로가 막힙니다. 현장에서 볼트를 정비해야 한다면 영구 접착 전에 실제 짧은 공구의 접근성을 확인합니다.</li>
+<li><strong>뱅크당 1번, 2번, 3번 순서로 앉힙니다.</strong> 기준 높이보다 13 mm 위에서 접근합니다. 후면을 벽에서 0.8 mm 띄운 채 아래 받침에 내린 다음, 위치 기준턱과 벽 쪽으로 눌러 접착합니다. 접착 전·경화 후 왕복을 각각 확인합니다. 실제 본체 장착 나사는 구멍·방향·나사 깊이 확인 후 벽 뒤에서 체결합니다. 두 뱅크를 맞출 때는 아래쪽이 열린 작업대에서 진행합니다.</li>
+<li><strong>핀을 아래에서 넣습니다.</strong> 다리를 정지 높이에 지지하고 뒤 3·뒤 2, 앞 2·앞 3, 앞 1·뒤 1 순으로 Ø1 핀을 끝까지 밀착시킵니다. 좌석 평면에 핀 윗끝이 닿은 상태를 유지하며 옆 포켓에만 글루를 도포합니다. 돌출 비드와 풀린 핀이 없는지 확인한 뒤 핀 가이드를 아래에서 여섯 핀에 동시에 끼워 올립니다.</li>
+<li><strong>다이와 종이는 마지막에 둡니다.</strong> 다이와 다이 받침을 X 방향으로 밀어 넣고 기준 바닥에 고정합니다. 종이를 넣은 뒤 무전원 간격 1.00 mm와 타격 정지턱을 점검합니다. 최종 베이스를 이미 막아 둔 상태에서는 아래쪽 조립 경로를 사용할 수 없습니다.</li>
+</ol></section>
+
+<section id="test"><h2>CAD 검사와 실물 시험</h2>
+<div class="table"><table><thead><tr><th>항목</th><th>결과 또는 검사 범위</th></tr></thead><tbody>
+<tr><td>여섯 채널 단독 왕복</td><td>다른 다섯 채널 정지. 독립 조립과 연결 검토 조립 모두 정지·하강 0~2 mm·복귀에서 의도하지 않은 솔리드 겹침 0건. 검토형에는 축·볼트 머리·너트·요크·스프링 외피가 포함됩니다.</td></tr>
+<tr><td>중앙 간격</td><td>최소 다리–다리 0.3453, 다리–다른 핀 0.4000 mm. 접착제 허용 형상–다른 다리 최소 1.1500, 핀 가이드까지 최소 2.1500 mm. 두 다리가 각각 반경 0.10 mm 이내에서 평행 이동하는 경우 상대 오차 0.20을 빼면 다리 사이 0.1453 mm 이상이 남습니다. 핀이 기울거나 긴 다리가 휘면 이 계산을 적용할 수 없습니다. 마른 조립에서 두 끝을 서로 가까운 쪽으로 밀어 실제 유격을 확인합니다.</td></tr>
+<tr><td>끼워맞춤</td><td>기둥 10.0 × 8.0 / 가이드 통로 10.4 × 8.4, 한쪽당 0.20 mm. 중앙 핀 가이드 Ø1.20 / 금속핀 Ø1.00, 반경 여유 0.10 mm. 다이 Ø2.00 / 핀 Ø1.00입니다.</td></tr>
+<tr><td>체결부</td><td>가정한 몸체–요크 기둥 간격 1.00 mm, 숄더 끝–장공 옆판 여유 0.35 mm입니다. 다리가 상단에 머무른 조건도 같은 축 행정으로 검사했습니다. 축과 슬라이더 및 요크 사이 최솟값은 각각 0.70 mm였습니다. v02 본체 체결공 12곳에는 고정대 뒤쪽에서 Ø6 × 길이 35 mm 직선 공구 외피를 대조했습니다.</td></tr>
+<tr><td>정지턱과 종이</td><td>하강 2.00에서 다리와 고정대가 접촉합니다. 2.05로 가상 과주행시키면 채널별 1.50 mm³가 겹쳐 양(+)의 걸림을 확인했습니다. 평면 종이와 핀의 의도된 교차, 스프링 좌면·장공 위끝·핀 받침면의 접촉을 구분해 검사했습니다.</td></tr>
+<tr><td>검사 방법</td><td>FreeCAD/Open CASCADE의 솔리드 교차 허용치 0.00001 mm³. 이동 중에는 구간 전체를 덮는 경계상자와 중간점 거리·상대속도 상한으로 비접촉을 검사했습니다. 의도된 접촉 쌍은 0.25 mm 간격 및 접촉 치수로 확인했습니다. 양 방향의 같은 경로를 CSV에 기록했습니다. 조립 삽입 경로는 0.1~1 mm 간격의 별도 검사입니다.</td></tr>
+<tr><td>파일 정합</td><td>독립 조립 STEP 42개, 연결 검토 전체 STEP 90개 인스턴스를 다시 읽어 이름·위치·부피를 대조했습니다. 플라스틱 STL은 파일마다 닫힌 연결 메시 1개이며, 대응 STEP은 유효한 솔리드 1개입니다.</td></tr>
+</tbody></table></div>
+<p><strong>실제 출력·통전 복귀·반복 타격·접착 강도 시험은 수행하지 않았습니다.</strong> 먼저 한 채널에서 무전원 높이, 손으로 움직일 때의 걸림과 복귀, 종이를 넣은 상태의 유효 행정·복귀력, 반복 후 핀 빠짐·막음부 균열·가이드 들뜸을 확인합니다. 완성 높이와 실제 양각은 다이와 종이 조합으로 측정합니다. <a href="05_verification/geometry.json">부품쌍별 검사 결과</a> · <a href="05_verification/motion_trace.csv">여섯 채널의 통전·복귀 위치표</a></p></section>
+
+<section id="measure"><h2>연결부 확정에 필요한 실측</h2>
+<p>같은 몸체 기준면과 자를 사진에 표시하고 무전원·통전 상태를 한 쌍으로 기록해 주세요. 길이 단위는 mm, 힘은 가능한 경우 N입니다. 아래 항목을 한 번에 회신하면 검토형을 보유품 치수로 맞출 수 있습니다.</p>
+<ol>
+<li><strong>제품과 방향.</strong> 모델명·라벨, 장착 방향을 표시한 전체 측면, 양 축 끝, 포크 구멍을 정면에서 본 사진. 통전·차단 각각에서 포크가 향하는 방향과 짧은 축의 움직임.</li>
+<li><strong>절대 위치와 행정.</strong> 한 고정 기준면에서 포크 구멍 중심까지, 반대 짧은 축 끝까지의 무전원·완전 통전 거리. 무부하와 실제 종이 성형 부하의 축 이동량, 반복 복귀 위치의 편차.</li>
+<li><strong>포크.</strong> 양쪽 횡구멍 지름·관통축 방향, 각 귀 두께, 안폭·바깥폭·홈 깊이, 구멍 중심에서 끝과 포크 밑면까지의 거리. 반대 축의 지름·단차·최대 돌출.</li>
+<li><strong>설치 공간.</strong> 몸체 실측 외곽, 고정면에서 축 중심까지의 측면 오프셋, 본체 체결공 좌표·나사 규격·유효 깊이, 스프링·와셔 최대 외경과 두 상태별 돌출, 전선 인출 방향·상부 덮개 여유.</li>
+<li><strong>체결품과 공구.</strong> 포크 구멍 확인 후 후보 볼트의 민축 지름·유효 길이, 나사부와 숄더 위치, 머리 외경·높이, 너트 대변·높이, 와셔 두께, 실제 소켓·드라이버 외경과 접근 방향.</li>
+<li><strong>구동·복귀 힘.</strong> 실제 사용 조건에서 종이 한 점의 성형 하중, 이동 중 마찰, 내장 스프링이 요크·다리·핀을 올릴 수 있는지와 남는 복귀력. 추가 압축 스프링 후보가 있으면 자유장·밀착 높이·내외경·사용 길이에서의 힘, 내장 스프링의 완전 압축 여유. 이 값으로 예압과 마지막 압축 구간을 확정합니다.</li>
+</ol></section>
+
+<section id="source"><h2>CAD 원본과 재생성</h2>
+<p>두 FreeCAD 문서에는 이름이 붙은 솔리드와 조립 그룹이 들어 있습니다. 매개변수와 형상 이력은 Python 원본에 있습니다. <a href="04_assembly/head_v03_independent.FCStd">독립 수정 FCStd</a> · <a href="04_assembly/head_v03_OFF.FCStd">전체 검토 FCStd</a> · <a href="source/parameters.json">매개변수 JSON</a> · <a href="source/build_head.py">생성 코드</a></p>
+<p>FreeCAD 1.1.4의 Python 환경에서 원본 out.zip을 입력합니다. 모델링·검사에는 FreeCAD의 Part, Import, Mesh, MeshPart가 필요하며, PNG 재생성에는 VTK, NumPy, Pillow와 한글 글꼴이 필요합니다. <code>cap</code>을 바꾸면 삽입 깊이와 핀 길이가 함께 갱신됩니다. <code>study_</code> 항목은 연결 검토의 가정입니다. 이 설명서는 배포 시점의 치수이고 재생성 결과는 새 <code>geometry.json</code>과 위치표에서 확인합니다.</p>
+<pre>python source/build_head.py --input "C:/CES2026/out.zip" --out "C:/CES2026/output/head_next" --params source/parameters.json</pre>
+</section><footer><small>치수는 별도 표기가 없는 한 mm입니다. 출력용 부품 STEP·STL은 바닥 정렬, 전체 STEP은 원본 조립 좌표입니다.</small></footer></main></html>

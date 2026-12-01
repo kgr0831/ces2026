@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "rpc": "RPC Server started at 127.0.0.1:9875 (PID 35708).",
+  "user_app_data_dir": "C:\\Users\\kimga\\AppData\\Roaming\\FreeCAD\\v1-1\\",
+  "freecad_version": [
+    "1",
+    "1",
+    "4",
+    "20260928 (Git shallow)",
+    "Unknown",
+    "2026/09/28 13:46:34",
+    "(HEAD detached at 4fd3bf320)",
+    "4fd3bf320d9566a27e60069fc8387448aaa3a094"
+  ],
+  "hosted_api_used": false
+}

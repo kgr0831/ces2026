@@ -1,0 +1,7 @@
+[settings.app]
+[settings.meta]
+id = "ec7efef6-196f-45ea-964c-79e0276bd1c6"
+
+[settings.modeling]
+[zookeeper."zoo.dev"]
+conversation_ids = [ "b74cd009-2011-4ead-9cea-b4bf1847f8d8" ]

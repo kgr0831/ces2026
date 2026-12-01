@@ -1,0 +1,11 @@
+﻿name,type,quantity,source
+F01_BL_print1.stl,PLA print,1,"Own model; mm,100percent"
+F02_BR_print1.stl,PLA print,1,"Own model; mm,100percent"
+F03_TL_print1.stl,PLA print,1,"Own model; mm,100percent"
+F04_TR_print1.stl,PLA print,1,"Own model; mm,100percent"
+S01_SpliceFoot_print4.stl,PLA print,4,"Own model; mm,100percent"
+C01_ToeClamp_print4.stl,PLA print,4,"Own model; mm,100percent"
+FIT_FIRST_M3_coupon_print1.stl,PLA print,1,"Own model; mm,100percent"
+M3x20,existing hardware,8,Order inventory; actual fit unverified
+M3 nut,existing hardware,8,Order inventory; actual fit unverified
+M3 washer,existing hardware,8,Order inventory; actual fit unverified

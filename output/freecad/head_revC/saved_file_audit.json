@@ -1,0 +1,274 @@
+{
+  "native_zip_integrity": "passed",
+  "independent_freecad_file_reopen": "passed",
+  "native_actual_solids": 42,
+  "reference_volumes_excluded_from_STEP": 6,
+  "step_solids": 42,
+  "all_native_parts_single_solid": true,
+  "point_tips_read_from_saved_BRep": [
+    {
+      "dot": 1,
+      "xyz_mm": [
+        -1.2,
+        2.4,
+        -0.2
+      ]
+    },
+    {
+      "dot": 2,
+      "xyz_mm": [
+        -1.2,
+        0.0,
+        -0.2
+      ]
+    },
+    {
+      "dot": 3,
+      "xyz_mm": [
+        -1.2,
+        -2.4,
+        -0.2
+      ]
+    },
+    {
+      "dot": 4,
+      "xyz_mm": [
+        1.2,
+        2.4,
+        -0.2
+      ]
+    },
+    {
+      "dot": 5,
+      "xyz_mm": [
+        1.2,
+        0.0,
+        -0.2
+      ]
+    },
+    {
+      "dot": 6,
+      "xyz_mm": [
+        1.2,
+        -2.4,
+        -0.2
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "name": "B00_ProposedBase300x220x6",
+      "solids": 1,
+      "volume_mm3": 396000.0
+    },
+    {
+      "name": "J01_Lever",
+      "solids": 1,
+      "volume_mm3": 3587.2904726364454
+    },
+    {
+      "name": "K01_RemovableKeeper",
+      "solids": 1,
+      "volume_mm3": 394.37827794783107
+    },
+    {
+      "name": "H01_LFormPunch",
+      "solids": 1,
+      "volume_mm3": 68.79082911763545
+    },
+    {
+      "name": "S01_PivotSleeve",
+      "solids": 1,
+      "volume_mm3": 161.2391013528425
+    },
+    {
+      "name": "J02_Lever",
+      "solids": 1,
+      "volume_mm3": 3590.3559941533367
+    },
+    {
+      "name": "K02_RemovableKeeper",
+      "solids": 1,
+      "volume_mm3": 396.2582794782755
+    },
+    {
+      "name": "H02_LFormPunch",
+      "solids": 1,
+      "volume_mm3": 169.32179403250876
+    },
+    {
+      "name": "S02_PivotSleeve",
+      "solids": 1,
+      "volume_mm3": 161.2391013528426
+    },
+    {
+      "name": "J03_Lever",
+      "solids": 1,
+      "volume_mm3": 3587.2904726364513
+    },
+    {
+      "name": "K03_RemovableKeeper",
+      "solids": 1,
+      "volume_mm3": 394.37827794782714
+    },
+    {
+      "name": "H03_LFormPunch",
+      "solids": 1,
+      "volume_mm3": 269.85275894738203
+    },
+    {
+      "name": "S03_PivotSleeve",
+      "solids": 1,
+      "volume_mm3": 161.2391013528426
+    },
+    {
+      "name": "J04_Lever",
+      "solids": 1,
+      "volume_mm3": 3587.2904726364436
+    },
+    {
+      "name": "K04_RemovableKeeper",
+      "solids": 1,
+      "volume_mm3": 394.3782779478306
+    },
+    {
+      "name": "H04_LFormPunch",
+      "solids": 1,
+      "volume_mm3": 68.79082911763544
+    },
+    {
+      "name": "S04_PivotSleeve",
+      "solids": 1,
+      "volume_mm3": 161.23910135284257
+    },
+    {
+      "name": "J05_Lever",
+      "solids": 1,
+      "volume_mm3": 3590.355994153338
+    },
+    {
+      "name": "K05_RemovableKeeper",
+      "solids": 1,
+      "volume_mm3": 396.2582794782766
+    },
+    {
+      "name": "H05_LFormPunch",
+      "solids": 1,
+      "volume_mm3": 169.3217940325087
+    },
+    {
+      "name": "S05_PivotSleeve",
+      "solids": 1,
+      "volume_mm3": 161.23910135284257
+    },
+    {
+      "name": "J06_Lever",
+      "solids": 1,
+      "volume_mm3": 3587.2904726364477
+    },
+    {
+      "name": "K06_RemovableKeeper",
+      "solids": 1,
+      "volume_mm3": 394.3782779478281
+    },
+    {
+      "name": "H06_LFormPunch",
+      "solids": 1,
+      "volume_mm3": 269.852758947382
+    },
+    {
+      "name": "S06_PivotSleeve",
+      "solids": 1,
+      "volume_mm3": 161.23910135284257
+    },
+    {
+      "name": "F00_IntegralSupportProposal",
+      "solids": 1,
+      "volume_mm3": 84988.07979292012
+    },
+    {
+      "name": "G01_LowerGuide",
+      "solids": 1,
+      "volume_mm3": 8854.858419404147
+    },
+    {
+      "name": "G02_BedAndPrintedSlideRails",
+      "solids": 1,
+      "volume_mm3": 20679.21742663435
+    },
+    {
+      "name": "G03_GuideSpacer7mm",
+      "solids": 1,
+      "volume_mm3": 134.36591779403545
+    },
+    {
+      "name": "G04_GuideSpacer7mm",
+      "solids": 1,
+      "volume_mm3": 134.3659177940354
+    },
+    {
+      "name": "G05_GuideSpacer7mm",
+      "solids": 1,
+      "volume_mm3": 134.3659177940354
+    },
+    {
+      "name": "G06_GuideSpacer7mm",
+      "solids": 1,
+      "volume_mm3": 134.3659177940354
+    },
+    {
+      "name": "D01_MovingDieCarrier",
+      "solids": 1,
+      "volume_mm3": 11476.272719524604
+    },
+    {
+      "name": "F01_ToggleBridgeAndStops",
+      "solids": 1,
+      "volume_mm3": 20939.10852943104
+    },
+    {
+      "name": "T01_UpperToggleLink",
+      "solids": 1,
+      "volume_mm3": 608.4283076787506
+    },
+    {
+      "name": "T02_LowerToggleLink",
+      "solids": 1,
+      "volume_mm3": 608.4283076787506
+    },
+    {
+      "name": "W01_RockerAndEmptyWeightCup",
+      "solids": 1,
+      "volume_mm3": 8236.550571964368
+    },
+    {
+      "name": "W01_CupCover",
+      "solids": 1,
+      "volume_mm3": 1115.6831889245022
+    },
+    {
+      "name": "W01_PivotSleeve",
+      "solids": 1,
+      "volume_mm3": 161.23910135284254
+    },
+    {
+      "name": "W02_RockerAndEmptyWeightCup",
+      "solids": 1,
+      "volume_mm3": 8236.55057196437
+    },
+    {
+      "name": "W02_CupCover",
+      "solids": 1,
+      "volume_mm3": 1115.6831889245022
+    },
+    {
+      "name": "W02_PivotSleeve",
+      "solids": 1,
+      "volume_mm3": 161.23910135284254
+    }
+  ],
+  "native_sha256": "3b93559279acf6a67e7205b8a32c55a442596c67f02730f4f0f4385bf0b48284",
+  "step_sha256": "15795aee0fd78f78c2e6b0821c73bb22808a16d4233fb9c770a4d03674ca2529",
+  "fabrication_released": false,
+  "physical_test": false
+}
