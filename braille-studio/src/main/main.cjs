@@ -1,8 +1,7 @@
 const path = require('node:path');
 const { pathToFileURL } = require('node:url');
 const { copyFile, writeFile } = require('node:fs/promises');
-const { app, BrowserWindow, ipcMain, dialog } = require('electron');
-const { BrailleDevice } = require('./device.cjs');
+const { app, BrowserWindow, ipcMain, dialog, session } = require('electron');
 
 const indexPath = path.resolve(__dirname, '../../dist/index.html');
 const localURL = pathToFileURL(indexPath).href;
@@ -12,8 +11,7 @@ if (devURL) {
   if (url.protocol !== 'http:' || !['127.0.0.1', 'localhost'].includes(url.hostname) || url.username || url.password)
     throw new Error('STUDIO_DEV_URL must be a local development URL.');
 }
-const device = new BrailleDevice();
-let window = null, quitting = false;
+let window = null;
 function allowedURL(value) {
   try {
     const url = new URL(value);
@@ -43,19 +41,27 @@ async function saveArtifact(options) {
   else await writeFile(selected.filePath, text, 'utf8');
   return true;
 }
-for (const [channel, action] of [
-  ['braille:list-ports', () => device.listPorts()],
-  ['braille:connect', path => device.connect(path)],
-  ['braille:disconnect', () => device.disconnect()],
-  ['braille:print-cell', options => device.printCell(options)],
-  ['braille:stop', () => device.stop()],
-  ['braille:save-artifact', options => saveArtifact(options)],
-]) ipcMain.handle(channel, (event, argument) => { validateSender(event);return action(argument); });
+ipcMain.handle('braille:save-artifact', (event, options) => { validateSender(event);return saveArtifact(options); });
 
-device.on('event', event => {
-  if (window && !window.isDestroyed() && !window.webContents.isDestroyed())
-    window.webContents.send('braille:event', event);
-});
+// 브라우저는 포트 고르는 창을 스스로 띄우지만 Electron은 앱이 띄워야 한다.
+function setupSerial() {
+  const serial = session.defaultSession;
+  serial.setPermissionCheckHandler((_contents, permission) => permission === 'serial');
+  serial.setDevicePermissionHandler(details => details.deviceType === 'serial');
+  serial.on('select-serial-port', async (event, ports, _contents, callback) => {
+    event.preventDefault();
+    if (!ports.length) {
+      await dialog.showMessageBox(window, { type: 'info', message: 'Arduino Uno를 찾지 못했습니다.', detail: 'USB 선을 꽂고 다시 [장치 연결]을 누르세요.' });
+      return callback('');
+    }
+    if (ports.length === 1) return callback(ports[0].portId);
+    const { response } = await dialog.showMessageBox(window, {
+      message: 'Arduino Uno 포트를 고르세요.', cancelId: ports.length,
+      buttons: [...ports.map(p => [p.portName, p.displayName].filter(Boolean).join(' · ')), '취소'],
+    });
+    callback(ports[response]?.portId ?? '');
+  });
+}
 function createWindow() {
   window = new BrowserWindow({
     title: 'Braille Studio', width: 1360, height: 940, minWidth: 1280, minHeight: 800,
@@ -65,15 +71,9 @@ function createWindow() {
   window.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
   window.webContents.on('will-navigate', event => { if (!allowedURL(event.url)) event.preventDefault(); });
   window.webContents.session.setPermissionRequestHandler((_contents, _permission, callback) => callback(false));
-  window.on('closed', () => { window = null;void device.disconnect(); });
+  window.on('closed', () => { window = null; });
   if (devURL) void window.loadURL(devURL);else void window.loadFile(indexPath);
 }
-app.whenReady().then(createWindow);
+app.whenReady().then(() => { setupSerial();createWindow(); });
 app.on('activate', () => { if (BrowserWindow.getAllWindows().length === 0) createWindow(); });
 app.on('window-all-closed', () => { if (process.platform !== 'darwin') app.quit(); });
-app.on('before-quit', event => {
-  if (quitting) return;
-  event.preventDefault();quitting = true;
-  const timeout = setTimeout(() => app.exit(0), 1500);
-  device.disconnect().finally(() => { clearTimeout(timeout);app.quit(); });
-});

@@ -27,11 +27,3 @@ export function layoutBraille(lines) {
   }
   return {cells,rowsUsed:cells.length?Math.max(row+1,cells.at(-1).row+1):0,columns:COLUMNS,maxRows:ROWS};
 }
-export function movementForCell(cells,index){
-  const next=cells[index];if(!next)return '모든 셀의 출력 신호가 완료되었습니다.';
-  const p=dotPosition(next,1);const target=`점1 목표 중심: 용지 왼쪽 ${p.x.toFixed(2)}mm / 위쪽 ${p.y.toFixed(2)}mm.`;
-  if(index===0)return `첫 셀 · ${target} 이 지점을 펀치에 맞추세요.`;
-  const prev=cells[index-1];
-  if(next.row!==prev.row)return `다음 목표는 읽는 면에서 아래 ${(next.row-prev.row)*PAPER.rowPitch}mm의 새 줄입니다. ${target}`;
-  return `다음 타격 목표는 읽는 면에서 오른쪽 ${PAPER.cellPitch}mm입니다. ${target}`;
-}

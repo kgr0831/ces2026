@@ -41,11 +41,11 @@ def main():
         source += [(p,'braille-studio/'+p.relative_to(APP).as_posix()) for p in (APP/folder).rglob('*') if p.is_file()]
     for name in ['package.json','package-lock.json','tsconfig.json','vite.config.mjs','index.html','.gitignore','Start-Studio.cmd','Start-Studio.command','START_HERE.html','README.txt','DESIGN.txt','THIRD_PARTY_NOTICES.txt']:
         source.append((APP/name,'braille-studio/'+name))
-    selected=['translation_vendor.mjs','translation_browser_probe.py','verify_studio_ui.py','verify_studio_desktop.cjs','verify_studio_firmware.py','verify_studio_firmware.mjs','verify_studio_roundtrip.mjs','package_braille_studio.py']
+    selected=['translation_vendor.mjs','translation_browser_probe.py','verify_studio_ui.py','verify_studio_desktop.cjs','verify_studio_firmware.py','verify_studio_roundtrip.mjs','verify_studio_usb.mjs','virtual_uno.mjs','package_braille_studio.py']
     for name in selected:source.append((ROOT/'tools'/name,'tools/'+name))
     for name in ['package.json','package-lock.json']:
         source.append((ROOT/'tools/controller_validation'/name,'tools/controller_validation/'+name))
-    for name in ['build.json','artifacts/BRAILLE_LIVE.ino.hex','artifacts/BRAILLE_LIVE.ino.elf']:
+    for name in ['build.json','artifacts/BRAILLE_PRINTER.ino.hex','artifacts/BRAILLE_PRINTER.ino.elf']:
         source.append((ROOT/'tmp/qa_studio_device'/name,'tmp/qa_studio_device/'+name))
     for folder in ['qa_studio','qa_studio_device']:
         for name in ['ui-result.json','desktop-result.json','packaged-result.json','emulation.json','roundtrip.json','build.json']:

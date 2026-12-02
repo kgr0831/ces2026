@@ -16,16 +16,20 @@ const {_electron:electron}=require(pwDir);
   assert.ok(page.url().startsWith('file:'));
   const prefs=await app.evaluate(({BrowserWindow})=>{const w=BrowserWindow.getAllWindows()[0];const p=w.webContents.getLastWebPreferences();return {sandbox:p.sandbox,contextIsolation:p.contextIsolation,nodeIntegration:p.nodeIntegration};});
   assert.deepEqual(prefs,{sandbox:true,contextIsolation:true,nodeIntegration:false});
-  const bridge=await page.evaluate(()=>({available:!!window.brailleDevice,methods:Object.keys(window.brailleDevice||{}),node:typeof window.require}));
-  assert.equal(bridge.available,true);assert.equal(bridge.node,'undefined');
-  const invalid=await page.evaluate(async()=>{try{await window.brailleDevice.printCell({mask:64});return false;}catch{return true;}});assert.equal(invalid,true);
+  const bridge=await page.evaluate(()=>({available:!!window.studioDesktop,serial:!!navigator.serial,secure:window.isSecureContext,node:typeof window.require}));
+  assert.deepEqual([bridge.available,bridge.serial,bridge.secure],[true,true,true]);assert.equal(bridge.node,'undefined');
   await page.locator('#demo-speed').fill('40');await page.getByRole('button',{name:'한 셀씩 보기',exact:true}).click();
   await page.getByRole('heading',{name:'일시정지',exact:true}).waitFor();assert.equal(await page.getByTestId('completed').textContent(),'1');
   await page.screenshot({path:path.join(out,'04-desktop.png'),fullPage:true});
   await page.getByRole('button',{name:'새 종이로 초기화'}).click();await page.getByRole('button',{name:'USB 실물 출력',exact:true}).click();
-  await page.getByRole('button',{name:'포트 새로고침',exact:true}).waitFor();
-  // Read-only enumeration: no connect(), upload, ARM or CELL command.
-  const ports=await page.evaluate(()=>window.brailleDevice.listPorts());assert.ok(Array.isArray(ports));
+  // Uno가 없는 PC: 연결을 누르면 앱이 안내 창을 띄우고, 포트는 열지 않는다.
+  await app.evaluate(({dialog})=>{globalThis.__boxes=[];dialog.showMessageBox=async(_w,o)=>{globalThis.__boxes.push(o);return {response:o.cancelId??0};};});
+  await page.getByRole('button',{name:'장치 연결',exact:true}).click();
+  await page.getByRole('button',{name:'장치 연결',exact:true}).waitFor();
+  for(let i=0;i<50&&!(await app.evaluate(()=>globalThis.__boxes.length));i++)await page.waitForTimeout(100);
+  const boxes=await app.evaluate(()=>globalThis.__boxes.map(b=>b.message));
+  assert.deepEqual(boxes,['Arduino Uno를 찾지 못했습니다.']);
+  await page.waitForTimeout(300);assert.equal(await page.getByRole('alert').count(),0);
   await page.getByRole('button',{name:'A4 고정틀 파일',exact:false}).click();
   assert.equal(await page.locator('.holder-modal img').evaluate(i=>i.complete&&i.naturalWidth>0),true);
   await page.getByRole('button',{name:'단계별 조립도 보기',exact:true}).click();
@@ -43,7 +47,7 @@ const {_electron:electron}=require(pwDir);
   assert.deepEqual(JSON.parse(fs.readFileSync(dataPath,'utf8')).lines[0],['23','12','09','3B','1A','20','1D','2C']);
   assert.equal(errors.length,0,errors.join('\n'));
   const report={ok:true,executable:path.basename(executable),productionFileURL:true,preferences:prefs,bridgeAvailable:bridge.available,
-   localTranslation:true,demoStep:true,localHolderGuide:true,localZipDownload:true,portsEnumerated:ports.length,portsOpened:0,hardwareActivated:false,pageErrors:errors};
+   localTranslation:true,demoStep:true,localHolderGuide:true,localZipDownload:true,serialDialog:boxes,portsOpened:0,hardwareActivated:false,pageErrors:errors};
   fs.writeFileSync(path.join(out,process.argv[2]?'packaged-result.json':'desktop-result.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report));
  }finally{await app.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});

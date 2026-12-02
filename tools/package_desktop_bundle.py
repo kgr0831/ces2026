@@ -25,7 +25,7 @@ README = """Braille Studio — 실행 파일·전체 소스·테스트 통합본
    braille-studio/src/renderer : React 화면
    braille-studio/src/core     : 한글 점자 변환·A4 배치·2D 데모
    braille-studio/src/main     : Electron·USB 통신
-   braille-studio/firmware/BRAILLE_LIVE/BRAILLE_LIVE.ino : Arduino IDE 코드
+   braille-studio/firmware/BRAILLE_PRINTER/BRAILLE_PRINTER.ino : Arduino IDE 코드
    braille-studio/START_HERE.html : 그림을 포함한 사용 설명
    braille-studio/public/holder/ : A4 고정틀 STL·CAD·조립 설명
 
@@ -140,7 +140,7 @@ def main():
     with ZipFile(target) as zipped:
         assert zipped.testzip() is None
         names=zipped.namelist()
-        for name in ['braille-studio/release/BrailleStudio-win32-x64/BrailleStudio.exe','braille-studio/src/renderer/main.tsx','braille-studio/src/main/device.cjs','braille-studio/tests/device.test.cjs','braille-studio/tests/translation.test.mjs','braille-studio/tests/layout-demo.test.mjs','braille-studio/firmware/BRAILLE_LIVE/BRAILLE_LIVE.ino','tools/verify_studio_roundtrip.mjs']:
+        for name in ['braille-studio/release/BrailleStudio-win32-x64/BrailleStudio.exe','braille-studio/src/renderer/main.tsx','braille-studio/src/main/device.cjs','braille-studio/tests/device.test.cjs','braille-studio/tests/translation.test.mjs','braille-studio/tests/layout-demo.test.mjs','braille-studio/firmware/BRAILLE_PRINTER/BRAILLE_PRINTER.ino','tools/verify_studio_roundtrip.mjs']:
             assert 'BrailleStudio/'+name in names,name
     report={'archive':str(target),'files':len(names),'bytes':target.stat().st_size,'unitTestsPassed':int(re.search(r'# pass (\d+)',test_log).group(1)),'zipCRC':'passed','freshSourceWithoutNodeModules':True}
     (scratch/'package-result.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')

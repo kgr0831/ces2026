@@ -1,47 +1,46 @@
-BRAILLE_LIVE: Uno Rev3 6개 솔레노이드 한 셀 시험
+BRAILLE_PRINTER: 점자 프린터 펌웨어 (Arduino Uno Rev3)
 
-이 스케치는 실제 출력이 가능한 코드입니다.
-Arduino IDE에서 BRAILLE_LIVE/BRAILLE_LIVE.ino를 열고 Arduino Uno를 선택합니다.
-코드를 컴파일한 뒤 실제 보드·배선을 확인한 사용자가 업로드합니다.
-이번 개발 작업에서는 실제 보드에 업로드하거나 코일에 전원을 넣지 않았습니다.
+기준 회로: 점자프린터_아두이노회로_모음.pdf (11~13주차)
+실제 보드에 올려 코일·모터를 움직이는 시험은 아직 하지 않았습니다.
 
-배선
-- Uno D2,D3,D4,D5,D6,D7 -> IRF520 Q1,Q2,Q3,Q4,Q5,Q6의 SIG
-- 각 SIG와 공통 GND 사이에 보유10kΩ 풀다운1개
-- Uno는USB전원, 코일은외부12V전원. Uno GND와구동부GND는공통.
-- 코일 양단의1N5822: 띠(K)쪽을+12V, 반대(A)쪽을스위칭되는코일음극에 연결.
-- 코일을 Uno 출력핀에 직접 연결하지 않습니다.
-- 퓨즈·차단스위치 및 모듈의 실제 단자 인쇄는 기존 회로도와 대조합니다.
-- 보드의 VCC는 기존 회로안처럼 비워 두고, 실제 모듈판이 다른 경우 회로 확인부터 합니다.
-- IRF520의5V신호 구동전압·전류·발열은 실물 시험 전입니다. 코드가 MOSFET의 전기 성능을 보증하지 않습니다.
+올리는 법
+1. 12V 전원을 끄고 Uno만 USB로 연결합니다.
+2. Arduino IDE에서 BRAILLE_PRINTER/BRAILLE_PRINTER.ino를 엽니다.
+3. 보드를 Arduino Uno, 포트를 그 Uno로 고르고 업로드합니다.
+4. 시리얼 모니터를 닫습니다. 열려 있으면 앱이 연결하지 못합니다.
 
-동작
-부팅 때 D2~D7과 D8~D11,A2,A3는LOW입니다.
-앱이연결됐다고코일이켜지지않습니다. 실제현재셀출력버튼이 ARM+CELL을보냅니다.
-bit0~5는 점1~6입니다. 선택된점만번호순으로한개씩켜집니다.
-기본20ms,허용20~80ms입니다. Timer1의1kHz ISR가펄스를끝내므로메인루프의응답에의존하지않습니다.
-한펄스가끝난뒤다음펄스까지최소1000ms를둡니다. millis판정에는2ms여유를더해시간양자화가간격을줄이지않게했습니다. 이값은초기시험제한이며실제열시험합격값이아닙니다.
-유효PING이1500ms끊기면OFF·해제됩니다. STOP또는!는출력과현재셀을취소합니다.
-한셀DONE을받아도종이가움직였다는뜻이아닙니다. 종이·다이·펀치복귀·간격을직접확인하고수동이동한뒤다음셀을진행합니다.
-모터·고정/해제장치·센서를제어하는프로그램은이번스케치에포함되지않습니다.
+핀
+- D2~D7  -> 모듈 1~6 SIG (점 1~6 솔레노이드). 한 번에 하나, 100ms 이하.
+- D8~D11 -> ULN2003 IN1~IN4 (28BYJ-48 구동 롤)
+- D12    -> 정지 버튼 -> GND (선택. 없어도 됩니다)
+- 솔레노이드 12V와 모터 5V는 어댑터에서 옵니다. GND만 모두 공통입니다.
+- Uno 5V와 LM2596 OUT+는 잇지 않습니다.
 
-USB프로토콜:115200baud,ASCII LF,최대31문자
-HELLO                          -> READY BB1 6
-ARM 12345678                   -> ARMED 12345678
-CELL 12345678 1 01 20           -> BEGIN... / DOT...1 / DOT...0 / DONE...
-PING 12345678                  -> PONG 12345678
-STOP또는!                      -> STOPPED
-ARM세션은8자리16진수(0금지),seq는1~65535,mask는00~3F,ms는20~80입니다.
-STOP뒤에는같은세션을재사용하지않습니다. 앱은새무작위세션을만듭니다.
-STOP 응답을 기다리는 동안 앱은 새 출력과 재연결을 거부합니다.
-STOP 전송이나 응답 확인에 실패하면 앱은 포트를 닫습니다. 배선과 현재 종이를 확인한 뒤 명시적으로 다시 연결해야 합니다.
-같은seq·mask·ms를재전송하면BUSY또는이미끝난DONE만응답하며다시찍지않습니다.
-다른내용으로seq를재사용하거나순서를건너뛰면거부합니다. 결과불명시자동재전송하지않습니다.
+위에서 아래로 찍기 (FLIP)
+점이 종이 밑면에 생기므로 종이를 뒤집어 읽습니다. CELL의 비트는 항상 읽는 면의 점 번호이고, 펌웨어가 FLIP 값으로 바로잡습니다.
+- 0 그대로 / 1 좌우 교환(1-4 2-5 3-6) / 2 위아래 교환(1-3 4-6) / 3 둘 다
+- 처음 값은 2입니다. 헤드를 위에서 볼 때 번호가 1 4 / 2 5 / 3 6이고 종이가 왼쪽으로 나가는 경우입니다.
+- 종이가 나가는 방향과 솔레노이드 꽂은 순서에 따라 달라지므로, 앱의 [찍는 방향 맞추기]로 한 번 확인합니다.
 
-컴파일·검증
-프로젝트루트 C:/CES2026에서 python tools/verify_studio_firmware.py
-그다음 node tools/verify_studio_firmware.mjs
-node --test braille-studio/tests/device.test.cjs 는 USB 연결·출력·STOP 경합을 모의 검증합니다.
-node tools/verify_studio_roundtrip.mjs 는 한글 변환 → 앱 USB 제어 → 컴파일한 Uno HEX → DOT/DONE 응답을 가상 직렬 포트에서 왕복 검증합니다.
-결과는 tmp/qa_studio_device에기록됩니다. 로컬AVR실행은실제전류·기구·부트로더·USB지연시험이아닙니다.
-Timer1은이스케치가사용합니다. Servo등다른Timer1사용코드를같이추가하지않습니다.
+명령 (115200 baud, 줄 끝 LF, 대소문자 상관없음)
+PING            OK BRAILLE 1   연결 확인
+HOME            OK HOME        지금 자리를 칸 0으로
+CELL 15         OK             점을 찍고 한 칸 보냄 (00~3F, 두 자리)
+SPACE           OK             한 칸만 보냄
+STOP            OK STOP        모두 끔. 하던 명령은 ERR STOPPED
+DOT 1 20        OK DOT         1번 솔레노이드(D2)를 20ms. FLIP을 쓰지 않는 배선 시험
+FEED 1          OK FEED        1칸 보냄 (-100~100, 음수는 뒤로)
+STEP A 64       OK STEP        모터만 64 반스텝 (-8192~8192)
+SHOW            OK PULSE=...   설정 보기
+SET PULSE 30    OK             설정 바꾸기
+SAVE / DEFAULTS OK             저장 / 처음 값으로 (DEFAULTS 뒤에도 SAVE 해야 남음)
+오류: ERR ARG, ERR RANGE, ERR BUSY, ERR STOPPED, ERR UNKNOWN
+
+설정 (처음 값, 범위)
+PULSE 20 (5~100 ms), GAP 80 (20~1000 ms), CELLSTEPS 808 (1~4096), STEPUS 1500 (900~5000 us), DIRA 1 (1 또는 -1), FLIP 2 (0~3)
+- 칸 간격이 6.2mm와 다르면 CELLSTEPS를, 모터가 반대로 돌면 DIRA를 -1로 바꾸고 SAVE 합니다.
+
+검사 (프로젝트 루트에서, 실제 보드 없이)
+python tools/verify_studio_firmware.py     컴파일
+node tools/verify_studio_roundtrip.mjs     앱 코드 + 컴파일한 펌웨어(가상 Uno)
+node tools/verify_studio_usb.mjs           Chrome 화면 + 가상 Uno (먼저 braille-studio에서 npm run dev)

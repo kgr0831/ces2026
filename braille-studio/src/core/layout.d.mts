@@ -4,4 +4,3 @@ export const COLUMNS:number;
 export const ROWS:number;
 export function dotPosition(cell:PlacedCell,dot:number):{x:number;y:number};
 export function layoutBraille(lines:number[][]):{cells:PlacedCell[];rowsUsed:number;columns:number;maxRows:number};
-export function movementForCell(cells:PlacedCell[],index:number):string;

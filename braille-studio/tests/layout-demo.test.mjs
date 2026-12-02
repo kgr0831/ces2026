@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {layoutBraille,dotPosition,PAPER,COLUMNS,ROWS,movementForCell} from '../src/core/layout.mjs';
+import {layoutBraille,dotPosition,PAPER,COLUMNS,ROWS} from '../src/core/layout.mjs';
 import {DemoPrinter} from '../src/core/demo.mjs';
 test('A4 capacity and every dot stay inside the margin',()=>{
   assert.equal(COLUMNS,27);assert.equal(ROWS,26);
@@ -16,8 +16,7 @@ test('blank cells and blank lines preserve space; six-dot ordering is exact',()=
   assert.deepEqual(p.cells.map(c=>[c.mask,c.column,c.row]),[[1,0,0],[0,1,0],[32,0,2]]);
   const a=dotPosition(p.cells[0],1), b=dotPosition(p.cells[0],6);
   assert.ok(Math.abs(b.x-a.x-2.4)<1e-9);assert.ok(Math.abs(b.y-a.y-4.8)<1e-9);
-  assert.match(movementForCell(p.cells,2),/20mm/);assert.throws(()=>layoutBraille([[64]]),/six-dot/);
-  assert.match(movementForCell(layoutBraille([[],[],[1]]).cells,0),/40.75mm/);
+  assert.throws(()=>layoutBraille([[64]]),/six-dot/);
 });
 function fixture(){let queue=[];let n=0;let state;const machine=new DemoPrinter(s=>{state=s;},{schedule:fn=>{const id=++n;queue.push([id,fn]);return id;},cancel:id=>{queue=queue.filter(x=>x[0]!==id);}});return {machine,state:()=>state,advance:()=>{queue.shift()?.[1]();},callbacks:()=>queue.map(x=>x[1])};}
 test('pause and STOP make previously queued callbacks inert',()=>{
