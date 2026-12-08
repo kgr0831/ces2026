@@ -10,7 +10,8 @@ BRAILLE_PRINTER: 점자 프린터 펌웨어 (Arduino Uno Rev3)
 4. 시리얼 모니터를 닫습니다. 열려 있으면 앱이 연결하지 못합니다.
 
 핀
-- D2~D7  -> 모듈 1~6 SIG (점 1~6 솔레노이드). 한 번에 하나, 100ms 이하.
+- D2~D7  -> 모듈 SIG (솔레노이드 1~6). 한 번에 하나, 100ms 이하.
+           솔레노이드 1~6 = D7 D3 D4 D6 D5 D2 (조립 배선에 맞춘 SOLENOID_PIN 표)
 - D8~D11 -> ULN2003 IN1~IN4 (28BYJ-48 구동 롤)
 - D12    -> 정지 버튼 -> GND (선택. 없어도 됩니다)
 - 솔레노이드 12V와 모터 5V는 어댑터에서 옵니다. GND만 모두 공통입니다.
@@ -28,7 +29,7 @@ HOME            OK HOME        지금 자리를 칸 0으로
 CELL 15         OK             점을 찍고 한 칸 보냄 (00~3F, 두 자리)
 SPACE           OK             한 칸만 보냄
 STOP            OK STOP        모두 끔. 하던 명령은 ERR STOPPED
-DOT 1 20        OK DOT         1번 솔레노이드(D2)를 20ms. FLIP을 쓰지 않는 배선 시험
+DOT 1 20        OK DOT         1번 솔레노이드(D7)를 20ms. FLIP을 쓰지 않는 배선 시험
 FEED 1          OK FEED        1칸 보냄 (-100~100, 음수는 뒤로)
 STEP A 64       OK STEP        모터만 64 반스텝 (-8192~8192)
 SHOW            OK PULSE=...   설정 보기

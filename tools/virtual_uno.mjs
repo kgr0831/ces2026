@@ -24,6 +24,7 @@ function program(){
   return new Uint16Array(bytes.buffer);
 }
 const PHASES=[1,3,2,6,4,12,8,9];
+const SOLENOID_PIN=[7,3,4,6,5,2]; // BRAILLE_PRINTER.ino의 SOLENOID_PIN과 같게
 // Web Serial의 SerialPort처럼 보이는 가상 Uno.
 export class VirtualUno{
   constructor(eeprom=new EEPROMMemoryBackend(1024)){
@@ -46,7 +47,7 @@ export class VirtualUno{
     const coils=this.coils,motor=this.motor;
     assert.equal(coils&(coils-1),0,'코일은 한 번에 하나만');
     assert.ok(!(coils&&motor),'찍는 동안 모터는 꺼져 있어야 한다');
-    const solenoid=coils?Math.log2(coils)-1:null;
+    const solenoid=coils?SOLENOID_PIN.indexOf(Math.log2(coils))+1:null;
     if(this.on&&this.on.solenoid!==solenoid){this.pulses.push({...this.on,end:this.ms,width:this.ms-this.on.start});this.on=null;}
     if(solenoid&&!this.on)this.on={solenoid,start:this.ms,steps:this.steps};
     if(motor){

@@ -1,7 +1,8 @@
 // 점자 프린터 펌웨어 — Arduino Uno Rev3 (ATmega328P, 16 MHz)
 //
 // 회로 (점자프린터_아두이노회로_모음.pdf, 11~13주차)
-//   D2~D7  → IRF520 모듈 1~6 SIG → 솔레노이드 1~6   HIGH = 켜짐, 한 번에 하나, 100 ms 이하
+//   D2~D7  → IRF520 모듈 SIG → 솔레노이드 1~6       HIGH = 켜짐, 한 번에 하나, 100 ms 이하
+//            어느 솔레노이드가 어느 핀인지는 SOLENOID_PIN 표 (조립 배선에 맞춤)
 //   D8~D11 → ULN2003 IN1~IN4 → 28BYJ-48 구동 롤     반스텝 8단계, 4096 반스텝 ≈ 한 바퀴
 //   D12    → 정지 버튼 → GND (선택)                  안 달아도 된다 (내부 풀업)
 //   USB    → PC, 115200 baud, 줄 끝 LF
@@ -57,12 +58,15 @@ ISR(TIMER1_COMPA_vect) {
 }
 bool stopPressed() { return buttonTicks >= 20; }
 void motorOff() { PORTB &= 0xF0; }
-void fire(uint8_t solenoid, uint8_t ms) { // solenoid 1~6 → D2~D7
+// 솔레노이드 n(1~6)이 실제로 꽂힌 Uno 핀 (12-07 조립 배선). 모두 D2~D7 = PORTD.
+// 번호는 아래 FLIP 설명과 같은 기준: 위에서 보고 종이가 왼쪽으로 나갈 때 1 4 / 2 5 / 3 6.
+const uint8_t SOLENOID_PIN[6] = {7, 3, 4, 6, 5, 2};
+void fire(uint8_t solenoid, uint8_t ms) { // solenoid 1~6 → SOLENOID_PIN
   ATOMIC_BLOCK(ATOMIC_RESTORESTATE) {
     coilTicks = ms;
     TCNT1 = 0;
     TIFR1 = _BV(OCF1A);
-    PORTD = (PORTD & 0x03) | _BV(solenoid + 1);
+    PORTD = (PORTD & 0x03) | _BV(SOLENOID_PIN[solenoid - 1]);
   }
 }
 uint8_t solenoidFor(uint8_t dot) { // 읽는 면의 점 1~6 → 솔레노이드 1~6
@@ -178,7 +182,7 @@ void handle(char *line) {
     for (uint8_t dot = 1; dot <= 6; dot++) if (a & _BV(dot - 1)) queue[queued++] = solenoidFor(dot);
     pulseMs = cfg.pulse;
     start("OK", cfg.cellSteps, 1);
-  } else if (IS("DOT")) { // 배선 시험: 보정 없이 n번 솔레노이드(D(n+1))를 바로 켠다
+  } else if (IS("DOT")) { // 배선 시험: 보정 없이 n번 솔레노이드(SOLENOID_PIN)를 바로 켠다
     if (n != 3 || !number(arg[1], 10, a) || !number(arg[2], 10, b)) { error("ARG"); return; }
     if (a < 1 || a > 6 || b < 1 || b > 100) { error("RANGE"); return; }
     if (stopPressed()) { error("STOPPED"); return; }
