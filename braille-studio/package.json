@@ -1,6 +1,6 @@
 {
   "name": "ces2026-braille-studio",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "description": "Korean braille desktop studio with a top-view paper demo and Arduino USB output",
@@ -12,7 +12,8 @@
     "start": "npm run build && npm run desktop",
     "test": "node --test",
     "package:win": "npm run build && electron-packager . BrailleStudio --platform=win32 --arch=x64 --out=release --overwrite --ignore=\"^/(release|tests|node_modules/\\.cache|scripts|src/renderer)\"",
-    "package:mac": "npm run build && electron-packager . BrailleStudio --platform=darwin --out=release --overwrite --ignore=\"^/(release|tests|node_modules/\\.cache|scripts|src/renderer)\""
+    "package:mac": "npm run build && electron-packager . BrailleStudio --platform=darwin --out=release --overwrite --ignore=\"^/(release|tests|node_modules/\\.cache|scripts|src/renderer)\"",
+    "installer:win": "npm run package:win && python ../tools/package_installer_win.py"
   },
   "dependencies": {
     "react": "19.3.1",
