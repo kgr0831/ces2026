@@ -12,7 +12,11 @@ The unminified application sources are in the source ZIP.
 Electron: MIT, with Chromium/Node third-party notices in the portable runtime.
 React / React DOM: MIT (their package license files are preserved).
 SerialPort: MIT, with native bindings licenses in node_modules.
-Noto Sans KR: SIL Open Font License 1.1, public/fonts/OFL.txt.
+Wanted Sans (Hangul UI text): SIL Open Font License 1.1, public/fonts/OFL-WantedSans.txt.
+Geist and Geist Mono (Latin, numerals): SIL Open Font License 1.1, public/fonts/OFL-Geist.txt.
+  The woff2 files are subsets made by scripts/subset-fonts.py from the upstream variable fonts.
+Lucide icons 1.89.0 (src/renderer/icons.ts): ISC License, Copyright (c) Lucide Icons and Contributors;
+  icons derived from Feather are MIT, Copyright (c) 2013-2023 Cole Bemis.
 Build tools retain their upstream package licenses in the development install.
 
 These notices do not claim certification of Korean Braille 2024 or tactile output.

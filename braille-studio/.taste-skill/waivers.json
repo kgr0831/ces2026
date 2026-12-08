@@ -1,0 +1,7 @@
+[
+  {"check": "hero-fill", "target": "main#workspace > div.layout > div.stage", "reason": "단일 작업 화면 앱, 마케팅 페이지 아님: 캔버스와 입력·칸 정보 패널이 한 화면에 함께 있어야 한다"},
+  {"check": "cta", "target": "section.panel.panel--left", "reason": "단일 작업 화면 앱, 마케팅 페이지 아님: 입력 패널에는 판매 버튼이 없고 주 동작은 아래 고정 버튼 하나다"},
+  {"check": "cta", "target": "aside.panel.panel--right", "reason": "단일 작업 화면 앱, 마케팅 페이지 아님: 칸 정보 패널은 마무리 섹션이 아니다"},
+  {"check": "moment-none", "target": "(the page)", "reason": "단일 작업 화면 앱, 마케팅 페이지 아님: 장식 효과 금지 지시, 의미 있는 움직임은 뒷면 보기 3D 뒤집기"},
+  {"check": "container", "target": "page", "reason": "단일 작업 화면 앱, 마케팅 페이지 아님: 종이 캔버스는 화면 끝까지 쓰는 작업 공간이라 .wrap 여백이 없다"}
+]

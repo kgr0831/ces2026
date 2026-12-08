@@ -11,7 +11,7 @@ Existing Design file, Page 1, editable nodes, six screen states:
 
 Node 9:229 contains these six screens, flow arrows and the real data path.
 Controls use the Simple Design System button/textarea/input components.
-Typography: Noto Sans KR. Runtime font is bundled locally under OFL.
+Typography: Geist and Geist Mono (Latin, numerals) with Wanted Sans (Hangul). Subsets are bundled locally under OFL (public/fonts).
 Braille dots are six Boolean-dot component instances in Figma and vectors in the app.
 The paper preview preserves the A4 aspect ratio. It represents the readable face.
 
