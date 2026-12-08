@@ -11,7 +11,7 @@ BRAILLE_PRINTER: 점자 프린터 펌웨어 (Arduino Uno Rev3)
 
 핀
 - D2~D7  -> 모듈 SIG (솔레노이드 1~6). 한 번에 하나, 100ms 이하.
-           솔레노이드 1~6 = D7 D3 D4 D6 D5 D2 (조립 배선에 맞춘 SOLENOID_PIN 표)
+           솔레노이드 1~6 = D7 D3 D4 D5 D6 D2 (조립 배선에 맞춘 SOLENOID_PIN 표)
 - D8~D11 -> ULN2003 IN1~IN4 (28BYJ-48 구동 롤)
 - D12    -> 정지 버튼 -> GND (선택. 없어도 됩니다)
 - 솔레노이드 12V와 모터 5V는 어댑터에서 옵니다. GND만 모두 공통입니다.

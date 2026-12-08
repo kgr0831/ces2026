@@ -24,7 +24,7 @@ function program(){
   return new Uint16Array(bytes.buffer);
 }
 const PHASES=[1,3,2,6,4,12,8,9];
-const SOLENOID_PIN=[7,3,4,6,5,2]; // BRAILLE_PRINTER.ino의 SOLENOID_PIN과 같게
+const SOLENOID_PIN=[7,3,4,5,6,2]; // BRAILLE_PRINTER.ino의 SOLENOID_PIN과 같게
 // Web Serial의 SerialPort처럼 보이는 가상 Uno.
 export class VirtualUno{
   constructor(eeprom=new EEPROMMemoryBackend(1024)){

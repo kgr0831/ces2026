@@ -60,7 +60,7 @@ bool stopPressed() { return buttonTicks >= 20; }
 void motorOff() { PORTB &= 0xF0; }
 // 솔레노이드 n(1~6)이 실제로 꽂힌 Uno 핀 (12-07 조립 배선). 모두 D2~D7 = PORTD.
 // 번호는 아래 FLIP 설명과 같은 기준: 위에서 보고 종이가 왼쪽으로 나갈 때 1 4 / 2 5 / 3 6.
-const uint8_t SOLENOID_PIN[6] = {7, 3, 4, 6, 5, 2};
+const uint8_t SOLENOID_PIN[6] = {7, 3, 4, 5, 6, 2};
 void fire(uint8_t solenoid, uint8_t ms) { // solenoid 1~6 → SOLENOID_PIN
   ATOMIC_BLOCK(ATOMIC_RESTORESTATE) {
     coilTicks = ms;
